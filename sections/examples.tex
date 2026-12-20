@@ -1,0 +1,865 @@
+\section{The Duffing equation and the dependence on damping}\label{sec:examples}
+
+We apply the local results to \eqref{eq:duff}. Two issues are
+specific to this application. We must evaluate the coefficients
+including the finite part, and exclude periodic orbits away from
+the chosen section. We then show that the sign of the finite part
+can change while the restoring force and the leading local damping
+coefficients stay fixed. Finally we bound the inner endpoint in
+terms of the degree of a polynomial damping and classify the
+possibilities through degree five.
+
+\subsection{Evaluation on the quartic loop}
+For \eqref{eq:duffB}, direct integration and differentiation give
+\begin{align*}
+ Q^2&=\tfrac12 z^3(L-z),&
+ W&=\tfrac14\big(1-(1-z)^4\big),\\
+ A&=\tfrac14 z(L-z),&
+ N&=z^2(9z^2-28z+24)/288 .
+\end{align*}
+Indeed $(AQ)'=BQ$, $AQ$ vanishes at both ends, and
+$N'=A(B-A')$. This verifies balance, including
+\eqref{eq:introbalance}. The moments for integer $m\ge1$ are
+\begin{equation}\label{eq:beta}
+ \int_0^L\frac{z^m}{Q}\dd z
+   =\sqrt2\, L^{m-1}\mathrm B(m-1/2,1/2)
+   =\sqrt2\,\pi L^{m-1}\frac{\binom{2m-2}{m-1}}{4^{m-1}} .
+\end{equation}
+The finite part for the constant numerator is zero since
+\[
+ \int_r^L\frac{\dd z}{Q}=\frac{2\sqrt2}{L}
+      \sqrt{\frac{L-r}{r}}=\frac2{\alpha\sqrt r}+O(\sqrt r).
+\]
+Substitution into \eqref{eq:CD}--\eqref{eq:fp} gives
+\begin{equation}\label{eq:duffvalues}
+ C=\frac{\sqrt2\,\pi}{972},\qquad
+ D=\frac{17\sqrt2\,\pi}{81},\qquad F=-\sqrt2\,\pi .
+\end{equation}
+In \eqref{eq:Jone} the expression in square brackets becomes
+$(y^2-1)(5-y^2)/4$. Substituting $y=3r^2-2$ gives
+$J_1=\sqrt2$, and $J=2\sqrt2$ by \eqref{eq:JI}.
+Consequently $k^2=1/204$ and
+\[
+ L_{\ii}=\frac{45}{1156},\qquad L_{\oo}=\frac{5}{1224D}.
+\]
+This proves \eqref{eq:previ}--\eqref{eq:prevo} for the local problem.
+Also $F_1=0$ and $B'(0)=-1$. Since $u=0$ gives
+$\omega\to-\infty$, equation \eqref{eq:readduff} follows from
+\eqref{eq:centeredpower}.
+
+\subsection{Localization in the whole plane}\label{sec:localization}
+For \eqref{eq:duff} we show that every cycle is covered by this
+calculation. The argument will use only the unperturbed level sets
+on compact regular intervals, together with estimates at zero and
+infinity.
+
+\begin{prop}\label{prop:localization}
+For all sufficiently small $\e>0$ and $|u|$, every nonconstant
+periodic orbit of \eqref{eq:duff} meets the section of
+Lemma~\ref{lem:return} in $\II$.
+\end{prop}
+
+\begin{proof}
+Let $U_a(x)=x^2/2-2x^3/3+a x^4/4$ and use the energy
+$\dot x^2/2+U_a(x)$. At a minimum of $x$ we have $U_a'(x)<0$.
+A nonnegative minimum would have to be close to one, and
+$x-1/6$ would then be positive on the whole orbit, in contradiction
+to energy balance. At a maximum $U_a'(x)>0$, hence the maximum
+is positive. Each cycle therefore crosses $x=0$, $\dot x>0$
+exactly once by the winding argument of Lemma~\ref{lem:return}.
+Write $h_x$ for its kinetic energy there and $h_*=1/12$.
+We exclude three types of limits of $h_x$.
+
+\heading{Case 1. A positive finite limit different from $h_*$}
+At every fixed regular energy $h>0$ of $U=U_1$ let
+$Y=\sqrt{2(h-U(1-z))}$. Differentiating the polynomial $A$ above
+and using $(AQ)'=BQ$ gives
+\[
+ BY-(AY)'=(h-h_*)\frac{1-z}{Y}.
+\]
+The integral of $(1-z)/Y$ between the two turns is strictly positive.
+Indeed let $x_-(v)<0<x_+(v)$ be the solutions of $U(x)=v$.
+Substitution of $v=U(x)$ gives
+\begin{align*}
+ \int_{x_-(h)}^{x_+(h)}\frac{x\dd x}{\sqrt{2(h-U(x))}}
+ =\int_0^h\left(\frac1{(1-x_+(v))^2}
+          -\frac1{(1-x_-(v))^2}\right)\frac{\dd v}{\sqrt{2(h-v)}} .
+\end{align*}
+For $t=1-x_-(v)>1$,
+$U(1+t)-U(1-t)=2t^3/3>0$, so $|1-x_+(v)|<t$.
+The interior singularity if $v=h_*$ is of order
+$|v-h_*|^{-2/3}$ and is integrable. Thus the Hamiltonian half-work
+has the strict sign of $h-h_*$. The section displacement divided
+by $\e$ tends to twice this half-work under regular perturbation.
+It cannot vanish along the sequence.
+
+\heading{Case 2. $h_x\to0$}
+A fixed small energy sublevel about $x=0$ lies in $x<1/6$
+uniformly for $a$ close to one. It is forward invariant and the
+energy decreases strictly over any nontrivial time interval.
+This rules out such cycles.
+
+\heading{Case 3. $h_x\to\infty$}
+Put $r=h_x^{-1/4}$, $X=rx$, $\tau=t/r$. Starting at
+$(X,X')=(0,\sqrt2)$, with prime now denoting $d/d\tau$, we have
+\[
+ X''=-aX^3+2rX^2-r^2 X+\e(X-r/6)X'.
+\]
+The first return energy displacement is analytic near
+$(r,\e,u)=(0,0,0)$ by the regular orbit of the pure quartic
+potential. It vanishes for $\e=0$. It also vanishes for $r=0$,
+since the reflection $(X,X')\mapsto(-X,X')$ reverses time and
+the orbit meets its fixed line a second time transversely.
+Hence the displacement is $\e r$ times an analytic function.
+At $u=0$ the first derivative in $\e$ is twice the work with
+weight $X-r/6$ on the Hamiltonian half-orbit. In the potential
+\[
+ X^4/4-2rX^3/3+r^2X^2/2
+\]
+the translation $X=Y+2r/3$ eliminates the linear term in $r$.
+The translated weight is $Y+r/2$. Since the endpoints are ordinary
+turns with zero speed, the value of the analytic factor at the origin is
+\[
+ 2(2/3-1/6)\int_{-\sqrt2}^{\sqrt2}\sqrt{2(1-Y^4/4)}\dd Y>0.
+\]
+This excludes the third case.
+
+We conclude that $h_x\to h_*$ along every sequence of cycles.
+The limiting orbit from $x=0$ to $x=1-q$ is regular and transverse
+there. Its energy in the $z$ coordinate tends to zero, proving
+the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorems~\ref{main:gap}--\ref{main:compare}]
+By \eqref{eq:duffvalues}, Theorem~\ref{th:bound} and
+Corollary~\ref{cor:arc} apply with $F<0$.
+Theorem~\ref{th:compare} and Corollary~\ref{cor:paired}
+apply with $2L_{\oo}/3=5/(1836D)$. By
+Proposition~\ref{prop:localization} these conclusions hold for
+every cycle of \eqref{eq:duff}.
+\end{proof}
+
+\subsection{Changing the inner endpoint at fixed leading coefficients}
+For $F\ne0$ its sign decides whether analytic arcs attain the upper
+endpoint on the inner branch. We now vary that sign while keeping
+$k$ and $c$ in \eqref{eq:crude} fixed. This is possible for the
+general equations \eqref{eq:model}, even with polynomial changes
+to the damping that preserve any prescribed number of Taylor
+coefficients at the cusp.
+
+\begin{prop}\label{prop:sign}
+In the setting of Theorem~\ref{th:bound} fix $G$, an integer
+$m\ge1$ and a real number $F_*$. There exist polynomials $p$,
+arbitrarily small in $C^{0,1/2}[0,L]$, such that $p(z)=O(z^m)$
+at zero and $\widetilde B=B+p$ satisfies
+\[
+ \int_0^L\widetilde B Q\dd z=0,\qquad
+ C(\widetilde B)=C(B),\qquad D(\widetilde B)=D(B),\qquad
+ F(\widetilde B)=F_* .
+\]
+For any $1/2<\theta\le1$, $F$ is continuous in the
+$C^{0,\theta}[0,L]$ norm on dampings with fixed $B(0)$.
+\end{prop}
+
+\begin{proof}
+We first impose the three linear constraints. We then construct
+a direction preserving them in which $C$ has nonzero derivative
+and correct $C$ along that direction. Throughout the proof
+$F(p)$ and $D(p)$ denote the linear functionals
+\eqref{eq:fp} and \eqref{eq:CD} applied to a change $p$ in the
+damping, with $p(0)=0$.
+
+\heading{Step 1. Small polynomials with prescribed finite part}
+For $p(0)=0$ the change in $F$ is $\int_0^L p/Q\dd z$.
+If $\theta>1/2$ this is bounded in absolute value by
+$[p]_\theta\int_0^L z^\theta/Q\dd z$, where $[\,\cdot\,]_\theta$
+is the Hölder seminorm. At $\theta=1/2$ let
+\[
+ p_N(z)=c_N z^m(1-z/L)^N,\qquad
+ \int_0^L p_N/Q\dd z=1 .
+\]
+Integration on $[L/(2N),L/N]$ gives $c_N=O(N^{m-1/2})$.
+Since $\max_{[0,L]}z^r(1-z/L)^N=O(N^{-r})$ for fixed
+$r\ge0$, we have
+$\|p_N\|_\infty=O(N^{-1/2})$ and
+$\|p_N'\|_\infty=O(N^{1/2})$.
+For $P_n=n^{-1}\sum_{j=1}^n p_{4^j}$, this gives
+\[
+ |P_n(x)-P_n(y)|
+ \le \frac{C_{12}}n\sum_{j=1}^n\min(2^{-j},2^j|x-y|)
+ \le \frac{C_{13}}n\sqrt{|x-y|}.
+\]
+Indeed the two geometric sums split at $2^j=|x-y|^{-1/2}$
+when $x\ne y$. Thus $P_n\to0$ in $C^{0,1/2}$, while
+$\int_0^L P_n/Q\dd z=1$.
+
+The two integrals against $Q$ and $W/Q$ are independent on
+$z^m\mathbb R[z]$. Otherwise, by polynomial density in $C[0,L]$,
+a nontrivial linear combination of $Q^2$ and $W$ would vanish
+identically. Their orders at zero are three and one. Using two
+fixed polynomials from this space with invertible moment matrix,
+we can subtract a linear combination from $P_n$ to annul both
+integrals. The coefficients tend to zero by uniform convergence.
+The integral against $1/Q$ of the resulting polynomial tends to
+one. Multiplying by a bounded scalar gives polynomials $q_n\to0$
+in $C^{0,1/2}$ preserving balance and $D$, with
+$F(B+q_n)=F_*$ exactly.
+
+\heading{Step 2. A variation of the cubic coefficient}
+On continuous balanced weights, $C$ is a continuous homogeneous
+cubic polynomial in the uniform norm. Indeed \eqref{eq:ANW}
+bounds $A$ by a constant times $z$ at zero and $L-z$ at $L$,
+and $N$ by a constant times $z^2$ at zero, uniformly on bounded
+sets. The integral in \eqref{eq:CD} therefore converges by
+domination. The same bounds apply after polarization.
+
+On balanced changes $p\in z^m\mathbb R[z]$, we claim that the
+three functionals $F(p)$, $D(p)$ and $C'(B)[p]$ are independent.
+A linear relation would also hold for balanced $p=z^m f$ with
+$f$ continuous. In fact one can approximate $f$ uniformly by
+polynomials and subtract a constant tending to zero from each
+to restore balance. All three functionals are continuous in
+$\|f\|_\infty$ since $m\ge1$.
+
+Write $\gamma=Q'/Q$. For every polynomial $R_0$ use the balanced
+test function
+\[
+ a=z^{m+1}(L-z)R_0(z),\qquad p=a'+\gamma a .
+\]
+Here $pQ=(aQ)'$ and $p/z^m$ extends continuously to the endpoints.
+This variation adds $a$ to $A$. Since $N'=\gamma A^2$, the first
+variation of $N$ is $\int_0^z2\gamma A a\dd y$.
+Integrating by parts in the terms involving $a'$ and interchanging
+the two integrals in the variation of $N$, we obtain
+\begin{align*}
+ F(p)&=\int_0^L a\,\frac{2\gamma}{Q}\dd z,\qquad
+ D(p)=\int_0^L a\,\frac{2\gamma W-W'}{Q}\dd z,\\
+ C'(B)[p]&=\int_0^L a\left(
+       \frac{\gamma(2N-A^2)}{Q}+2\gamma A\int_z^L\frac BQ\dd y
+                          \right)\dd z .
+\end{align*}
+The boundary factors $a/Q$ vanish at both ends. The integrals
+are absolutely convergent by the endpoint bounds on $A,N$ and
+the simple poles of $\gamma$. At zero
+$A\sim2bz/5$ and $N\sim3b^2z^2/25$, so the respective kernels
+multiplying $a$ are asymptotic to
+\[
+ \frac{3}{\alpha z^{5/2}},\qquad
+ \frac{2}{\alpha z^{3/2}},\qquad
+ \frac{63b^2}{25\alpha\sqrt z} .
+\]
+These distinct powers preclude a linear relation. Indeed after
+multiplication by $z^{m+1}(L-z)$ such a relation would integrate
+to zero against every $R_0$, hence vanish on $(0,L)$ by polynomial
+density. This proves the claim.
+
+\heading{Step 3. Preserving $C$}
+By Step~2 there is a fixed balanced polynomial $p_0$ divisible
+by $z^m$ with $F(p_0)=D(p_0)=0$ and $C'(B)[p_0]=1$.
+The cubics $t\mapsto C(B+q_n+t p_0)-C(B)$ converge coefficientwise
+to a polynomial with a simple zero at zero. Hence they have real
+zeros $t_n\to0$. The changes $p=q_n+t_n p_0$ have all the required
+properties.
+\end{proof}
+
+In particular, starting with \eqref{eq:duffB} and choosing $F_*>0$
+changes the inner range to $\mathbb Q\cap[0,3/2)$ for local cycles.
+The outer range is unchanged.
+
+\subsection{Successive cancellations in the inner boundary}\label{sec:vanish}
+When $F=0$, the first logarithm in \eqref{eq:innerloc} disappears.
+The next two tests involve a local derivative and a second
+integral over the large loop. Define
+\begin{equation}\label{eq:Gamma}
+ \Gamma=\frac{18J b^2}{35}\left(\phi'(0)-\frac{2B'(0)}b\right),
+ \qquad
+ \Xi(\zeta)=\operatorname{fp}\int_0^L
+    \frac{B(A^2-N+\zeta W)}{Q^3}\dd z .
+\end{equation}
+The finite part here is the constant term of the integral from
+$r$ to $L-\delta$ as the two positive cutoffs tend to zero
+independently. The functions $A,N,W$ are analytic up to both
+ends by \eqref{eq:ANW} and balance. In particular, near $L$ we
+may write $AQ=-\int_z^L BQ\dd y$. The integrand in
+\eqref{eq:Gamma} thus has expansions in half-integer powers
+outside $\mathbb Z$, so the constant is well defined.
+
+If these tests also give zero, we need one more local coefficient.
+With $[z^{-1}]$ denoting the coefficient at $z=0$, put
+\begin{equation}\label{eq:upsilon}
+ \begin{aligned}
+ I_\zeta(z)&=\int_0^z\frac{B(N-\zeta W)}{Q}\dd y,\\
+ \Upsilon(\zeta)&=[z^{-1}]\, B
+       \left(\frac{3A(N-\zeta W)-A^3}{Q^4}
+          -\frac{I_\zeta}{Q^3}\right).
+ \end{aligned}
+\end{equation}
+Since $I_\zeta(z)=O(\sqrt z)$, only finitely many Taylor
+coefficients at zero enter $\Upsilon$. Both $\Xi$ and $\Upsilon$
+are affine in $\zeta$. Primes on these functions denote derivatives
+in $\zeta$, so $\Xi'$ is the finite part of $\int_0^L BW/Q^3\dd z$.
+
+\begin{thm}\label{th:vanish}
+Under the assumptions of Theorem~\ref{th:bound}, the inner
+boundary has, for every integer $M\ge4$, an expansion
+\begin{equation}\label{eq:zeroF}
+ u_{\ii}=\sum_{m=4}^M \e^{m/2}p_m(\LL)+o(\e^{M/2})
+\end{equation}
+with real polynomials $p_m$. The terms with $m<8$ form
+$\e^2\Pi(\sqrt\e)$. If all $p_m$ are constant, the series
+converges to $u_{\ii}$ for small $\sqrt\e$. The first possible
+logarithmic terms are as follows.
+\begin{equation}\label{eq:threelogs}
+\begin{array}{c|c|c}
+ \text{condition} & m & p_m(X)-p_m(0)\\ \hline
+ \text{always}&8& K F k^2 X/D\\
+ F=0&9&\Gamma k^{5/2}X/D\\
+ F=\Gamma=0&10,11&0\\
+ F=\Gamma=0&12& K k^2 \Xi(k^2)X/D\\
+ F=\Gamma=\Xi(k^2)=0&13&
+ c\big(\Upsilon(k^2)+K k^2\Xi'/D\big)X
+\end{array}
+\end{equation}
+\end{thm}
+
+\begin{proof}
+Appendix~\ref{app:higher} gives the full expansion \eqref{eq:fullexp}
+of $\Phi_{\ii}(\e,\e^2\zeta)$ and the coefficients
+\eqref{eq:logcoeff}. The leading term after division by $\e^2$
+is $C-D\zeta$. We solve for $\zeta$ successively in powers of
+$\sqrt\e$, starting at $\zeta=k^2$. At order $\e^{(m-4)/2}$
+the unknown polynomial $p_m$ enters only as $-D p_m$.
+The other contributions are polynomials in $\LL$ by Taylor
+expansion of the analytic coefficients in $\zeta$. Truncating at
+$m=M$ gives a residual $o(\e^{M/2})$ in the original displacement,
+hence the same error in $u$ by \eqref{eq:der}. These substitutions
+are valid to each fixed order since a positive power of $\e$
+dominates any polynomial in $\LL$.
+
+Up to $m=8$ the result follows from \eqref{eq:innerloc}.
+At the indicated orders $9$ through $12$, all lower $Q_j$ are
+independent of $X$ for every $\zeta$ near $k^2$ under the
+corresponding hypotheses in \eqref{eq:threelogs}. Hence
+$p_m(X)-p_m(0)=(Q_m(k^2,X)-Q_m(k^2,0))/D$ by
+\eqref{eq:logcoeff}. At $m=13$ the substitution in $Q_{12}$
+also contributes. Indeed, when $\Xi(k^2)=0$,
+\[
+ K\zeta\Xi(\zeta)=K k^2\Xi' c\sqrt\e+O(\e)
+ \quad\text{for }\zeta=k^2+c\sqrt\e+O(\e).
+\]
+Adding $J k^{5/2}\Upsilon(k^2)$ to the coefficient of $\sqrt\e$
+and dividing by $D$ proves the last row since $c=J k^{5/2}/D$.
+
+If every $p_m$ is constant, we must still prove convergence.
+In Section~\ref{app:convergence} we
+continue the turn potentials and then the zero in
+$w=-\log\sqrt\e$. The uniqueness principle for bounded
+holomorphic functions on quadratic domains implies that the
+continued zero is $2\pi i$-periodic in this case. It therefore
+gives an analytic function of $\sqrt\e$ at zero, as proved there.
+\end{proof}
+
+Thus even in the absence of logarithms, an analytic arc cannot
+differ from the inner boundary by less than every power of $\e$
+unless it lies on that boundary. The following conclusion covers
+all analytic dampings satisfying our assumptions.
+
+\begin{cor}\label{cor:all}
+In the setting of Theorem~\ref{th:vanish}, on every analytic
+arc carrying local cycles $m\to1$ and $R$ has a finite rational
+limit. The outer range is always $\mathbb Q\cap[0,1)$.
+
+If $M$ is the least index with $p_M$ nonconstant, let its
+degree be $h$ and its leading coefficient be $a_h$. Set
+$\ell_*=(M-5)/2$. The conclusions of Theorem~\ref{main:arcs}
+hold with $b$ in place of $5/6$ and with inner range
+\[
+ \mathbb Q\cap[0,\ell_*]\quad(a_h>0),\qquad
+ \mathbb Q\cap[0,\ell_*)\quad(a_h<0).
+\]
+On analytic arcs \eqref{eq:powerlaw} and \eqref{eq:interior} hold
+with the same realizations up to the new inner endpoint, excluding
+the endpoint itself from \eqref{eq:interior}. At the endpoint
+when $a_h>0$, every smooth nonflat arc attaining it satisfies
+\begin{equation}\label{eq:lastoffset}
+ \TT=\ell_*\LL+(1-h)\log\LL+
+      \log\frac{576\, b\,\ell_* k^{5/2}}{2\sqrt2\,D a_h}+o(1).
+\end{equation}
+If all $p_m$ are constant, the inner range on analytic arcs is
+$\mathbb Q\cap[0,\infty)$. Equations \eqref{eq:powerlaw} and
+\eqref{eq:interior} again hold, with polynomial realizations for
+all these limits. In this case even smooth nonflat arcs carrying
+inner cycles can have $R\to\infty$ and any prescribed multiplier
+limit in $[1,\infty]$.
+\end{cor}
+
+\begin{proof}
+We repeat the comparison of Corollary~\ref{cor:arc} at the inner
+boundary. For a finite first index $M$, a nonflat arc agreeing
+through order $5/2$ either differs at a rational power
+$5/2<p<M/2$ or satisfies
+$u_{\ii}-u\sim a_h\e^{M/2}\LL^h$.
+In the latter case it carries an inner cycle exactly when $a_h>0$.
+This gives the ranges and \eqref{eq:lastoffset} by
+\eqref{eq:constant}. For an interior positive limit, subtract
+$A_0\e^p$ from the polynomial part through $m=M-1$, then clear
+denominators as in Corollary~\ref{cor:periodforms}. This permits
+every $A_0>0$. For $a_h>0$ the polynomial part alone realizes
+the endpoint. The proof for $R\to0$, the outer comparisons and
+the constructions of flat arcs are unchanged.
+
+If all $p_m$ are constant, the same construction works for every
+rational $p>5/2$ by truncating at any $M>2p$. Conversely $u_{\ii}$
+is analytic in $\sqrt\e$ by Theorem~\ref{th:vanish}. On an analytic
+arc both $u$ and $u_{\ii}$ are therefore analytic in a common
+fractional power of $\e$, as in Step~1 of Corollary~\ref{cor:arc}.
+If they agree to all orders the arc lies on the connection and
+carries no cycles. In every other case the first differing power
+gives a finite rational limit and $m\to1$ by
+Theorem~\ref{th:period}. For the smooth nonflat examples take
+$\e=\eta^2$ and subtract from $u_{\ii}$ one of the three distances
+in Step~2 of Corollary~\ref{cor:arc} giving $R\to\infty$.
+Each distance extends smoothly and flatly at $\eta=0$.
+\end{proof}
+
+For finite $M$, the regularity threshold in
+Corollary~\ref{cor:holder} on the inner side with $\e=t^2$
+becomes $C^{M-1,1}$. Indeed, the remainder after $m=M$ in
+\eqref{eq:zeroF} is $O(t^{M+3/4})$ by the expansion one order
+further. By \eqref{eq:pl}, applied in $w=-\log t$ with
+$\theta$ close to one, it is $O(|t|^{M+1/2})$ in a fixed
+sector. Hence its $j$th derivative is $O(t^{M+1/2-j})$
+by Cauchy's estimate. The $M$th derivative of the leading
+logarithmic term is $O(1+|\log t|^h)$. Integration gives
+$u_{\ii}(t^2)\in C^{M-1,\theta}$ for every $0<\theta<1$,
+which permits all multiplier limits as in
+Corollary~\ref{cor:holder}. A $C^{M-1,1}$ Taylor remainder
+is $O(t^M)$ and cannot match the logarithm, so $m\to1$
+along any such graph carrying inner cycles.
+
+In particular the possible finite upper endpoints are half-integers.
+For $F=0$, $\Gamma\ne0$ the endpoint is $2$, attained for
+$\Gamma>0$. For $F=\Gamma=0$, $\Xi(k^2)\ne0$ it is $7/2$,
+attained for $\Xi(k^2)<0$ since $K<0$. The last row of
+\eqref{eq:threelogs} will give endpoint $4$ for a quartic
+damping.
+
+\subsection{Determining and varying the signs}\label{sec:signs}
+In each row of \eqref{eq:threelogs}, $p_m'$ denotes the derivative
+with respect to $X$ and equals the coefficient of $\LL$ in
+$p_m(\LL)$. The sign of $p_8'$ is $-\operatorname{sgn}F$
+since $K<0$. If $F=0$, then $p_9'$ has sign
+$\operatorname{sgn}\Gamma$. We can perform these tests using
+either $T,m$ on the single graph $u=0$ or the energy dependence of
+the work at $u=\e=0$.
+
+Along $u=0$, $\log m/(\e T)\to b$, and \eqref{eq:centeredpower} then
+gives $2I_B$ and $-4\sqrt3\,\pi B'(0)$ as the constant and the
+coefficient of $1/T$ in $\log m/\e-bT$. Together with $F_1$ and
+$\phi'(0)$ from the restoring force these determine $F$ and
+$\operatorname{sgn}\Gamma$.
+
+For the Hamiltonian half-work $M(h)$ we have, as $h\downarrow0$,
+\begin{equation}\label{eq:readsigns}
+ M(h)=\tfrac65 a_+ h^{5/6}+Fh+a_7h^{7/6}+o(h^{7/6}),
+ \qquad \operatorname{sgn}a_7=\operatorname{sgn}\Gamma .
+\end{equation}
+The powers in this expansion occur in the cuspidal Melnikov
+integral of \cite{HZY}, as recorded in \cite[Section~2, Lemma~1]{LH}.
+To check the sign with our normalization, recall the coordinate
+$y=(-3V(z,0))^{1/3}=z+\phi'(0)z^2/4+O(z^3)$ and
+$B(z)\dd z=(b+yE(y))\dd y$. Hence $E(0)=B'(0)-b\phi'(0)/2$.
+The regular part and the constant weight $b$ in that calculation
+have errors $O(h)$ in $M'(h)$, by analyticity and by expanding
+the tail of $(v^3+1)^{-1/2}$, respectively.
+Scaling $y=\delta v$, $\delta=(3h)^{1/3}$, in the remaining
+difference gives
+\[
+\begin{aligned}
+ &\lim_{h\downarrow0}\frac{M'(h)-a_+h^{-1/6}-F}{\sqrt\delta}\\
+ &\qquad=\frac{E(0)}{\alpha}\left[
+   \int_{-1}^0\frac{v\dd v}{\sqrt{v^3+1}}+
+   \int_0^\infty\left(\frac v{\sqrt{v^3+1}}-\frac1{\sqrt v}\right)\dd v
+ \right].
+\end{aligned}
+\]
+Indeed both integrands are integrable, so we may replace
+$E(\delta v)$ by $E(0)$ in the limit. Both integrals are
+negative. Since $\Gamma=-36J b E(0)/35$, integration proves
+\eqref{eq:readsigns}.
+
+For concrete examples take the restoring force in
+\eqref{eq:duffB} and the two dampings
+\begin{align*}
+ B_-&=1+3z-\tfrac{17}2 z^2+4z^3,\\
+ B_+&=1-z+18z^2-\tfrac{93}2 z^3+27z^4 .
+\end{align*}
+The functions $A$ in \eqref{eq:ANW} are
+\[
+ A_-=\frac{z(3z-4)}{90}(20z^2-27z-9),\qquad
+ A_+=\frac{z(3z-4)}{420}(540z^3-425z^2-6z-42).
+\]
+Indeed $(A_\pm Q)'=B_\pm Q$ and both products $A_\pm Q$
+vanish at the endpoints. Using \eqref{eq:beta} for
+$B_\pm$, $B_\pm W$ and $B_\pm N_\pm$ gives $F=0$ and
+\[
+\begin{array}{c|ccc}
+ & C/(\sqrt2\,\pi)& D/(\sqrt2\,\pi)&
+       \phi'(0)-2B'(0)/b\\ \hline
+ B_- & 1928/492075 & 85/243 & -7\\
+ B_+ & 236911/16074450 & 79/162 & 1
+\end{array}
+\]
+Thus both endpoint rules occur. Moreover, taking $m\ge2$ and
+$F_*=0$ in Proposition~\ref{prop:sign} at the original Duffing
+damping preserves $\phi'(0)-2B'(0)/b=7/5$. Hence the endpoint
+can change from $3/2$ to $2$ with $k,c$ fixed.
+
+\subsection{Bounds in terms of the damping}\label{sec:degree}
+The tests in \eqref{eq:threelogs} concern the first few orders.
+We now give a condition ensuring that a logarithm occurs at some
+finite order. It uses the local damping in the potential
+coordinate of \eqref{eq:readsigns} and moments over the loop.
+Write
+\begin{equation}\label{eq:degreecoeff}
+ \begin{aligned}
+ y&=(-3V(z,0))^{1/3},\qquad B(z)\dd z=f(y)\dd y,\qquad
+    f(y)=\sum_{i\ge0}f_i y^i\quad\text{near }0,\\
+ \mu_r&=2^r\binom{1/2}{r}\operatorname{fp}\int_0^L B Q^{1-2r}\dd z
+            \qquad(r=0,1,2,\ldots).
+ \end{aligned}
+\end{equation}
+The finite parts exist as in \eqref{eq:Gamma}. In particular
+$\mu_0=0$ by balance and $\mu_1=F$. Also
+$f_1=B'(0)-b\phi'(0)/2$.
+
+\begin{thm}\label{th:degree}
+In the setting of Theorem~\ref{th:vanish} put
+\begin{equation}\label{eq:firstpair}
+ j=\min\{m\ge0\mid f_{3m+1}\ne0\ \text{or}\ \mu_{m+1}\ne0\},
+ \qquad\min\varnothing=\infty .
+\end{equation}
+If $j<\infty$, some $p_M$ with $M\le8j+9$ is nonconstant.
+In particular the inner endpoint of Corollary~\ref{cor:all}
+is at most $4j+2$.
+
+For any $j$, if $F=\Gamma=\Xi(k^2)=0$ and
+$\Upsilon'+K\Xi'/D=0$, then all
+$p_m$ through $m=13$ are constant, and
+\begin{equation}\label{eq:lasttwo}
+ p_{14}'=\frac{4K k^5\mu_2}{3D},\qquad
+ p_{15}'=\frac{2304}{455}\,b c k^3 f_4\quad\text{if }\mu_2=0 .
+\end{equation}
+In particular if $j=1$, the inner endpoint is at most five.
+
+Suppose $\phi(z)=1-z$ and $B$ is polynomial of degree $d_B\ge2$.
+Then the inner endpoint is finite and at most
+$4\lfloor d_B/2\rfloor-2$. This holds for every unfolding
+$\psi$ satisfying the hypotheses.
+\end{thm}
+
+\begin{proof}
+Section~\ref{app:bound} gives the estimate $M\le8j+9$ and
+\eqref{eq:lasttwo}. The argument
+uses the following consequence of the logarithmic terms in the
+individual turn potentials. Even if their difference contains no
+logarithms up to a high order, each potential varies at order
+$\e^4$ under differentiation in $\LL$. By comparing successive
+derivatives of the two expansions we obtain the bound on $M$.
+When $\Gamma=0$ we also obtain $\Upsilon(0)=0$ in
+Section~\ref{app:bound}. Hence $p_{13}'=0$ by
+\eqref{eq:threelogs} under the hypotheses of
+\eqref{eq:lasttwo}. For $j=1$ at least one of $\mu_2,f_4$
+is nonzero, giving $M\le15$.
+
+For the polynomial assertion, $L=4/3$ and $Q^2=z^3(L-z)/2$.
+Write $d=d_B$, $B(z)=\sum_{i=0}^d b_i z^i$, and consider
+\begin{equation}\label{eq:momentP}
+ P(X)=\sum_{i=0}^d b_i L^i
+ \prod_{v=0}^{i-1}(3X+1-v)\prod_{v=i}^{d-1}(4X+2/3-v).
+\end{equation}
+The polynomial has degree at most $d$, and $P(-1/3)\ne0$
+since only the $i=0$ term contributes there. We count zeros
+of $P$ in three distinct classes modulo one.
+
+At a nonnegative integer $m$ we have
+$f_{3m+1}=0$ exactly when $P(m)=0$. Indeed
+$y=z(1-z/L)^{1/3}$, so taking the residue of
+$f(y)\dd y/y^{3m+2}$ gives
+\[
+ f_{3m+1}=[z^{3m+1}]B(z)(1-z/L)^{-m-2/3}.
+\]
+After division by the nonzero contribution for $B=1$, the
+coefficient for $B=z^i$ equals
+$L^i\prod_{v=0}^{i-1}\frac{3m+1-v}{4m+2/3-v}$. This gives the first
+class of zeros by \eqref{eq:momentP}.
+
+Next, for $0\le r\le d_0=\lfloor(d+3)/4\rfloor$, we have
+$\mu_r=0$ exactly when $P(r-7/6)=0$. To see this, the
+contribution of $z^i$ to $\mu_r$ is, up to a common nonzero
+factor,
+\[
+ L^i\frac{\Gamma(i+5/2-3r)}{\Gamma(i+4-4r)}.
+\]
+Here and below $\Gamma(\cdot)$ denotes Euler's gamma function,
+and a reciprocal gamma factor is zero at a pole. This formula
+follows by $z=Lv$ in \eqref{eq:degreecoeff}, using the beta
+integral continued to its two half-integer arguments. Indeed
+Taylor subtraction at each end gives this continuation, since
+for a subtracted power $v^{a-1}$ with $a\ne0$ both the finite
+part and the continued integral on $[0,\delta]$ equal
+$\delta^a/a$. Multiplying the gamma quotient by
+$(-1)^d\Gamma(d+4-4r)/\Gamma(5/2-3r)$ gives the two products
+in \eqref{eq:momentP} at $X=r-7/6$. The factor is finite and
+nonzero in the indicated range.
+
+Finally $P(p+1/3)=0$ for every integer $p\ge0$ with $4p+2<d$.
+Indeed $3X+1=3p+2$ and $4X+2/3=4p+2$ there. For $i>3p+2$
+the first product vanishes and for $i\le3p+2$ the second does.
+Thus if $j\ge\lfloor d/2\rfloor$, since $d_0\le\lfloor d/2\rfloor$,
+the three classes would give at least
+\[
+ \lfloor d/2\rfloor+d_0+1+\lfloor(d+1)/4\rfloor=d+1
+\]
+distinct zeros, a contradiction. This proves the bound.
+\end{proof}
+
+\subsection{Sharp bounds through degree five}\label{sec:sharp}
+For the Duffing restoring force the least degree of the damping
+can depend on whether the endpoint belongs to the set of limits.
+
+\begin{prop}\label{prop:sharp}
+Take $\phi(z)=1-z$, $\psi(z,u)=(1-z)^3$ and $L=4/3$.
+For polynomial dampings satisfying the local hypotheses of
+Section~\ref{sec:laws}, the following table gives all inner
+endpoints through degree five. Each entry gives the least degree
+for the indicated endpoint and choice of inclusion.
+\begin{equation}\label{eq:sharp}
+\begin{array}{c|cccc}
+ \text{endpoint}&3/2&2&7/2&4\\ \hline
+ \text{included}&1&4&4&4\\
+ \text{excluded}&3&3&4&5
+\end{array}
+\end{equation}
+\end{prop}
+
+\begin{proof}
+We may take $b=1$ by replacing $\e$ by $b\e$ and $B$ by $B/b$.
+Indeed $C,D$ are homogeneous of degrees three and one in $B$,
+so $k\e$ is unchanged and $\LL$ changes by a constant.
+We first consider degrees up to three. In degrees four and five
+we need to test whether the logarithmic coefficients $p_{12}'$
+and $p_{13}'$ in \eqref{eq:threelogs} can vanish successively.
+
+\heading{Degree at most three}
+Balance excludes a constant weight. For degree at most two
+we have $B=1-(6/5+14w/15)z+wz^2$ by \eqref{eq:beta}. Substitution
+of $A=z(3z-4)(-1/10+wz/15)$ in \eqref{eq:ANW} gives
+\[
+ \frac F{\sqrt2\pi}=-\frac{2(2w+9)}{15},\qquad
+ \frac C{\sqrt2\pi}
+  =\frac{2(76w^3-486w^2+594w+1215)}{1366875}.
+\]
+For $w\le-9/2$ we have $C<0$. Hence admissibility implies
+$F<0$, giving the attained endpoint $3/2$. The original
+Duffing equation gives the example of degree one.
+
+To exceed $3/2$ we need $F=0$. For degree at most three,
+this condition and balance give
+$B=1+3z+wz^2-(w+9/2)z^3$ by \eqref{eq:beta}. Thus
+$\Gamma<0$, and the endpoint is two and is excluded.
+The example $B_-$ in Section~\ref{sec:signs} has $C,D>0$.
+Adding a small negative multiple of $z^2-14z/15$ to $B_-$
+preserves balance and positivity of $C,D$ and gives $F>0$.
+This excludes the endpoint $3/2$ in degree three. The example
+$B_+$ gives the attained endpoint two in degree four.
+
+\heading{Quartic damping}
+To exceed two we need $F=\Gamma=0$. In degree at most four,
+the linear conditions of balance, $F=0$ and $B'(0)=-1/2$ give
+\begin{equation}\label{eq:Bw}
+\begin{aligned}
+ B_w&=1-z/2+wz^2-(w+51/2)z^3+189z^4/8,\\
+ A_w&=\frac{z(3z-4)}{360}
+        \big(405z^3-(20w+15)z^2-18z-36\big).
+\end{aligned}
+\end{equation}
+Indeed the two moment equations determine the coefficients of
+$z^3,z^4$ once $w$ is fixed, and $(A_w Q)'=B_w Q$.
+By \eqref{eq:beta},
+\begin{equation}\label{eq:CDw}
+ \frac C{\sqrt2\,\pi}=\frac{-13520w^2+492306w-4100319}{9447840},
+ \qquad
+ \frac D{\sqrt2\,\pi}=\frac{129-w}{243}.
+\end{equation}
+Consequently $C>0$ requires $12<w<24$, and both $C,D$ are
+positive on $[15,22]$ by concavity and the endpoint values.
+
+For the next integral we use the beta calculation in the proof
+of Theorem~\ref{th:degree}, now with $r=2$. For integers $m\ge0$
+it gives
+\begin{equation}\label{eq:beta3}
+ \operatorname{fp}\int_0^L\frac{z^m}{Q^3}\dd z
+  =
+ \begin{cases}
+ 0 & (m\le4),\\
+ 2\sqrt2\,L^{m-5}\mathrm B(m-7/2,-1/2)&(m\ge5).
+ \end{cases}
+\end{equation}
+We form $N_w$ by \eqref{eq:ANW} and apply \eqref{eq:beta3}
+to $B_w(A_w^2-N_w+\zeta W)$. Together with \eqref{eq:upsilon}
+this yields
+\begin{align}
+ \frac{\Xi(\zeta)}{\sqrt2\pi}
+ &=\frac{6875w-61578-(42000w+478800)\zeta}{25200},
+ & \Upsilon(\zeta)&=\frac{9(4w-47)}{14}\zeta .
+ \label{eq:XiQuartic}
+\end{align}
+For the second formula, the two residues in \eqref{eq:upsilon}
+both have constant term $3(16w+3)/160$ in $\zeta$. Their
+coefficients of $\zeta$ are $21(32w+609)/128$ and
+$15(160w+7773)/896$, respectively.
+
+By \eqref{eq:CDw} and \eqref{eq:XiQuartic},
+\[
+ \left.\frac{D\,\Xi(k^2)}{2\pi^2}\right|_{w=15}
+   =-\frac{20119}{56700},\qquad
+ \left.\frac{D\,\Xi(k^2)}{2\pi^2}\right|_{w=22}
+   =\frac{462920063}{992023200}.
+\]
+Thus the endpoint $7/2$ is attained at $w=15$ and excluded at
+$w=22$. For some intermediate $w$ we have $\Xi(k^2)=0$.
+In fact at every admissible zero, $\Xi'<0$ and
+$\Upsilon(k^2)>0$ since $w>12$. Thus $p_{13}'>0$ by
+\eqref{eq:threelogs}, giving the attained endpoint $4$.
+
+\heading{Quintic damping}
+It remains to show that $p_{12}'$ and $p_{13}'$ cannot both
+vanish and to realize $p_{13}'<0$ when $p_{12}'=0$.
+The linear conditions of balance and $F=\Gamma=0$ give
+\begin{equation}\label{eq:Bwh}
+ \begin{aligned}
+ B_{w,v}&=B_w+v(z^5-61z^4/24+55z^2/36),\\
+ A_{w,v}&=A_w+v z^3(3z-4)(27z^2-45z-55)/648 .
+ \end{aligned}
+\end{equation}
+For this calculation put $U=\Upsilon'$ and
+\[
+ \begin{gathered}
+ (\widehat C,\widehat D,X_0,X_1)=
+ \frac{1}{\sqrt2\pi}(C,D,\Xi(0),\Xi'),\\
+ P=\widehat D X_0+\widehat C X_1,\qquad
+ S_5=\widehat D U+K X_1 .
+ \end{gathered}
+\]
+Since $k^2=\widehat C/\widehat D$, we have
+$\Xi(k^2)=\sqrt2\pi P/\widehat D$. Thus by \eqref{eq:threelogs}
+\[
+ p_{12}'=\frac{K k^2}{\widehat D^2}P,
+ \qquad p_{12}'=0\ \Longleftrightarrow\ P=0 .
+\]
+When $P=0$, we use $\Upsilon(0)=0$ from Section~\ref{app:bound}
+and $\Upsilon(k^2)=k^2 U$ in the last row of \eqref{eq:threelogs}.
+This gives $p_{13}'=c k^2 S_5/\widehat D$, of the same sign
+as $S_5$ since $c,\widehat D>0$.
+Using \eqref{eq:beta}, \eqref{eq:beta3} and \eqref{eq:upsilon},
+we obtain
+\begin{equation}\label{eq:quintlin}
+ \begin{gathered}
+ \widehat D=\frac{1161-16v-9w}{2187},\qquad
+ X_1=-\frac{295v}{162}-\frac{5w}3-19,\\
+ U=\frac{81v+36w-423}{14}.
+ \end{gathered}
+\end{equation}
+
+First, $v=-200$ gives $P>0$ at $w=205$ and $P<0$ at $w=206$.
+On this interval $\widehat C,\widehat D>0$ and $S_5<0$.
+For instance on writing $w=205+x$, $0\le x\le1$, the coefficients
+of $1,x,x^2$ in $\widehat C$ lie in $(15,16)$, $(-1,0)$
+and $(0,1)$, and \eqref{eq:quintlin} gives $S_5<-750$.
+Thus degree five realizes the excluded endpoint $4$.
+
+To rule out $P=S_5=0$ with $C,D>0$, take $r=\widehat D>0$.
+Solving $S_5=0$ by \eqref{eq:quintlin} gives
+\begin{equation}\label{eq:paramS}
+ w=129-243r-16v/9,\qquad
+ v=\frac{243(4860r^2+5215r-4368)}{5(459r-1036)}.
+\end{equation}
+The numerator in \eqref{eq:paramS} is nonzero at $459r=1036$,
+which is therefore impossible. Write $a=459r-1036$.
+Since $S_5=0$ implies $X_1=-r U/K$, we need only the signs of
+\[
+ P_6=a^3\widehat C,\qquad P_7=a^4(X_0-\widehat C U/K).
+\]
+These are polynomials of degrees at most six and seven,
+respectively. Indeed $w,v$ have numerators of degree at most
+two over $a$, $\widehat C,X_0$ have total degree at most three
+in $w,v$, and $U=18(303750r-158369)/(5a)$.
+
+The following table gives the signs at rational values of $r$.
+For direct evaluation, form $N$ from \eqref{eq:Bwh} by
+\eqref{eq:ANW}, use \eqref{eq:beta} on $BN$ for $\widehat C$
+and \eqref{eq:beta3} on $B(A^2-N)$ for $X_0$.
+\[
+\begin{array}{c|rrrrrrrrrrrrr}
+ r&-3&0&.46&.49&.502&.52&.6&.744&3&4.12&4.5&5.125&6\\ \hline
+ P_6&-&+&+&-&+&+&+&+&-&-&+&-&-\\
+ P_7&+&-&+&+&+&-&+&-&-&+&+&+&-
+\end{array}
+\]
+There are six and seven sign changes, respectively, so each
+interval with a change contains exactly one zero of the indicated
+polynomial. All the roots have thus been counted. At the positive
+zeros of $P_7$ we have $\widehat C<0$. Indeed the first four are in
+$(0,0.460)$ and $(0.502,0.744)$, where $P_6>0$ and $a<0$.
+The other two lie in $(3,4.120)$ and $(5.125,6)$, where
+$P_6<0$ and $a>0$.
+This excludes simultaneous cancellation and proves \eqref{eq:sharp}.
+\end{proof}
+
+\heading{Dependence on the unfolding}
+The restriction on $\psi$ in Proposition~\ref{prop:sharp} matters.
+Keep $\phi=1-z$ but allow polynomial $\psi$ with $\psi(0,0)=1$.
+Then the largest inner endpoint for degree at most five in $B$
+is five and is excluded. The other additional possibility is
+$9/2$, with either choice of inclusion.
+
+Again normalize $b=1$. In degree one we have $j=0$ since
+$F\ne0$ by \eqref{eq:duffvalues} and balance fixes $B$ up to a
+factor. In degrees two through five, $j\le1$ by the proof of
+Theorem~\ref{th:degree}. If $F=\Gamma=0$ we again have
+\eqref{eq:Bwh}, since the two conditions and balance are
+independent of $\psi$. By \eqref{eq:beta3},
+$\mu_2=\sqrt2\pi v$. If $v=0$ the residue calculation after
+\eqref{eq:momentP} gives
+\[
+ f_4=[z^4]B_w(z)(1-3z/4)^{-5/3}=-1001/128.
+\]
+Thus when $p_{12}'=p_{13}'=0$ in \eqref{eq:threelogs},
+\eqref{eq:lasttwo} gives $9/2$ for $v\ne0$
+and the excluded endpoint five for $v=0$.
+
+We show that both cancellations can be imposed. Fix $w=15$
+and $v$ of either sign sufficiently small, or $v=0$, so that
+$C>0$. We may prescribe $D>0$, $\Xi'$ and $\Upsilon'$
+independently by choosing $W$ polynomial with $W(0)=0$, $W'(0)=1$
+and taking $\psi(z,u)=W'(z)$. Indeed replacing $W$ by
+$W+z^4$ changes $\Upsilon'$ by
+\[
+ \frac{b^2}{\alpha^4}\left(\frac27-\frac65\right)
+    =-\frac{72b^2}{35}
+\]
+by \eqref{eq:upsilon}. Adding $z^5(L-z)$ times any polynomial
+leaves $\Upsilon'$ unchanged. On these further variations the
+two moment functionals for $D,\Xi'$ are independent. Otherwise
+the integrable density $z^5(L-z)B(a_1 Q^2+a_2)/Q^3$ for
+constants $a_1,a_2$ not both zero would have integral zero
+against every polynomial. It would vanish by polynomial
+approximation. This is impossible since $Q^2$ is nonconstant.
+
+Taking $\Xi'=-\Xi(0)/k^2$ and $\Upsilon'=-K\Xi'/D$ now gives
+the required cancellations. Reversing the sign of $v$ gives
+both signs of $p_{14}'$. With $v=0$ we can also prescribe either
+sign of $p_{13}'$ by varying $\Upsilon'$ alone. Whether all
+$p_m$ can be constant for a general analytic damping and
+restoring force in Theorem~\ref{th:degree} remains open here.

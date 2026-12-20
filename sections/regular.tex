@@ -1,0 +1,229 @@
+\section{Periods away from the homoclinic curves}\label{sec:regular}
+
+We have located the homoclinic curves using saddle separatrices.
+To find the cycle when its minimum stays away from the saddle on
+the relevant scale, we instead prescribe an ordinary minimum.
+This gives the period even for $u\le0$, where the split saddle is
+absent. It also completes the count in Theorem~\ref{th:bound}.
+
+\subsection{A limit integral for an ordinary minimum}
+Fix $P_0\ge0$. For $t>\sqrt{P_0}$ or $t<-2\sqrt{P_0}$, take the
+positive root $w_{t,P_0}$ in \eqref{eq:profilew}. Define
+\begin{align}
+ \MM(t,P_0)&=b\lim_{M\to\infty}
+ \left[\int_t^M w_{t,P_0}(y)\dd y
+   -\int_0^M\left(\alpha y^{3/2}-\frac{P_0}{\alpha\sqrt y}\right)\dd y\right],
+ \label{eq:profile}\\
+ \tau(t,P_0)&=2\int_t^\infty\frac{\dd y}{w_{t,P_0}(y)} .
+ \label{eq:scaledT}
+\end{align}
+The difference of the integrands in \eqref{eq:profile} is
+$O(y^{-3/2})$ at infinity. The two subtractions remove the balanced
+work and the linear response to $u$.
+
+\begin{lem}\label{lem:ordinary}
+Let $l\downarrow0$, $\e=O(l)$ and $u/l^2\to P_0$.
+For an ordinary trial minimum $r=lt$ as in Lemma~\ref{lem:exp},
+\begin{equation}\label{eq:ordinary}
+ \Phi(lt)=C\e^2-Du+l^{5/2}\MM(t,P_0)+o(l^{5/2}).
+\end{equation}
+The expansion is uniform on compact subsets of both $t$ intervals.
+A cycle whose minimum is $lt$ in such a compact set satisfies
+$\sqrt l\,T=\tau(t,P_0)+o(1)$ and $\log m\sim b\e T$.
+\end{lem}
+
+\begin{proof}
+In the Hamiltonian integral $M_r$ subtract the integral of
+$B(Q-uW/Q)$ on $[0,L]$, whose value is $-uD$. From $q$ to the
+large turn the difference is $O(l^3)$ by \eqref{eq:event}, since
+$V(r,u)=O(l^3)$ and $\partial_u\JJ(0,0,0)=-\int_q^L BW/Q\dd z$.
+On $Ml\le z\le q$,
+\[
+ Y^2=Q^2-2uW+O(l^3),\qquad
+ |Y-Q+uW/Q|\le C_6(l^3z^{-3/2}+l^4 z^{-5/2}).
+\]
+The integrated tail divided by $l^{5/2}$ is $O(M^{-1/2})$.
+On $z\le Ml$, scale $z=ly$. The speed divided by $l^{3/2}$
+converges to $w_{t,P_0}$ on $[t,M]$. For the subtractions the
+scaled limit is the second integrand in \eqref{eq:profile}, with
+an integrable $O(y^{-1/2})$ bound near zero. Letting $M\to\infty$
+gives the scaled difference $\MM(t,P_0)$. The rate for $C_r$ in
+Lemma~\ref{lem:exp} proves \eqref{eq:ordinary}.
+
+For the actual time the two speeds obey
+$v_{\pm\e}/Y=1+O(\e/\sqrt l)$ by \eqref{eq:fix}.
+The reciprocal of the scaled speed is bounded by a constant times
+$(y-t)^{-1/2}$ on the initial compact interval and by $C_7y^{-3/2}$
+on the tail. The regular part beyond $q$ has bounded time. This
+proves the limit for $T$ by integration, and the same bounds with
+$B(ly)\to b$ give the assertion about $m$ by \eqref{eq:div}.
+\end{proof}
+
+\subsection{Locating the actual minimum}
+For each $P_0$ the range of \eqref{eq:profile} on each interval can
+be determined without solving a return equation. Differentiation gives
+\begin{equation}\label{eq:profileder}
+ \partial_t\MM(t,P_0)=-\tfrac b2(t^2-P_0)\tau(t,P_0)<0 .
+\end{equation}
+There is no boundary term at the simple zero of $w_{t,P_0}$.
+The derivative is integrable there and at infinity, locally uniformly
+in $t$ after translating the lower endpoint. At the two limiting
+turns $\sqrt{P_0}$ and $-2\sqrt{P_0}$ the integral in \eqref{eq:profile}
+extends continuously, with respective values
+\begin{equation}\label{eq:ends}
+ J P_0^{5/4},\qquad 2J P_0^{5/4}.
+\end{equation}
+For $P_0=0$ both values vanish directly. For $P_0>0$, the calculation
+of $M_r+uD$ in Lemma~\ref{lem:ordinary} applies at $r=s$ as well,
+since it uses only convergence of speeds on compact intervals and
+a tail bound. With $u=l^2P_0$, \eqref{eq:Mexp} then gives the
+first value. The other integral adds the small lobe, of limiting
+work $JP_0^{5/4}$ by \eqref{eq:Jd}. At infinity the scaling
+$\MM(t,P_0)=|t|^{5/2}\MM(\operatorname{sgn}t,P_0/t^2)$
+and \eqref{eq:profileder} at $P_0=0$ give limits $-\infty$ as
+$t\to+\infty$ and $+\infty$ as $t\to-\infty$.
+
+We can now give the leading period throughout the range where
+$\TT$ stays bounded. Write
+\begin{equation}\label{eq:omega}
+ \omega=\frac{u-k^2\e^2}{\e^{5/2}} .
+\end{equation}
+The following two scalings cover all limits of $\omega$ off the
+closed interval $[c,2c]$.
+\begin{equation}\label{eq:scales}
+\begin{array}{c|ccc}
+ \text{limit of }\omega & l & P_0 & v_0\\ \hline
+ v\in(-\infty,c)\cup(2c,\infty)& \e & k^2 & v\\
+ \pm\infty & |u-k^2\e^2|^{2/5} & 0 & \pm1
+\end{array}
+\end{equation}
+In both rows $u/l^2\to P_0$ and $(u-k^2\e^2)/l^{5/2}\to v_0$.
+In the second row $l/\e\to\infty$.
+
+\begin{prop}\label{prop:profile}
+For either row of \eqref{eq:scales}, there is a unique local cycle
+for all sufficiently small parameters along the specified approach.
+Its minimum $z_{\min}$ and its period satisfy
+\begin{equation}\label{eq:actualmin}
+ z_{\min}/l\longrightarrow t_*,\qquad
+ \sqrt l\,T\longrightarrow\tau(t_*,P_0),\qquad
+ \MM(t_*,P_0)=D v_0 .
+\end{equation}
+Here $t_*>\sqrt{P_0}$ for $\omega\to v<c$ or $\omega\to-\infty$,
+and $t_*<-2\sqrt{P_0}$ for $\omega\to v>2c$ or $\omega\to+\infty$.
+Also $\log m\sim b\e T$.
+\end{prop}
+
+\begin{proof}
+The ranges in \eqref{eq:ends} and strict decrease give exactly
+one solution $t_*$ on the indicated interval. For two nearby
+values of $t$ bracketing $t_*$, the limits
+$\MM(t,P_0)-D v_0$ of $\Phi(lt)/l^{5/2}$ in \eqref{eq:ordinary}
+have opposite signs. The two speed graphs exist continuously for
+all intervening turns. A zero of $\Phi$ joins them into a periodic
+orbit by \eqref{eq:displacement}, with section energy tending to
+zero. Lemma~\ref{lem:return} gives uniqueness. Shrinking the bracket
+and applying Lemma~\ref{lem:ordinary} proves \eqref{eq:actualmin}
+and the multiplier estimate.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{th:bound}]
+If $u<c_0^2\e^2$ with $0<c_0<k$, every sequence approaching the
+origin has $\omega\to-\infty$. Proposition~\ref{prop:profile}
+gives an inner cycle, with positive minimum and with the saddle
+outside the cycle whenever present. Indeed $l/\e\to\infty$ and
+$s/l\to0$ in this range for $u\ge0$. The result combines with
+the count at the end of Section~\ref{sec:outer}. The description by
+the two monotone arcs between turns also gives the stated enclosure
+of equilibria. Hyperbolicity follows from Lemma~\ref{lem:return}.
+\end{proof}
+
+If $\Delta_j/\e^{5/2}$ is bounded below by a positive constant,
+every sequence has a subsequence in one of the two rows of
+\eqref{eq:scales}, by \eqref{eq:innerloc}--\eqref{eq:outerloc}.
+Proposition~\ref{prop:profile} proves boundedness of $\TT$ and the
+multiplier estimate in this part of Theorem~\ref{th:period}.
+
+\subsection{Growth rates on analytic arcs}
+By \eqref{eq:scales}--\eqref{eq:actualmin}, $T\asymp\e^{-2/5}$
+on $u=0$ and $T\asymp\e^{-1/2}$ on $u=k^2\e^2$, yet $R\to0$
+on both graphs. We now determine all possible leading terms
+when $R\to0$. For positive limits the more precise
+assertion in Theorem~\ref{th:period}, proved in the next section,
+also determines which bounded terms can occur.
+
+\begin{cor}\label{cor:periodforms}
+Under the assumptions of Corollary~\ref{cor:arc}, consider real
+analytic arcs carrying local cycles. If $R\to0$, then
+\begin{equation}\label{eq:powerlaw}
+ T\sim A_T\e^{-\gamma},\qquad
+ A_T>0,\qquad \gamma\in\mathbb Q\cap(0,1/2].
+\end{equation}
+Every such pair $(A_T,\gamma)$ occurs on a polynomial arc on
+each branch.
+
+For $R\to\ell$ with $0<\ell<3/2$ inside or $0<\ell<1$ outside,
+\begin{equation}\label{eq:interior}
+ \TT=\ell\LL+n_j\log\LL+C_T+o(1),\qquad C_T\in\mathbb R .
+\end{equation}
+Every rational $\ell$ in the indicated interval and every real
+$C_T$ occur together on a polynomial arc on that branch.
+At the attainable inner endpoint for $F<0$ the only possibility
+is \eqref{eq:maxconstant}.
+\end{cor}
+
+\begin{proof}
+The comparisons in \eqref{eq:contacts} show that $R\to0$ exactly
+when $\omega$ in \eqref{eq:omega} has a limit outside $[c,2c]$,
+allowing infinite limits. Indeed $\omega$ has a limit by the
+power expansion of the arc, and an arc carrying cycles with
+limit $c$ or $2c$ has one of the positive contact exponents
+in \eqref{eq:contacts}.
+
+If $\omega\to\pm\infty$, then
+$u-k^2\e^2\sim\pm a_0\e^{p_0}$ with $a_0>0$ and
+$0<p_0<5/2$ rational. By \eqref{eq:actualmin},
+\[
+ T\sim a_0^{-1/5}\tau(t_*,0)\e^{-p_0/5},
+ \qquad \MM(t_*,0)=\pm D .
+\]
+Thus for either sign we may prescribe $\gamma<1/2$ by taking
+$p_0=5\gamma$ and then prescribe $A_T$ by the choice of $a_0$.
+
+For finite limits outside $[c,2c]$, \eqref{eq:actualmin} gives
+$\gamma=1/2$ and $A_T=\tau(t_*,k^2)$. On each of the intervals
+$t>k$, $t<-2k$, this function of $t$ takes every positive value.
+In fact
+\[
+ \tau(t,k^2)=|t|^{-1/2}\tau(\operatorname{sgn}t,k^2/t^2).
+\]
+As $|t|$ decreases from infinity towards the finite endpoint,
+the prefactor increases and the integrand on the right increases
+by \eqref{eq:profilew}. The integral is continuous in the interior
+by the bounds of Lemma~\ref{lem:ordinary}. It has a finite positive
+limit at $|t|=\infty$ and diverges at the other end by monotone
+convergence, since the limiting squared speed has a double zero
+at the saddle. Thus for any $A_T>0$ there is a unique $t_*$ on
+each interval. We take
+$u=k^2\e^2+\e^{5/2}\MM(t_*,k^2)/D$.
+In both constructions substitution of $\e=\eta^{m_0}$ clearing
+denominators gives a polynomial arc.
+
+For the positive interior limits, \eqref{eq:contacts} gives
+$p=5/2+\ell/n_j$ and $\Delta_j\sim A_0\e^p$.
+By \eqref{eq:constant} this gives \eqref{eq:interior} with
+\[
+ C_T=n_j\log\frac{576\,b\,\ell\, k^{5/2}}{2\sqrt2\,D A_0}.
+\]
+The construction in Corollary~\ref{cor:arc} works with
+$A_0\e^p$ in place of $\e^p$. Varying $A_0>0$ gives the whole
+real line. In the endpoint case \eqref{eq:contacts} instead gives
+a fixed coefficient and a factor $\LL$, as used in
+\eqref{eq:maxconstant}.
+\end{proof}
+
+In particular, on analytic graphs $u=u(\e)$ the powers in
+\eqref{eq:powerlaw} reduce to $1/5$, $2/5$ and $1/2$ inside
+and $1/5$, $2/5$ outside. Indeed the first nonzero order of
+$u-k^2\e^2$ below $5/2$ can only be one or two. Otherwise
+$\omega\to0$, which gives an inner cycle.

@@ -1,0 +1,38 @@
+% Limiting equation y''=y^2-1. A turn a gives the level -W_0(a).
+% y=a+t^2, y'=t sqrt(2(y^2+ay+a^2-3)/3). Increasing t follows time.
+\begin{tikzpicture}[x=2.03cm,y=1.04cm,>=Stealth,font=\small,
+  motion/.style n args={2}{postaction={decorate},
+    decoration={markings,
+    mark=at position #1 with {\arrow{Stealth[length=5.3pt,width=5pt]}},
+    mark=at position #2 with {\arrow{Stealth[length=5.3pt,width=5pt]}}}},
+  curve/.style={variable=\t,samples=201,line join=round},
+  contour/.style={black!78,line width=0.60pt}]
+  \draw[->,black!64] (-2.4,0)--(2.55,0) node[black,right] {$y$};
+  \draw[->,black!64] (0,-2.32)--(0,2.32) node[black,above] {$y'$};
+  \foreach \a in {-2,2} {
+     \draw[black!60] (\a,0.045)--(\a,-0.045);
+  }
+  \node[below] at (2,0) {$2$};
+  \node[above left] at (0,0) {$0$};
+  \foreach \a in {-2,2} {
+    \draw[black!60] (-.028,\a)--(.028,\a);
+    \node[left] at (-.028,\a) {$\a$};
+  }
+  \draw[contour] plot[curve,domain=-1.73205081:1.73205081]
+    ({-2+\t*\t},{sqrt(2/3)*\t*(3-\t*\t)});
+  \foreach \s in {-1,1}{
+    \draw[contour] plot[curve,domain=1:2.2]
+      (\t,{\s*(\t-1)*sqrt(2*(\t+2)/3)});
+  }
+  \draw[outside,line width=1.04pt,dash pattern=on 4.3pt off 1.75pt,
+        motion={.178}{.822}]
+    plot[curve,domain=-2.073644135:2.073644135]
+      ({-2.1+\t*\t},{\t*sqrt(2/3*((-2.1+\t*\t)^2-2.1*(-2.1+\t*\t)+4.41-3))});
+  \draw[inside,line width=1.22pt,motion={.27}{.73}]
+    plot[curve,domain=-.836660027:.836660027]
+      ({1.5+\t*\t},{\t*sqrt(2/3*((1.5+\t*\t)^2+1.5*(1.5+\t*\t)+2.25-3))});
+  \fill (1,0) circle[radius=1.75pt] node[below=0.5pt] {$1$};
+  \fill (-1,0) circle[radius=1.75pt] node[below=0.5pt] {$-1$};
+  \node[outside] at (-1,2.12) {outer};
+  \node[inside] at (2.20,0.67) {inner};
+\end{tikzpicture}

@@ -1,0 +1,82 @@
+% All line art is native TikZ. No external graphics conversion is needed.
+\newcommand{\DoNotLoadEpstopdf}{}
+\documentclass[11pt,a4paper,reqno]{amsart}
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,decorations.markings}
+\definecolor{inside}{RGB}{0,101,164}
+\definecolor{outside}{RGB}{188,69,16}
+\usepackage[hidelinks,bookmarksnumbered=true,pdfencoding=auto]{hyperref}
+\hypersetup{pdftitle={Period growth and period ratios at a Duffing cusp},
+ pdfauthor={Haibo Lu},
+ pdfsubject={Limit cycles near a Hamiltonian cuspidal loop}}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\numberwithin{equation}{section}
+\newcommand{\e}{\varepsilon}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\TT}{\mathcal T}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\JJ}{\mathcal J}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\MM}{\mathcal M}
+\newcommand{\II}{\mathcal I}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\oo}{\mathrm o}
+\newcommand{\heading}[1]{\par\noindent\textbf{#1.}\enspace}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\title[Period growth and period ratios at a Duffing cusp]{Period growth and period ratios\\ at a Duffing cusp}
+\author[Haibo Lu]{Haibo Lu\\\NoCaseChange{\textit{Shanghai Institute of Technology}}}
+\date{December 20, 2026}
+\begin{document}
+\begin{abstract}
+We study limit cycles of $\ddot x=-x+2x^2-a x^3+\e(x-1/6)\dot x$
+near the Hamiltonian cusp $(\e,a)=(0,1)$ for $\e>0$.
+If a real analytic arc through this point carries cycles, their
+scaled least period $\sqrt{2\e/\sqrt{204}}\,T/\log(1/\e)$ converges.
+Its limits are precisely the rationals in $[0,3/2]$ for inner cycles
+surrounding one equilibrium and in $[0,1)$ for outer cycles surrounding
+three. Logarithmic terms in two homoclinic curves explain the endpoints.
+For sufficiently small fixed $\e$ we measure equal distances $\Delta$ in $a$
+from the respective homoclinic values on the sides carrying cycles.
+On a fixed interval $0<\Delta<\Delta_0$ both periods decrease
+strictly. We prove that the ratio of outer to inner period equals two
+at exactly two distances and exceeds two precisely between them.
+Its unique maximum tends to $M_*\in(2.1689,2.1690)$ from below.
+On pairs of analytic arcs with common $\e$ and asymptotically equal
+distances, the limiting ratios fill $[3^{3/5},M_*]$. One polynomial
+pair gives ratios approaching $M_*$ from above.
+\end{abstract}
+\maketitle
+\input{sections/introduction}
+\input{sections/laws}
+\input{sections/return}
+\input{sections/inner}
+\input{sections/outer}
+\input{sections/regular}
+\input{sections/time}
+\input{sections/comparison}
+\input{sections/examples}
+\appendix
+\input{sections/integral}
+\input{sections/higher}
+\input{sections/location}
+
+\section*{Declaration of AI use}
+OpenAI GPT-6.3 Astra was used to search and compare the literature,
+formulate mathematical results, develop and check proofs, and draft
+and revise this manuscript. It was also used to prepare the figures
+and to write and test the code for the symbolic calculations and
+numerical experiments.
+
+\input{sections/references}
+\end{document}
+

@@ -1,0 +1,359 @@
+\section{Periods along parameter arcs}\label{sec:intro}
+
+At a generic saddle loop bifurcation in a one-parameter family,
+the period grows logarithmically in the inverse distance to the
+bifurcation parameter \cite{GMV}, as recalled in
+\cite[p.~299, (iv)]{MQV}.
+What happens if the saddle degenerates at the same time?
+In our family the eigenvalues tend to zero and a loop can occur at
+two distinct parameter values. How closely can a parameter arc
+analytic at its endpoint follow either homoclinic curve?
+Such an arc can match successive powers in the expansion of the
+curve. Once all lower powers agree, the first logarithmic term
+determines on which side the arc lies. The distance to the curve
+governs both the time spent near the saddle and the growth of a
+transverse displacement in one turn. We also compare the periods
+at equal distances from the two homoclinic parameters.
+
+We consider a Duffing equation with linear damping, using the
+quartic potential of \cite[(1)]{GI},
+\begin{equation}\label{eq:duff}
+ \ddot x=-x+2x^2-a x^3+\e(x-1/6)\dot x,\qquad
+ u=1-a,\qquad \e>0 .
+\end{equation}
+At $(\e,u)=(0,0)$ the potential is
+$U(x)=x^2/2-2x^3/3+x^4/4$. The level $\dot x^2/2+U(x)=1/12$
+contains a loop from the cusp $(1,0)$ to itself, enclosing $(0,0)$.
+The choice of $1/6$ in \eqref{eq:duff} gives
+\begin{equation}\label{eq:introbalance}
+ \int_{-1/3}^1 (x-1/6)\sqrt{2(1/12-U(x))}\dd x=0 .
+\end{equation}
+Thus the energy change to first order in $\e$ vanishes on this loop.
+For $u>0$ the cusp splits into a saddle at $x=1/(1+\sqrt u)$
+and a second equilibrium at $x=1/(1-\sqrt u)$. A cycle can surround
+the origin alone or all three equilibria. We call these cycles inner
+and outer, respectively.
+
+To state where the two types of cycle occur, put
+\begin{equation}\label{eq:duffconst}
+ k=\frac1{\sqrt{204}},\qquad D=\frac{17\sqrt2\,\pi}{81},\qquad
+ c=\frac{2\sqrt2\,k^{5/2}}{D}.
+\end{equation}
+
+\begin{mainthm}\label{main:gap}
+There are constants $\e_0,u_0>0$ and two real analytic functions
+$0<u_{\ii}(\e)<u_{\oo}(\e)<u_0$ on $0<\e<\e_0$ with
+\begin{equation}\label{eq:crude}
+ u_{\ii}=k^2\e^2+c\e^{5/2}+o(\e^{5/2}),\qquad
+ u_{\oo}=k^2\e^2+2c\e^{5/2}+o(\e^{5/2}).
+\end{equation}
+In $0<\e<\e_0$, $|u|<u_0$, equation \eqref{eq:duff}
+has exactly one nonconstant periodic orbit for $u<u_{\ii}$ and
+for $u>u_{\oo}$. It is inner in the first region and outer in the
+second, and is hyperbolic and repelling in both.
+There are no nonconstant periodic orbits for $u_{\ii}\le u\le u_{\oo}$.
+At fixed $\e$, the cycle approaches a homoclinic loop of the saddle
+as $u$ approaches either endpoint from the side carrying the cycle.
+\end{mainthm}
+
+The positive eigenvalue of the saddle on either curve in
+\eqref{eq:crude} is asymptotic to $\sqrt{2k\e}$. For the least period
+$T$ and the transverse multiplier $m$ (the derivative of the first
+return at the cycle), set
+\begin{equation}\label{eq:normal}
+ \LL=\log(1/\e),\qquad \TT=\sqrt{2k\e}\,T,\qquad R=\TT/\LL .
+\end{equation}
+Consider arcs $\eta\mapsto(\e(\eta),u(\eta))$ through $(0,0)$ with
+$\e(\eta)>0$ for all small $\eta>0$. The stated
+regularity of an arc includes $\eta=0$. We allow a vanishing tangent. A smooth arc
+is flat if every derivative of both components vanishes there.
+
+\begin{mainthm}\label{main:arcs}
+Every real analytic arc eventually lies in one of the three open
+regions of Theorem~\ref{main:gap}. On arcs carrying cycles, $R$
+has a limit. Its possible values are exactly
+\begin{equation}\label{eq:spectra}
+ \mathbb Q\cap[0,3/2]\quad\text{on the inner branch},\qquad
+ \mathbb Q\cap[0,1)\quad\text{on the outer branch}.
+\end{equation}
+Every value in \eqref{eq:spectra} occurs on a polynomial arc.
+On analytic graphs $u=u(\e)$ the only limit is zero.
+On all these arcs carrying cycles,
+\begin{equation}\label{eq:multlim}
+ m\longrightarrow1,\qquad
+ \frac{\log m}{\sqrt{\e}\,\LL}
+   -\frac{5}{6\sqrt{2k}}R\longrightarrow0 .
+\end{equation}
+These conclusions hold also for smooth nonflat arcs.
+On each branch the set of limits of $(R,m)$ along smooth flat
+arcs carrying cycles is exactly
+\[
+ \big([0,\infty]\times\{1\}\big)\ \cup\
+ \big(\{\infty\}\times[1,\infty]\big).
+\]
+\end{mainthm}
+
+A zero limit in \eqref{eq:spectra} still allows many rates of
+growth. On analytic arcs with $R\to0$ we obtain
+$T\sim A_T\e^{-\gamma}$, and every $A_T>0$ and rational
+$0<\gamma\le1/2$ occur together on each branch. For a positive
+limit of $R$, we determine $\TT$ up to $o(1)$
+(Corollary~\ref{cor:periodforms}).
+
+The period and the multiplier also give information about the
+damping beyond its value at the cusp. For example, along $a=1$,
+\begin{equation}\label{eq:readduff}
+ \frac{\log m}{\e}=\frac56 T-2\sqrt2\,\pi
+                    +\frac{4\sqrt3\,\pi}T+o(1/T).
+\end{equation}
+With $x-1/6$ replaced by an analytic damping $B(1-x)$ satisfying
+the hypotheses in Section~\ref{sec:laws}, the constant term is $2F$, where
+$F$ is the regular linear coefficient in the energy expansion of
+the work over half a Hamiltonian orbit at the cusp level.
+The coefficient of $\e^4\LL$ in $u_{\ii}$ has sign $-\operatorname{sgn} F$.
+If $F=0$, the coefficients of $T$ and $1/T$ determine the sign of
+the coefficient of $\e^{9/2}\LL$, namely the sign of $-B(0)-2B'(0)$
+(Proposition~\ref{prop:mult} and Section~\ref{sec:signs}).
+
+For any $m_0>1$, parameters with $m>m_0$ accumulate
+at the origin, yet no analytic arc reaches the origin through those
+parameters. This rules out subanalyticity by curve selection
+(Corollary~\ref{cor:subanalytic}). The distinction matters when one
+uses a one-parameter family to detect phenomena in a larger parameter
+space. For example, in an analytic deformation of a vector field with
+an open period annulus, its finite cyclicity can be attained on an
+analytic arc \cite[Theorem~1]{Gavrilov}. Theorem~\ref{main:arcs}
+concerns the multiplier of a cycle tending to the singular
+boundary of the annulus.
+
+\subsection{What the first logarithms decide}
+The polynomial arc $\e=\eta^2$,
+$u=k^2\eta^4+2c\eta^5$ agrees with every term displayed for
+$u_{\oo}$ in \eqref{eq:crude}. Does it carry an outer cycle?
+To answer this question we locate both curves through their first
+logarithms. We find
+\begin{align}
+ u_{\ii}(\e)&=\e^2\Pi(\sqrt\e)+\frac{45}{1156}\e^4\LL+O(\e^4),
+     \label{eq:previ}\\
+ u_{\oo}(\e)&=k^2\e^2+2c\e^{5/2}+\frac{5}{1224D}\e^3\LL+O(\e^3),
+     \label{eq:prevo}
+\end{align}
+where $\Pi(r)=k^2+cr+c_2r^2+c_3r^3$ with $c_2,c_3$ specified by
+\eqref{eq:Pi}. Thus the polynomial arc $\e=\eta^2$,
+$u=k^2\eta^4+2c\eta^5$ lies strictly between the curves.
+Indeed any $u=k^2\e^2+2c\e^{5/2}+O(\e^3)$ gives no cycle.
+For $u=\e^2\Pi(\sqrt\e)+O(\e^4)$ the positive logarithmic
+correction in \eqref{eq:previ} gives $u<u_{\ii}$. These arcs
+realize $3/2$ in \eqref{eq:spectra}.
+
+For the inner loop we expand the energy change along the stable
+and unstable branches. The coefficient of the logarithm in
+\eqref{eq:previ} involves a finite part integral over the whole
+unperturbed loop. Its sign can change under polynomial perturbations
+of the damping preserving both $k$ and $c$. More generally the
+inner curve has an expansion in half-integer powers of $\e$
+with polynomial coefficients in $\LL$. If the first nonconstant
+polynomial occurs at order $\e^r$, the upper endpoint is $r-5/2$.
+It is attained exactly when the leading coefficient is positive.
+This gives an inverse problem for the damping. Which endpoints
+can occur under a bound on the degree of the damping polynomial?
+
+We answer this question through degree five for the restoring
+force of \eqref{eq:duff}, under the balance and positivity
+hypotheses in Section~\ref{sec:laws}. Here we count cycles near
+the loop and normalize the period as in \eqref{eq:normal},
+with $k$ determined by the damping. The possible inner endpoints are
+$3/2,2,7/2,4$, each with either choice of inclusion. For instance
+the first degree in which $4$ can be attained is four, and
+the first in which it can be an excluded endpoint is five
+(Proposition~\ref{prop:sharp}). For arbitrary degree we give
+a finite upper bound (Theorem~\ref{th:degree}). We compare the values of the
+potential at the turning points of the two saddle branches.
+A logarithmic term common to both values cancels in their
+difference. Successive differentiation in $\LL$ then gives
+restrictions on the coefficients of the damping.
+
+For the analytic equations of Section~\ref{sec:laws},
+$R$ has a finite rational limit and $m\to1$ on every analytic
+arc carrying local cycles, even if all logarithms vanish. The difficulty
+in this case is to rule out a nonzero distance smaller than every
+power of $\e$. We show that in the absence of logarithms the
+inner expansion converges to the boundary. We use continuation
+in $-\log\sqrt\e$ and the uniqueness principle for bounded
+holomorphic functions on quadratic domains
+\cite[Fact~1.5]{Sp}.
+
+For the outer loop a short excursion brings the orbit back near
+the saddle with a small excess of energy. A second passage near
+the saddle contributes the earlier logarithm in \eqref{eq:prevo}. The same excess
+also limits the time spent on that passage. We relate the time to the distance from the
+\emph{actual} homoclinic parameter by integrating the derivative of
+the return map. For the period multiplied by the magnitude of the
+negative saddle eigenvalue, we obtain an additive error $o(1)$
+even at exponentially small distances (Proposition~\ref{prop:uniform}).
+
+\subsection{How large can the period ratio be?}
+The second passage suggests a direct comparison. Fix $\e$ and
+write $T_{\ii}(\Delta)$ and $T_{\oo}(\Delta)$ for the least periods
+at $u_{\ii}(\e)-\Delta$ and $u_{\oo}(\e)+\Delta$, respectively.
+These are cycles at different parameter values. When $\Delta$ is
+small compared with the gap $u_{\oo}-u_{\ii}$, the outer cycle
+passes near the saddle twice and the inner cycle once. The outer
+cycle gains energy on the small lobe, shortening its second visit.
+Even when the leading times cancel in $T_{\oo}-2T_{\ii}$, the
+bounded terms in the scaled times can decide its sign. Can the
+outer period exceed twice the inner period?
+
+\begin{mainthm}\label{main:compare}
+There exist $\Delta_0,\e_0>0$ such that for $0<\e<\e_0$ both
+periods have strictly negative derivative on $0<\Delta<\Delta_0$.
+On this interval the equation
+\[
+ T_{\oo}(\Delta)=2T_{\ii}(\Delta)
+\]
+has exactly two roots $\Delta_1<\Delta_2$, both simple.
+The outer period exceeds twice the inner period exactly for
+$\Delta_1<\Delta<\Delta_2$. As $\e\downarrow0$,
+\begin{equation}\label{eq:tworoots}
+ \Delta_1\sim\frac{5}{1836D}\e^3\LL,\qquad
+ \frac{\Delta_2}{u_{\oo}-u_{\ii}}\longrightarrow r_*,
+ \qquad 17.669<r_*<17.670 .
+\end{equation}
+On the same interval the ratio $T_{\oo}/T_{\ii}$ attains a unique
+maximum, at $\Delta_{\mathrm m}$. This maximum is nondegenerate,
+is strictly less than a constant $M_*$, and tends to $M_*$ as
+$\e\downarrow0$. We have
+\begin{equation}\label{eq:maxratio}
+ \frac{\Delta_{\mathrm m}}{u_{\oo}-u_{\ii}}\longrightarrow
+ r_{\mathrm m},\qquad
+ 0.26247<r_{\mathrm m}<0.26248,\qquad 2.1689<M_*<2.1690 .
+\end{equation}
+\end{mainthm}
+
+Thus the first distance is asymptotic to two thirds of the
+logarithmic correction in \eqref{eq:prevo}. At the second distance
+the two cycles stay a positive distance from the saddle after
+scaling the separation of equilibria to order one. In the limit
+we compare two travel times for $y''=y^2-1$. To choose the two
+energies, we integrate each time from the saddle energy towards
+the energy of its orbit and equate the absolute values of these
+integrals. The constants $r_*,r_{\mathrm m},M_*$ are the same
+for the whole class in Section~\ref{sec:laws}.
+
+For two analytic arcs with common $\e$, exact equality of distances
+would require the sum of their $u$ coordinates to be
+$u_{\ii}+u_{\oo}$. This is impossible since
+\eqref{eq:previ}--\eqref{eq:prevo} give a nonzero term in
+$\e^3\LL$, and $\e$ has finite order on the arc. Instead one can require the distances to be
+asymptotically equal. We prove in Corollary~\ref{cor:paired} that
+the period ratio then has a limit on every such pair of analytic
+arcs. Its possible limits fill $[3^{3/5},M_*]$. Even the side
+from which the ratio approaches $M_*$ can change. For the polynomial
+pair
+\[
+ u^-=k^2\e^2+c(1-r_{\mathrm m})\e^{5/2},\qquad
+ u^+=k^2\e^2+c(2+r_{\mathrm m})\e^{5/2},\qquad \e=\eta^2,
+\]
+we obtain $T_{\oo}/T_{\ii}=M_*+S\sqrt\e+O(\e)$ with
+$5.28<S<5.29$ (Proposition~\ref{prop:poly}). For unrestricted
+approaches at asymptotically equal distances the set of limiting
+ratios is $[1,M_*]$.
+
+\subsection{Relation to earlier work}
+For persistent polycycles of hyperbolic saddles, Marín, Queiroz
+and Villadelprat
+\cite[Theorems A and B]{MQV} study the period along parameter paths.
+In their inverse problem the product of saddle ratios and the
+leading coefficient of the return map both equal one at the base
+parameter and have independent gradients. Under the hypotheses of
+their Theorem~B, prescribed period growth, for example
+$\eta^{-\gamma}$ for $0<\gamma<1$, can be realized up to a constant
+factor on paths differentiable on a punctured interval. In \eqref{eq:duff}
+the connection breaks and the limiting singularity is nilpotent.
+We ask which growth rates remain possible under analyticity at the
+endpoint. The generic unfolding of a cuspidal loop in
+\cite[p.~1369]{DRS} assumes a return derivative different from one.
+The limiting return for \eqref{eq:duff} is the identity on the
+period annulus.
+
+For cubic Liénard systems with linear damping, the work of
+Dumortier and Rousseau \cite{DR} and Dumortier and Li \cite{DL}
+gives the following restriction, stated in
+\cite[p.~625, Lemma~3.1]{KZ}. There is at most one limit cycle,
+and it is hyperbolic if present.
+We give a direct localization argument because the position of the
+cycle relative to the saddle is needed even when uniqueness is known.
+Gavrilov and Iliev \cite[(1)--(3), Theorem~2]{GI} study coefficients
+of the displacement on regular ovals of the quartic Hamiltonians
+underlying \eqref{eq:duff}. For a fixed cuspidal loop, Han, Zang
+and Yang \cite{HZY} expand the first Melnikov function
+(see \cite[Section~2, Lemma~1]{LH}). Yang and Han
+\cite[Theorem~1.2]{YH} relate the expansions on the two sides of
+the loop, including equality of their analytic parts.
+
+With $z=1-x$ and $u=0$, \eqref{eq:duff} is a special case of the
+polynomially damped equation in Xiong \cite[(1.13), Section~3]{X},
+who studies the Melnikov coefficients and the number of cycles.
+Xiong and Chen \cite{XC} study simple zeros of the first Melnikov
+function near the loop of $z''=z^m(1-z)$ under polynomial
+perturbations. Their case $m=2$ gives our system at $u=\e=0$.
+Tian and Ma \cite[(1.2)--(1.5)]{TM} consider cubic perturbations
+of the same Hamiltonian. For their first Melnikov function to
+vanish identically, the linear
+terms of the first-order perturbation must have zero trace
+\cite[Theorem~1.1(I), (1.7)]{TM}. In \eqref{eq:duff} that trace
+at the cusp is $5/6$. Only the work at one energy is canceled by
+\eqref{eq:introbalance}.
+
+Logarithmic terms in the energy variable are known for the first
+Melnikov function at hyperbolic separatrix cycles, including repeated
+saddles \cite[Theorem~4(1)]{LLZ}. In \eqref{eq:previ}--\eqref{eq:prevo}
+the logarithms occur in the parameter values of connections of the
+perturbed system. Their orders and signs, together with a uniform
+estimate of the two passage times, give the different endpoint
+rules in \eqref{eq:spectra}. For the inner curve we first test
+the coefficient $F$ of $h$ in the work over half an orbit at
+energy $h>0$ above the cusp. If $F=0$, the coefficients of
+$h^{7/6}$ in that work and of $\e^{9/2}\LL$ in $u_{\ii}$ both
+have the sign of $\Gamma$ in \eqref{eq:Gamma}, by
+\eqref{eq:readsigns} and \eqref{eq:threelogs}.
+
+For the comparison in Theorem~\ref{main:compare} two classical
+calculations enter at different scales. Near a hyperbolic saddle
+the exponent of the leading power in the Dulac map is the
+contraction rate divided by the expansion rate, including in
+unfoldings through ratio one
+\cite[preprint, Theorem~4.1(2)]{MV}. Here we also need the energy
+of the second entry and the relation between the first entry and
+the distance in $u$. Farther from the connections the limiting
+times satisfy the Picard--Fuchs equation for the cubic oscillator,
+obtained by differentiating the equation for the action in
+\cite[(3.12)--(3.15)]{CM}. We derive it for the two real time
+integrals and use it to compare their values at energies selected
+by equal changes of the work.
+
+\heading{Organization}
+Section~\ref{sec:laws} states the local results for analytic Liénard
+equations and derives their consequences for arcs. We construct the
+return in Section~\ref{sec:return}. Sections~\ref{sec:inner}
+and~\ref{sec:outer} locate the two connections. Sections~\ref{sec:regular}
+and~\ref{sec:time} determine the periods away from and close to those
+connections. In Section~\ref{sec:comparison} we differentiate the
+return and compare the periods in these two regimes.
+The proofs of Theorems~\ref{main:gap}--\ref{main:compare} conclude
+in Section~\ref{sec:localization}. The rest of Section~\ref{sec:examples}
+shows how the inner endpoint depends on the damping.
+Appendix~\ref{app:I} evaluates the integral $I_*$ that enters
+the cubic coefficient of $\Pi$ in \eqref{eq:Pi}, and
+Appendix~\ref{app:higher} proves the expansion and the estimates
+on its first logarithm used in Theorems~\ref{th:vanish}
+and~\ref{th:degree}. Appendix~\ref{app:location} gives rational
+bounds for the constants in \eqref{eq:tworoots}--\eqref{eq:maxratio}.
+
+\heading{Conventions and notation}
+The subscripts $\ii,\oo$ denote the inner and outer branches.
+Limits in the parameter plane are taken at $(\e,u)=(0,0)$ with
+$\e>0$ unless specified otherwise. We write $f\asymp g$ for positive
+quantities when their ratio stays between two positive constants,
+and $f\sim g$ when the ratio tends to one. All logarithms are natural.
+

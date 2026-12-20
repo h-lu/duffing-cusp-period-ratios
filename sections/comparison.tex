@@ -1,0 +1,1065 @@
+\section{Comparing the periods at equal distances}\label{sec:comparison}
+
+The two passages in Lemma~\ref{lem:time} explain why the ratio
+$T_{\oo}/T_{\ii}$ can tend to two. They leave open the sign of
+$T_{\oo}-2T_{\ii}$ when the leading times cancel. We keep both
+bounded terms in the saddle times and then follow the cycles
+out to ordinary minima. Throughout this section we take
+$u=u_j+\iota_j\Delta$ on branch $j$, with the signs from
+Section~\ref{sec:time}, and put
+\[
+ \TT_j(\Delta)=\sqrt{2k\e}\,T_j(\Delta),\qquad
+ \mathcal D_T(\Delta)=\TT_{\oo}(\Delta)-2\TT_{\ii}(\Delta).
+\]
+All derivatives in $\Delta$ are at fixed $\e$.
+
+\begin{thm}\label{th:compare}
+Under the assumptions of Theorem~\ref{th:bound}, the conclusions
+of Theorem~\ref{main:compare} hold for the local cycles, with
+$2L_{\oo}/3$ in place of $5/(1836D)$ and with the same
+$r_*,r_{\mathrm m},M_*$.
+\end{thm}
+
+\subsection{The derivative close to either loop}
+To prove simplicity we need a derivative estimate even where
+the error in \eqref{eq:allrates} is only known to be $o(1)$.
+We obtain the estimate from the flow and the equation for the
+periodic point.
+
+\begin{lem}\label{lem:slope}
+For $\Delta=o(\e^{5/2})$, with $Z_j$ from \eqref{eq:Z},
+\begin{equation}\label{eq:slopedelta}
+ \Delta\TT_j'(\Delta)
+ =-1-(n_j-1)\frac{Z_j}{2J\sqrt{\e/k}+Z_j}+o(1).
+\end{equation}
+\end{lem}
+
+\begin{proof}
+We first vary the distance from the stable separatrix on the
+section, then differentiate the equation for the periodic point. Set
+\[
+ X=\log(1/x),\qquad
+ V_j(x)=\lambda\sqrt d\,t_j(x),\qquad
+ S_j(x)=\log P'(h_c+\iota_jd^3 x).
+\]
+Initially $x,d,\nu$ are independent. We use $\partial_*$ for either
+$d\partial_d$ or $\nu\partial_\nu$ at fixed $x$.
+
+\heading{Step 1. A single passage}
+In the square of Step~2 of Lemma~\ref{lem:time} use
+$r=\log(|U|/\xi)$ as independent variable, with exit at
+$R_a=\log(a/\xi)$. The equations have the form
+\[
+ \frac{\dd\log|Z|}{\dd r}=-\rho+f,\qquad
+ \frac{\dd(\lambda\tau)}{\dd r}=1+g .
+\]
+The analytic functions $f,g$ and their parameter derivatives at
+fixed $U,Z$ are $O(|U|+|Z|)$. The integrand in $r$ for
+$S_j/\nu$ on this piece is $\widehat B(1+g)/\lambda$ by
+\eqref{eq:div}. It is an analytic function with constant term
+$B(s)/\lambda$.
+
+At fixed $r$, $W=\partial_{\log\xi}\log|Z|$ satisfies
+\[
+ W'=U f_U+Z f_Z W,\qquad W(0)=0 ,
+\]
+where the prime denotes differentiation in $r$.
+Since $\int_0^{R_a}(|U|+|Z|)\dd r=O(a)$, we have $W=O(a)$.
+The derivative in $\log\xi$ of the integral of $g$ is $O(a)$,
+including the endpoint term $-g(R_a)$. Hence the derivatives
+of the time multiplied by $\lambda$ and of $\log|Z_{\rm out}|$
+are $-1+O(a)$ and $\rho+O(a)$, respectively.
+For $\partial_*$ at fixed $\xi$, the equation for
+$\partial_*\log|Z|$ has the same linear coefficient and bounded
+forcing, so the derivative is $O(1+r)$. The two integrals for
+time and $S_j/\nu$, and $\log|Z_{\rm out}|$, then have
+$\partial_*$ derivatives $O(1+R_a)$.
+
+Let $y_0$ and $y_{\rm out}$ be the incoming and outgoing distances
+in kinetic energy from the separatrices on the fixed sections
+$y=S\pm a_0$. Denote the scaled time from entry to exit by
+$\tau_{\rm pass}$. The regular changes of transverse distance
+at the square have the form $v\mapsto v c(v,d,\nu)$ with $c$
+smooth and positive at zero. Thus their logarithmic derivatives
+in $v$ tend to one, and the corresponding derivatives of the
+regular times tend to zero. For fixed $a$, the regular maps have
+bounded parameter derivatives. First letting $y_0,d,\nu$ tend to
+zero and then taking $a$ arbitrarily small gives
+\[
+ \partial_{\log y_0}(\lambda\tau_{\rm pass})=-1+o(1),\qquad
+ \partial_{\log y_0}\log y_{\rm out}=\rho+o(1).
+\]
+For parameter bounds we keep $a$ fixed.
+
+\heading{Step 2. Transport and second entry}
+The section $q/d$ recedes to infinity as $d\to0$. We need
+derivative bounds uniform in its position. From a fixed large
+$M$ towards $q/d$, in either time direction, the scaled kinetic
+energy satisfies
+\[
+ p' =g_d\pm\nu\widehat B\sqrt{2p},\qquad p\asymp y^3 .
+\]
+The bounds hold for initial energies at $M$ near the indicated
+separatrix values by Step~1 of Lemma~\ref{lem:time}, or directly
+by integrating with $g_d\asymp y^2$. At fixed $y$ we have
+$\partial_*g_d=O(y^2)$ and $\partial_*\widehat B=O(1)$
+by \eqref{eq:g}. The integral of the absolute value of the
+linearized coefficient $\pm\nu\widehat B/\sqrt{2p}$ is $O(\nu)$.
+Consequently $\partial_*p=O(y^3)$ at fixed $p(M)$ and
+$\partial p(y)/\partial p(M)=1+O(\nu)$.
+The integrals of $1/\sqrt{2p}$ and $\widehat B/\sqrt{2p}$
+and their first derivatives in initial energy and in the
+parameters $\partial_*$ are bounded. For instance the endpoint
+term from $d\partial_d$ is $O(\sqrt d)$.
+
+The energy derivative of the map from $M$ to $q/d$ is the
+exponential of the integral of the linearized coefficient.
+Its $\partial_*$ derivatives and its derivative in initial energy
+are therefore bounded too. On subtracting the separatrix value,
+the map on distances has value zero at zero and derivative
+$1+O(\nu)$. By integrating this derivative and inverting, the
+incoming distance at $M$ has logarithmic derivative $1+o(1)$ in
+$x$ and bounded logarithmic derivatives in $d,\nu$. The separatrix
+data at $M$ are analytic by the fixed regular transition from
+$S+a_0$. On the outgoing leg the energy in original units at $q$
+is $d^3p(q/d)+V(q,u)$, with bounded derivatives under $\partial_*$
+and in $p(M)$, since $p'=O(y^2)$. Hence the regular excursion
+beyond $q$ has the same boundedness for its time and trace
+integral in scaled units.
+
+On the outer branch let $x_1$ be the first exit distance at
+$S-a_0$. By Lemma~\ref{lem:time} and Step~1,
+\[
+ x_1\sim x^\rho,\qquad x\partial_x\log x_1=\rho+o(1),\qquad
+ \partial_*\log x_1=O(1+X).
+\]
+By \eqref{eq:reinject} and the regular turn, the second incoming
+distance is $\nu c_0(d,\nu)+x_1c_1(x_1,d,\nu)$ with analytic
+$c_0,c_1$ of values $2J,1$ at zero. Its logarithmic derivative
+in $x$ is therefore $x^\rho/(2J\nu+x^\rho)+o(1)$, and its
+logarithmic parameter derivatives are $O(1+X)$.
+In the regular pieces the derivatives of time in the logarithm
+of the input distance tend to zero, by bounded initial data
+derivatives and vanishing distance. Combining the pieces gives
+\begin{align}
+ x\partial_x V_j&=-1-(n_j-1)\frac{x^\rho}{2J\nu+x^\rho}+o(1),
+       \label{eq:slopex}\\
+ |\partial_* V_j|+\nu^{-1}|\partial_* S_j|&=O(1+X).
+       \label{eq:slopepar}
+\end{align}
+For \eqref{eq:slopepar} the derivatives of a passage integral
+for $S_j/\nu$ in the logarithm of its input are bounded by the
+same calculation as for the time in Step~1.
+
+\heading{Step 3. The periodic point}
+By Step~1 of the proof of Theorem~\ref{th:period},
+$F_j(x)=\int_0^x(e^{S_j(y)}-1)\dd y$.
+Using this identity and the estimate \eqref{eq:integrate},
+we obtain as $x,d,\nu\to0$
+\begin{equation}\label{eq:slopeF}
+ x\partial_x\log F_j=\frac{x(e^{S_j(x)}-1)}{F_j(x)}=1+o(1),
+ \qquad \partial_*\log F_j=O(1+\nu X).
+\end{equation}
+Indeed the relative errors from \eqref{eq:time} and
+\eqref{eq:integrate} are
+$O(\nu/(1-e^{-\sigma L_j(x)}))=o(1)$.
+For the second bound we differentiate the integral defining $F_j$.
+At $xt$, $0<t\le1$, we have
+$e^{S_j(xt)}=O(e^{\sigma L_j(x)}t^{-2\sigma})$
+by \eqref{eq:time}. Together with \eqref{eq:slopepar} this gives
+an integrable majorant, locally uniform in parameters, since
+$2\sigma<1/2$. The bound after division by $F_j$ is
+$O(\nu(1+X)/(1-e^{-\sigma L_j(x)}))$, proving \eqref{eq:slopeF}.
+
+The fixed point equation is exactly
+\begin{equation}\label{eq:exactpoint}
+ F_j(x_*)=2\e|\Phi_j|\,d^{-3}\theta_j,\qquad \theta_j=1+O(\e),
+\end{equation}
+where $\theta_j$ is the divided difference of $\EE_{-\e}^{-1}$ at the
+two turn potentials defining $\Phi_j$. This follows by applying
+the inverse in \eqref{eq:displacement} to the one-sided limits.
+The potentials are holomorphic and uniformly small on a disk in
+$u/\e^2$ about $k^2$ by Lemma~\ref{lem:sector} and its proof.
+The analytic divided difference has the same bound $1+O(\e)$
+there by \eqref{eq:event}. Thus $\partial_u\theta_j=O(1/\e)$
+on a smaller disk. By \eqref{eq:der},
+$\Delta\partial_\Delta\log|\Phi_j|=1+o(1)$.
+
+At fixed $x$ and $\e$ the remaining dependence on $\Delta$
+is through
+\[
+ \Delta\partial_\Delta=
+ \frac{\iota_j\Delta}{2d^2}
+ \left(d\partial_d-\tfrac12\nu\partial_\nu\right).
+\]
+Here $\Delta/d^2=O(\sqrt\e\,e^{-H})$ and at $x_*$ we have
+$X\sim H$ by Step~2 of the proof of Theorem~\ref{th:period}.
+The fixed-$x$ derivative of $\log F_j$ in $\log\Delta$ is
+therefore $o(1)$. The logarithmic derivative of the right side
+of the fixed point equation is $1+o(1)$. By \eqref{eq:slopeF}
+we obtain $\Delta\partial_\Delta\log x_*=1+o(1)$.
+The same estimate of $\Delta/d^2$ gives $o(1)$ for the contribution
+of explicit parameter dependence to the derivative of
+$\sqrt{2k\e}\,V_j(x_*)/(\lambda\sqrt d)$, by \eqref{eq:slopepar}
+and $V_j(x_*)=O(1+H)$. Now \eqref{eq:slopex} gives
+\eqref{eq:slopedelta}, since $x_*^\rho\sim Z_j$ by the proof
+of Proposition~\ref{prop:uniform}.
+\end{proof}
+
+\subsection{The first equality and the sign beyond it}
+The smaller distance in \eqref{eq:tworoots} occurs when the
+two summands in $2J\nu+x_*^\rho$ are comparable. The difference
+$\mathcal D_T$ has opposite signs at the two ends of this range.
+
+\begin{lem}\label{lem:first}
+For $\Delta=o(\e^{5/2})$ let
+$A=\Delta/(\e^3\LL)$, $A_*=2L_{\oo}/3$. Then
+\begin{equation}\label{eq:firsttransition}
+ \mathcal D_T\longrightarrow
+ \begin{cases}
+ -\infty & A\to0,\\
+ \log(4a/(a+3A_*)) & A\to a\in(0,\infty),\\
+ \log4 & A\to\infty .
+ \end{cases}
+\end{equation}
+When $A\to A_*$, $\Delta\mathcal D_T'(\Delta)\to3/4$.
+\end{lem}
+
+\begin{proof}
+If $H/\LL\to\infty$, then $A\to0$ and
+$\mathcal D_T\sim-H$ by \eqref{eq:minlaw}. Otherwise we may
+work on subsequences with $H=O(\LL)$. In this case
+$\Lambda_-/\sqrt{2k\e}=1+O(\sqrt\e)$ on each branch, so
+\eqref{eq:Z}--\eqref{eq:allrates} give
+\begin{align}
+ Z_j&\sim\frac{2\sqrt2 D}{b k^{5/2}}\,
+               \frac{\Delta}{\e^{5/2}\Theta_j},\notag\\
+ \mathcal D_T&=\log\frac{Z_{\ii}^2}
+    {Z_{\oo}(Z_{\oo}+2J\sqrt{\e/k})}+o(1).
+ \label{eq:diffZ}
+\end{align}
+In particular $Z_{\ii}/Z_{\oo}=\Theta_{\oo}/H+o(1)\le2+o(1)$.
+If $A\to0$, then $H\ge\LL/2-\log\LL$ eventually, hence
+$Z_{\oo}/\sqrt\e\to0$. If $A\to\infty$, then $H\le\LL/2$
+eventually, $Z_{\ii}/Z_{\oo}\to2$ and $Z_{\oo}/\sqrt\e\to\infty$.
+These prove the two end limits.
+
+For $A\to a\in(0,\infty)$ we have $H\sim\LL/2$,
+$Z_{\ii}\sim 2Z_{\oo}$ and
+\[
+ \frac{Z_{\oo}}{\sqrt\e}\longrightarrow
+       \frac{2\sqrt2 D a}{b k^{5/2}}.
+\]
+Substitution into \eqref{eq:diffZ} proves \eqref{eq:firsttransition}
+by \eqref{eq:outerloc}. At $a=A_*$ the fraction in
+\eqref{eq:slopedelta} tends to $1/4$ on the outer branch, proving
+the derivative assertion.
+\end{proof}
+
+In particular there is one simple zero $\Delta_1$ with
+$\Delta_1\sim A_*\e^3\LL$. Indeed the signs at fixed $A$ on either side
+of $A_*$ persist, and $\Delta\mathcal D_T'>0$ on some fixed
+neighborhood of $A_*$ in the $A$ coordinate for all sufficiently
+small $\e$. Otherwise a sequence with $A\to A_*$
+would contradict Lemma~\ref{lem:first}. Any sequence of zeros
+with $\Delta=o(\e^{5/2})$ must eventually be this zero, by the
+three limits in \eqref{eq:firsttransition}.
+
+The limiting difference $\log4$ can also be seen on two polynomial
+arcs. For rational $5/2<p<3$ take
+\[
+ u=k^2\e^2+c\e^{5/2}-\e^p,\qquad
+ u=k^2\e^2+2c\e^{5/2}+\e^p
+\]
+with a common parameter clearing denominators. Here the distances
+are equivalent to $\e^p$. By \eqref{eq:constant} the difference
+of the two scaled periods, outer minus twice inner, tends to
+$\log4$ although the ratio tends to two.
+
+\subsection{The comparison at ordinary minima}
+For $\Delta$ of order $\e^{5/2}$ the two minima are ordinary
+in the limit of Section~\ref{sec:regular}. To locate the maximum
+we need convergence with two derivatives. We retain the first correction to the work and to
+the travel time because it determines how the ratio approaches
+its limit on polynomial arcs.
+
+\begin{lem}\label{lem:regularC}
+Let $l\to0$, $\e=O(l)$, $u=k^2\e^2+l^{5/2}v$ and
+$P_0=\lim k^2\e^2/l^2$. Let $v$ vary in a compact interval on
+which $\MM(t,P_0)=Dv$ has a solution $t=t(v)$ with
+$t>\sqrt{P_0}$ or $t<-2\sqrt{P_0}$. Then
+\[
+ \sqrt l\,T\longrightarrow\tau(t(v),P_0)
+ \quad\text{in } C^2\text{ in }v .
+\]
+If $k^2\e^2/l^2=P_0$, the error in this norm is $O(\sqrt l)$.
+\end{lem}
+
+\begin{proof}
+We estimate the work and time on complex neighborhoods of each
+pair $(t(v),v)$ and then locate the root. In taking derivatives
+we keep $l,\e$ fixed. Recall the finite parts $F$ in
+\eqref{eq:fp} and $F_1$ defined after \eqref{eq:centered}.
+
+\heading{Step 1. Analytic continuation}
+Put $P=u/l^2$.
+For independent trial values $t,v$ denote by $T^{\rm tr}$
+the sum of the forward and backward times from $lt$ to their
+respective large turns. We show that on sufficiently small fixed
+disks
+\begin{align}
+ l^{-5/2}\Phi(lt)&=\MM(t,P)-Dv+\sqrt l\,F(Pt-t^3/3)+O(l),\notag\\
+ \sqrt l\,T^{\rm tr}&=\tau(t,P)+2\sqrt l\,F_1+O(l).
+ \label{eq:trialC}
+\end{align}
+For the integrals in $z$ use the two straight segments from
+$lt$ to $Ml$ to $q$, with $M$ large and fixed. On the first
+segment $|Y|\asymp l|z-lt|^{1/2}$ by the simple zero in
+\eqref{eq:profilew} and compactness. We extract the square root
+of the real affine path parameter. On the second $|Y|\asymp z^{3/2}$.
+These estimates give \eqref{eq:weight} in absolute values with
+weight $l$ on the first segment and $z$ on the second. Thus
+the contraction in \eqref{eq:fix} gives holomorphic speeds away
+from the initial zero and holomorphic integrals, also for reciprocal
+speeds. The bounds of Step~3 of Lemma~\ref{lem:exp} use only
+these size estimates on the first segment and the bounds for the
+tail on the real interval. In particular \eqref{eq:expand} holds
+with $C_{lt}=C+O(l^{3/2})$. The events beyond $q$ are analytic
+as in \eqref{eq:event}.
+
+\heading{Step 2. The first correction at an ordinary minimum}
+First consider the Hamiltonian half-work $M_{lt}$ and the time
+along one Hamiltonian leg. Put
+\[
+ E(l)=V(lt,l^2P)/l^3,\qquad E(0)=Pt-t^3/3.
+\]
+This is analytic at $l=0$ with $t,P$ fixed. For the work we
+subtract the integral of $B(Q-uW/Q)$ as in
+Lemma~\ref{lem:ordinary}. On the first segment, after $z=ly$,
+the scaled speed $Y/l^{3/2}$ equals $w_{t,P}(y)(1+O(l))$
+by analytic division at the simple root. The subtraction in the scaled variable on $[0,M]$ has
+integrated error $O(l)$ as well. Thus, after the subtraction,
+the work divided by $l^{5/2}$ and the time multiplied by $\sqrt l$
+on this part agree up to $O(l)$ with the corresponding integrals
+in $\MM(t,P)$ and $\tau(t,P)/2$.
+
+For $Ml\le z\le q$ set $h=l/z$ and write
+\[
+ Q^2=z^3 Q_0(z),\qquad V(z,u)-V(z,0)=uz W_1(z,u).
+\]
+Then $Q_0(0)=\alpha^2$, $W_1(z,0)=W(z)/z$ and
+\[
+ Y=z^{3/2}\mathcal Y_1(z,h),\qquad
+ \mathcal Y_1=\sqrt{Q_0(z)-2Ph^2W_1(z,Pz^2h^2)+2h^3 E(zh)} .
+\]
+Both scaled integrands have the form $\sqrt l\,z^{-3/2}H(z,h)$,
+where the two choices of $H$ are
+\[
+ \frac{B(z)}{h^3}\left(\mathcal Y_1-\sqrt{Q_0(z)}
+       +\frac{Ph^2 W_1(z,0)}{\sqrt{Q_0(z)}}\right),
+ \qquad \frac1{\mathcal Y_1}.
+\]
+Both are analytic for small $z,h$. In the first expression the
+constant and quadratic terms in the numerator cancel and there
+is no linear term. The limiting integrands in the same variable
+$z=ly$ use $H(0,h)$, since $\mathcal Y_1(0,1/y)=w_{t,P}(y)/y^{3/2}$.
+
+In the difference we use
+\[
+ H(z,h)-H(0,h)=H(z,0)-H(0,0)+O(zh).
+\]
+As $zh=l$, the integrated error is $O(l)$ after multiplication
+by $\sqrt l\,z^{-3/2}$. We may extend the integral of
+$z^{-3/2}(H(z,0)-H(0,0))$ down to zero at a cost $O(\sqrt l)$
+before multiplication by $\sqrt l$. The tail of the limiting
+integral beyond $q$ is $2\sqrt l\,H(0,0)/\sqrt q+O(l^{3/2})$.
+
+On the Hamiltonian leg from $q$ to the large turn the two
+scaled contributions are, in the same order,
+\[
+ \sqrt l\, E(0)\int_q^L B/Q\dd z+O(l^{3/2}),
+ \qquad \sqrt l\int_q^L 1/Q\dd z+O(l^{3/2}).
+\]
+For the first formula expand the regular event at energy
+$l^3 E(l)$ and $u=l^2P$. The subtraction removes the constant
+and linear $u$ terms. The second formula follows by the same
+regular dependence of the time. Now $z^{-3/2}H(z,0)$ equals
+$E(0)B/Q$ and $1/Q$, respectively. Combining the three intervals
+gives the corrections $\sqrt l\,E(0)F$ and $\sqrt l\,F_1$ by
+\eqref{eq:fp}.
+
+To return to $\Phi$ we restore the subtracted integral $-Du$
+and add $C\e^2$ by \eqref{eq:expand}. Together these terms
+contribute $(C\e^2-Du)/l^{5/2}=-Dv$. The error after scaling
+is $O(l)$ by the estimate for $C_{lt}$ in Step~1.
+For the time we add the two legs at $\beta=\pm\e$.
+On the segments up to $q$, $Y/v_\beta$ is holomorphic and bounded
+for $|\beta|\le c_0\sqrt l$ by \eqref{eq:fix}. Its even part
+at $\e$ is $1+O(\e^2/l)=1+O(l)$ by Cauchy's estimate.
+The scaled absolute time integral is bounded there. Beyond $q$
+the time is analytic in $\beta$ and the incoming energy, which
+also depends holomorphically on $\beta$ on the same disk.
+Thus the same even-part estimate applies to the change in time
+there. This proves \eqref{eq:trialC}.
+
+\heading{Step 3. The cycle}
+The limiting integrals are holomorphic in $t,P$ by the same simple root and tail bounds.
+Consequently we may replace $P$ by $P_0$ with error
+$O(\sqrt l+|k^2\e^2/l^2-P_0|)$ in \eqref{eq:trialC}.
+Cauchy's estimates give the same bound for derivatives through
+order two on smaller disks. Since \eqref{eq:profileder} is
+nonzero, the implicit equation $\Phi(lt)=0$ gives the same
+$C^2$ estimate for the root. Indeed its distance from the
+limiting root satisfies this bound by the mean value theorem.
+Differentiating once and twice gives the derivative estimates,
+since all derivatives of the limiting function are bounded on
+smaller disks. At this root the two
+times sum to the period by \eqref{eq:displacement}. A finite
+cover of the interval gives the assertion.
+\end{proof}
+
+To put the two branches on the same scale define
+\[
+ r=\frac{\Delta}{c\e^{5/2}},\qquad
+ \gamma_{\ii}=1,\quad\gamma_{\oo}=-2,\quad h_0=\frac5{36}.
+\]
+For $v>0$ let $a_j(v)$ be the solution of
+\begin{equation}\label{eq:energyv}
+ U_0(a_j(v))=E_j(v)=\frac23-\frac{4v}{3\gamma_j},
+ \qquad U_0(y)=y-y^3/3 ,
+\end{equation}
+with $a_{\ii}>1$ or $a_{\oo}<-2$ on the respective branch.
+There is exactly one such solution by strict decrease of $U_0$
+on each interval. Define
+\begin{equation}\label{eq:perpass}
+ p_j(v)=\frac{\sqrt2}{n_j}\tau(a_j(v),1),\qquad
+ A_j(v)=h_0\int_0^v p_j(t)\dd t .
+\end{equation}
+The outer energy in \eqref{eq:energyv} changes half as fast in
+absolute value as the inner one. This is why the factor $1/n_j$
+appears in \eqref{eq:perpass}. In fact by
+\eqref{eq:profileder} we have $\partial_{E}\MM=b\tau/2$ along
+either family of turns. Thus \eqref{eq:ends} and $J=12\sqrt2 b/5$
+give
+\begin{equation}\label{eq:actionmatch}
+ \MM(a_j(v),1)=J(n_j+\iota_j A_j(v)).
+\end{equation}
+In particular the integrals at zero converge and each $A_j$
+increases onto $(0,\infty)$ by the ranges in
+Section~\ref{sec:regular}. Put
+\[
+ v_j(r)=A_j^{-1}(r),\qquad f_j(r)=p_j(v_j(r)).
+\]
+Both $p_j$ and $f_j$ have negative derivative on $(0,\infty)$.
+Indeed $\tau(a,1)=|a|^{-1/2}\tau(\operatorname{sgn}a,1/a^2)$,
+the derivative of $|a_j|$ is positive and the integral on the
+right increases in its second argument by \eqref{eq:profilew}.
+
+On every compact subinterval of $r>0$ we obtain, with errors
+in $C^2$ in $r$,
+\begin{align}
+ \TT_{\ii}(c\e^{5/2}r)&=f_{\ii}(r)+O(\sqrt\e),\notag\\
+ \TT_{\oo}(c\e^{5/2}r)&=
+ 2 f_{\oo}\left(r+\frac{L_{\oo}}c\sqrt\e\,\LL\right)
+ +O(\sqrt\e).
+ \label{eq:ordcompare}
+\end{align}
+Indeed, in Lemma~\ref{lem:regularC} with $l=\e$ the variable $v$
+of that lemma is $\omega$ from \eqref{eq:omega}. The functions
+$\MM(ka,k^2),\tau(ka,k^2)$ are $k^{5/2}\MM(a,1)$ and
+$k^{-1/2}\tau(a,1)$ by scaling. Hence \eqref{eq:actionmatch}
+corresponds to $\omega=c(n_j+\iota_j A_j)$.
+Now \eqref{eq:innerloc} and \eqref{eq:outerloc} give
+\eqref{eq:ordcompare}.
+
+\subsection{The maximum of the ratio for the cubic potential}
+The times in \eqref{eq:ordcompare} are evaluated at different
+energies. We first compare $p_{\oo}(v)$ with $m p_{\ii}(mv)$
+for a constant $m>0$. This rescaling preserves the integral in
+\eqref{eq:perpass} up to a change of upper limit. We then use
+the equality of the two integrals to compare their inverse
+functions.
+
+\begin{lem}\label{lem:single}
+The limiting ratio
+\begin{equation}\label{eq:limratio}
+ Q_T(r)=2 f_{\oo}(r)/f_{\ii}(r),\qquad r>0 ,
+\end{equation}
+has exactly one critical point $r_{\mathrm m}$, a nondegenerate
+maximum. It tends to two from above at zero and to $3^{3/5}$ at
+infinity. In particular $f_{\oo}-f_{\ii}$ has exactly one zero
+$r_*>r_{\mathrm m}$, with negative derivative there.
+\end{lem}
+
+\begin{proof}
+We determine the endpoint signs and derive a differential equation
+for the times. We use it twice, first to compare their logarithmic
+derivatives under rescaling and then to decide the sign of
+$Q_T''$ at any critical point.
+
+\heading{Step 1. Endpoint signs}
+By the Hamiltonian calculation in Step~4 of Lemma~\ref{lem:time},
+\[
+ p_j(v)=\log\frac{576}{|E_j(v)-2/3|}+o(1)\qquad(v\downarrow0).
+\]
+In particular $p_{\oo}-p_{\ii}\to\log2$. Since
+$A_j(v)\sim h_0v\log(1/v)$, we have
+$v_j(r)\sim r/(h_0\log(1/r))$ as $r\downarrow0$ by substitution
+and monotonicity. Hence $2(f_{\oo}-f_{\ii})\to\log4$, the same
+limit as in \eqref{eq:firsttransition} for $A\to\infty$.
+
+At infinity $|a_j|\sim(4v/|\gamma_j|)^{1/3}$. By the scaling of
+$\tau$ and $\tau(-1,0)/\tau(1,0)=\sqrt3$ from Step~3 of the
+proof of Proposition~\ref{prop:mult}, we obtain
+\[
+ p_j(v)\sim c_j v^{-1/6},\qquad
+ \frac{c_{\oo}}{c_{\ii}}=\sqrt3\,2^{-5/6}<1 .
+\]
+Here $c_j>0$ and $A_j(v)\sim(6h_0/5)c_j v^{5/6}$. It follows
+that $f_{\oo}/f_{\ii}\to(c_{\oo}/c_{\ii})^{6/5}=3^{3/5}/2<1$.
+
+\heading{Step 2. Equations for the times}
+The Picard--Fuchs equations for the times are
+\begin{equation}\label{eq:PF}
+ (v(v-\gamma_j)p_j')'+h_0p_j=0 .
+\end{equation}
+For comparison, the classical action integrals for the cubic
+oscillator in \cite[(3.12)--(3.15)]{CM} satisfy
+$\xi(54\xi-1)I''+(15/2)I=0$. Differentiation and the change
+$y=6x-1$, $\xi=(E+2/3)/72$ give the time equation in our
+energy coordinate. We verify it directly for the two real
+integrals extending to infinity.
+
+Put $R=E-U_0(y)$ and $N=-2/9-Ey/9+7y^2/18-5y^4/54$.
+Direct differentiation gives
+\[
+ \left((E^2-4/9)\partial_E^2+2E\partial_E+h_0\right)R^{-1/2}
+     =\partial_y(NR^{-3/2}).
+\]
+Integrate from $a(E)+\delta$ to infinity, where $a(E)$ is the
+appropriate simple root. At infinity $NR^{-3/2}=O(y^{-1/2})$.
+Near $a(E)$, $R=(y-a(E))$ times a nonvanishing analytic function.
+The omitted integral is $\sqrt\delta$ times a function analytic
+in $E,\delta$. The lower endpoint term on the right and the
+terms from differentiating the moving cutoff on the left contain
+only nonintegral half-powers of $\delta$. Taking the constant
+coefficient gives the homogeneous equation for the integral from
+$a(E)$, since both energy derivatives are integrable at infinity.
+The affine changes \eqref{eq:energyv} give \eqref{eq:PF}.
+In particular $p_{\ii}$ is analytic at $v=1$ since its turn
+there is $2$ and the other root is outside the integration interval.
+
+We will also need the integrated equation
+\begin{equation}\label{eq:Aclosed}
+ A_j(v)=\gamma_j-v(v-\gamma_j)p_j'(v).
+\end{equation}
+Indeed $v(v-\gamma_j)p_j'$ has a limit at zero by \eqref{eq:PF}
+and integrability of $p_j$. This limit must be $\gamma_j$ by
+the coefficient of $\log(1/v)$ in Step~1. In particular
+$A_{\ii}(1)=1$.
+
+\heading{Step 3. Rescaling the inner time}
+Let $e_j(v)=-v p_j'(v)/p_j(v)$. By \eqref{eq:PF},
+\begin{equation}\label{eq:elastic}
+ v e_j'=e_j^2+(h_0-e_j)\frac{v}{v-\gamma_j}.
+\end{equation}
+At $v=1$, \eqref{eq:PF} and then \eqref{eq:elastic} by continuity
+give $e_{\ii}(1)=h_0$ and $e_{\ii}'(1)=h_0^2/2$.
+At any other point with $e_{\ii}=h_0$ its derivative is
+$h_0^2/v>0$. Thus $e_{\ii}<h_0$ below one and $e_{\ii}>h_0$
+above one.
+
+Fix $m>0$. At a zero of $e_{\oo}(v)-e_{\ii}(mv)$ with $mv\ne1$,
+\[
+ v\frac{\dd}{\dd v}(e_{\oo}(v)-e_{\ii}(mv))
+ =(h_0-e_{\ii}(mv))\left(\frac v{v+2}-\frac v{v-1/m}\right)>0.
+\]
+At a zero with $mv=1$ the left side is $h_0^2/2>0$ as well.
+Thus every zero crosses upwards. Since
+\[
+ v\frac{\dd}{\dd v}\log\frac{p_{\oo}(v)}{m p_{\ii}(mv)}
+   =e_{\ii}(mv)-e_{\oo}(v),
+\]
+the ratio can change monotonicity only once, from increasing
+to decreasing. In particular, if the ratio at $v$ is strictly
+below an earlier value, then $e_{\oo}(v)>e_{\ii}(mv)$.
+
+We use log convexity of $p_{\ii}$. In the time integral put
+$y=a+t$, $a=a_{\ii}(v)$. Apart from a constant the integrand is
+\[
+ t^{-1/2}(t^2+3at+3a^2-3)^{-1/2}.
+\]
+For each $t>0$ the last polynomial is positive and concave in
+$v$. Indeed its derivative $4(t+2a)/(a^2-1)$ decreases with
+$a>1$, which increases with $v$. The integrand is therefore
+log convex in $v$. By Hölder's inequality the integral is log
+convex too. Hence $e_{\ii}(v)/v=-(\log p_{\ii})'(v)$ is
+nonincreasing.
+
+\heading{Step 4. Equal integrals}
+Write
+\[
+ l_j=\frac{r v_j'(r)}{v_j(r)}=\frac{r}{h_0 f_j(r)v_j(r)},
+ \qquad b_j=-\frac{r f_j'(r)}{f_j(r)}=l_j e_j(v_j(r)).
+\]
+These are positive. At a critical point of $Q_T$ we have
+$b_{\oo}=b_{\ii}$. We show that there
+\begin{equation}\label{eq:orderL}
+ l_{\ii}\ge l_{\oo}.
+\end{equation}
+Put $w=v_{\oo}(r)$, $v=v_{\ii}(r)$ and $m=f_{\oo}(r)/f_{\ii}(r)$.
+If $l_{\ii}<l_{\oo}$ then $v>mw$, so
+\[
+ p_{\oo}(w)=m p_{\ii}(v)<m p_{\ii}(mw),\qquad
+ A_{\oo}(w)=A_{\ii}(v)>A_{\ii}(mw).
+\]
+The integral of $p_{\oo}$ over $(0,w)$ exceeds that of
+$m p_{\ii}(m\,\cdot)$, so the ratio of these functions at $w$
+is below an earlier value. By Step~3 and log convexity,
+\[
+ \frac{e_{\oo}(w)}w>\frac{e_{\ii}(mw)}w
+    \ge m\frac{e_{\ii}(v)}v .
+\]
+Multiplication by $r/(h_0 f_{\oo}(r))$ gives $b_{\oo}>b_{\ii}$,
+a contradiction. This proves \eqref{eq:orderL}.
+
+\heading{Step 5. The sign at a critical point}
+Differentiation gives $r l_j'/l_j=1+b_j-l_j$. Also
+\eqref{eq:Aclosed} gives
+$e_j(v_j)=(r-\gamma_j)/((v_j-\gamma_j) f_j)$ away from
+$r=\gamma_j$. Thus \eqref{eq:elastic} yields
+\[
+ \frac{r b_j'}{b_j}
+ =1+2b_j-l_j+
+       \left(1-\frac{e_j(v_j)}{h_0}\right)\frac r{r-\gamma_j}.
+\]
+At a critical point let $b_*=b_{\ii}=b_{\oo}$, and retain
+$v,w$ from Step~4. Subtracting the two equations and using
+$l_{\ii}e_{\ii}(v)=l_{\oo}e_{\oo}(w)$ gives
+\[
+\begin{aligned}
+ \frac{r(b_{\oo}'-b_{\ii}')}{b_*}
+ ={}&(l_{\ii}-l_{\oo})
+       \left(1-\frac{l_{\oo}}{l_{\ii}}\frac w{w+2}\right)\\
+ &+\left(1-\frac{e_{\ii}(v)}{h_0}\right)
+             \left(\frac r{r+2}-\frac r{r-1}\right).
+\end{aligned}
+\]
+The first term is nonnegative by \eqref{eq:orderL}. The second
+is positive since $v-1$ and $r-1$ have the same sign and
+$e_{\ii}(v)-h_0$ has that sign too. At $r=1$ the expression
+extends with second term $h_0 v_{\ii}'(1)/2>0$ by Step~3.
+Since $r Q_T'/Q_T=b_{\ii}-b_{\oo}$, every critical point is
+a nondegenerate maximum. Step~1 gives an interior maximum,
+as $Q_T>2$ near zero and $3^{3/5}<2$. It is therefore unique,
+and the assertion about $r_*$ follows.
+\end{proof}
+
+Figure~\ref{fig:ratio} shows the limit $Q_T(r)$ obtained by letting
+$\e\downarrow0$ at fixed $r>0$ in \eqref{eq:ordcompare}.
+The smaller crossing lies outside this limiting description, since
+$\Delta_1/(c\e^{5/2})\sim (A_*/c)\sqrt\e\,\LL\to0$
+by Lemma~\ref{lem:first}.
+For the drawing we invert $A_j$ using \eqref{eq:Aclosed}
+and the elliptic integrals in Appendix~\ref{app:location}.
+The polyline joins samples at intervals of $0.05$ in
+$\log_{10}r$, together with the two marked points.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/ratio}
+\caption{The limiting period ratio $Q_T(r)$ as $\e\downarrow0$
+at fixed $r>0$. The smaller crossing is absent because its scaled
+distance tends to zero.}
+\label{fig:ratio}
+\end{figure}
+
+\subsection{From the limiting ratio to the two cycles}
+We can now follow the sign through the region of ordinary
+minima. The first logarithm in $u_{\oo}$ determines the leading
+corrections both to the second zero and to the maximum ratio.
+
+\begin{proof}[Proof of Theorem~\ref{th:compare}]
+We first locate both zeros and exclude further zeros on all
+scales. We then locate the maximum using the same alternatives.
+
+\heading{Step 1. The two zeros}
+For $\Delta=o(\e^{5/2})$, Lemmas~\ref{lem:slope} and~\ref{lem:first}
+give the strict decrease of both periods and the first simple
+zero. If $r$ remains in a compact subinterval of $(0,\infty)$,
+both derivatives are strictly negative by \eqref{eq:ordcompare}.
+By that estimate and Lemma~\ref{lem:single}, for all small
+$\e$ there is exactly one zero $\Delta_2$ with
+$r$ in a sufficiently small fixed neighborhood of $r_*$. At this zero $\mathcal D_T$ crosses
+downwards. Indeed the limiting difference has strictly negative
+derivative near $r_*$ and opposite signs on the two sides.
+Every zero on this scale must have $r\to r_*$.
+Appendix~\ref{app:location} proves the bounds in \eqref{eq:tworoots}.
+
+More precisely, put
+$\chi=f_{\oo}'(r_*)/(f_{\oo}'(r_*)-f_{\ii}'(r_*))>1$. Then
+\begin{equation}\label{eq:largecor}
+ \Delta_2=c r_*\e^{5/2}-\chi L_{\oo}\e^3\LL+O(\e^3).
+\end{equation}
+In fact \eqref{eq:ordcompare} and simplicity first give
+$r-r_*=O(\sqrt\e\,\LL)$ at the zero. Taylor expansion of the two
+analytic functions $f_j$ then gives \eqref{eq:largecor}, since
+$\e\LL^2=o(\sqrt\e)$. In particular the distance $c r_*\e^{5/2}$
+already gives an outer period strictly below twice the inner period.
+
+It remains to consider sequences with $\Delta\to0$ and
+$r\to\infty$. At each pair of parameters freeze $l=\Delta^{2/5}$
+and vary $v=(u-k^2\e^2)/l^{5/2}$ near $\iota_j$.
+Here $l/\e\to\infty$ and $P_0=0$ in Lemma~\ref{lem:regularC}.
+As in Corollary~\ref{cor:periodforms}, the limiting time is
+\[
+ \tau(t(v),0)=
+ \tau(-\iota_j,0)^{6/5}\left(\frac{b}{5D|v|}\right)^{1/5}.
+\]
+Indeed integration of \eqref{eq:profileder} gives
+$|\MM(t,0)|=b\tau(\operatorname{sgn}t,0)|t|^{5/2}/5$.
+Thus $T_{\oo}/T_{\ii}\to3^{3/5}<2$. At the point where
+$l$ was fixed, $\Delta\partial_\Delta=\iota_j\partial_v$
+on functions of $u$ for fixed $\e$. By $C^1$ convergence,
+$\Delta T_j'/T_j\to-1/5$ on both branches.
+
+These cases give a fixed rectangle $0<\Delta<\Delta_0$,
+$0<\e<\e_0$. Otherwise one could find a sequence tending to
+$(0,0)$ with a nonnegative period derivative or an additional
+zero. A subsequence has $r$ tending to zero, a positive finite
+value, or infinity. Each possibility has just been excluded.
+The two zeros lie in the rectangle for all sufficiently small
+$\e$ and the crossing directions give the stated signs.
+
+\heading{Step 2. The maximum}
+Let $M_*=Q_T(r_{\mathrm m})>2$. On a small fixed closed
+interval about $r_{\mathrm m}$, $Q_T''<0$ by Lemma~\ref{lem:single}.
+By \eqref{eq:ordcompare} the actual ratio as a function of $r$
+converges in $C^2$ on this interval. It has a unique interior
+maximum there, with negative second derivative, for small $\e$.
+The maximizing $r$ is $r_{\mathrm m}+O(\sqrt\e\,\LL)$ by
+\eqref{eq:ordcompare} in $C^1$ and $Q_T''(r_{\mathrm m})<0$.
+Expanding the ratio there gives
+\begin{equation}\label{eq:maxshift}
+ \frac{T_{\oo}(\Delta_{\mathrm m})}{T_{\ii}(\Delta_{\mathrm m})}
+ =M_*+\frac{2 f_{\oo}'(r_{\mathrm m})L_{\oo}}
+               {f_{\ii}(r_{\mathrm m})c}\sqrt\e\,\LL+O(\sqrt\e),
+\end{equation}
+since $Q_T'(r_{\mathrm m})=0$. The coefficient is negative.
+
+After reducing $\Delta_0,\e_0$ if necessary this is the unique
+global maximum. Otherwise, as in Step~1, take a sequence tending
+to the origin outside the chosen interval of $r$ with ratios at
+least as large as the interior maxima. For $r\to0$ the upper
+limit is at most two by \eqref{eq:minlaw}, and for $r\to\infty$
+the limit is $3^{3/5}$. At any finite positive limiting $r$
+outside the interior of the interval, Lemma~\ref{lem:single}
+gives a limit strictly below $M_*$. This is a contradiction.
+Since $u_{\oo}-u_{\ii}\sim c\e^{5/2}$, we obtain
+\eqref{eq:maxratio}, with the bounds proved in
+Appendix~\ref{app:location}.
+\end{proof}
+
+
+By Lemma~\ref{lem:single}, $Q_T(r)\to2$ as $r\downarrow0$.
+The actual ratio has no single limit as $\e,r\to0$ together.
+For equal distances $H$ is the same on both sides. Since
+$H\to\infty$ and $\min(H,\LL/2)\le H$, division in
+\eqref{eq:minlaw} gives
+\[
+ \frac{T_{\oo}(\Delta)}{T_{\ii}(\Delta)}
+   =1+\min\left\{1,\frac{\LL}{2H}\right\}+o(1)
+   \qquad (\e\to0,\ r\to0).
+\]
+For example, $r=\e^\theta$ gives $H=\theta\LL-\log c$, so
+$\theta=1/4$ and $\theta=1$ give limits $2$ and $3/2$, respectively.
+
+For each fixed $2<q<M_*$ and all sufficiently small $\e>0$,
+$T_{\oo}/T_{\ii}=q$ has exactly two simple roots in a fixed
+interval $0<\Delta<\Delta_0(q)$, both with $\Delta\asymp\e^{5/2}$.
+Indeed $Q_T=q$ has two simple roots by Lemma~\ref{lem:single}.
+On any compact interval in $(0,\infty)$ containing both roots
+in its interior, \eqref{eq:ordcompare} gives $C^1$ convergence.
+Thus for small $\e$ there is one simple root near each and no
+other root on that interval. If further roots occurred arbitrarily
+close to $(\e,\Delta)=(0,0)$, we could take a sequence of them
+tending there with $r$ converging in $[0,\infty]$. The compact
+interval argument excludes a positive finite limit. At the two
+ends, \eqref{eq:minlaw} and Step~1 of the proof of
+Theorem~\ref{th:compare} give, respectively,
+\[
+ r\to0\ \Longrightarrow\ \limsup\frac{T_{\oo}}{T_{\ii}}\le2,
+ \qquad
+ r\to\infty\ \Longrightarrow\ \frac{T_{\oo}}{T_{\ii}}\to3^{3/5}.
+\]
+Both contradict $q>2$. At $q=2$ the upper
+bound at zero allows the smaller crossing obtained from
+Lemma~\ref{lem:first}.
+
+For an analytic arc in $(\e,\Delta)$ with positive components,
+write $\Delta\sim M\e^p$, $M>0$, with rational $p>0$.
+By Theorem~\ref{th:compare} the sign of $\mathcal D_T$ is
+positive if $5/2<p<3$, and negative if $p<5/2$ or $p\ge3$.
+For $p=5/2$ the sign is positive if $M<cr_*$ and negative if
+$M>cr_*$. When $M=cr_*$, the first nonzero term of
+$\Delta-cr_*\e^{5/2}$ of order below three, if present, gives
+the opposite sign for $\mathcal D_T$. Otherwise \eqref{eq:largecor}
+gives $\mathcal D_T<0$. This exhausts the cases by the power
+expansion used in Corollary~\ref{cor:arc}. Thus no analytic arc
+to the origin can lie on either graph $\Delta=\Delta_1(\e)$ or
+$\Delta=\Delta_2(\e)$.
+
+We now impose analyticity on the two actual parameters
+$u^-,u^+$ instead of $\Delta$. Exact equality of the distances
+would imply $u^-+u^+=u_{\ii}+u_{\oo}$, impossible by the
+nonzero $\e^3\LL$ term in \eqref{eq:outerloc} and its absence
+in \eqref{eq:innerloc}. In the joint limit
+$(\e,\Delta_{\ii},\Delta_{\oo})\to(0,0,0)$, agreement to leading
+order still allows the period ratio to approach $M_*$.
+
+\begin{cor}\label{cor:paired}
+Under the assumptions of Theorem~\ref{th:bound} consider two
+parameters $u^-<u_{\ii}$ and $u^+>u_{\oo}$ at the same $\e$.
+Suppose $(\e,u^-,u^+)\to(0,0,0)$ with
+\[
+ \Delta_{\ii}=u_{\ii}-u^-\sim u^+-u_{\oo}=\Delta_{\oo}.
+\]
+The set of possible limits of
+$T_{\oo}(\Delta_{\oo})/T_{\ii}(\Delta_{\ii})$ is $[1,M_*]$.
+On real analytic arcs $(\e,u^-,u^+)$ the limit always exists,
+and the set of limits is $[3^{3/5},M_*]$. Every value in this
+last interval occurs on a polynomial arc.
+\end{cor}
+
+\begin{proof}
+Consider a subsequential limit $r$ of $\Delta_j/(c\e^{5/2})$,
+common to both sides. If $0<r<\infty$, the period ratio tends
+to $Q_T(r)$ by \eqref{eq:ordcompare}. For $r=\infty$ it tends
+to $3^{3/5}$ by Step~1 of the proof of Theorem~\ref{th:compare},
+since the two lengths $\Delta_j^{2/5}$ are equivalent.
+For $r=0$ the values of $H$ differ by $o(1)$, so
+\eqref{eq:minlaw} gives all limit points in $[1,2]$.
+Each number in $(1,2]$ occurs by taking both distances equal
+to $\e^{5/2+\theta}$, $\theta\ge1/2$, with limiting ratio
+$1+1/(2\theta)$. Equal distances $\e^{5/2}\exp(-\LL^2)$ give one.
+
+On an analytic arc the scaled distances have a limit in
+$[0,\infty]$ by the power expansion of the arc and
+\eqref{eq:Pi}--\eqref{eq:outerloc}, since $\Pi'(0)=c$.
+In the case $r=0$, \eqref{eq:outerloc}
+requires $\Delta_{\oo}\sim M\e^p$ for $M>0$ and $5/2<p<3$.
+Indeed matching through all powers below three would leave
+the negative term $-L_{\oo}\e^3\LL$ in the distance. Thus
+$H/\LL\to p-5/2<1/2$ and the ratio tends to two.
+
+Conversely, $(u^-,u^+)=(0,2k^2\e^2)$ gives $r=\infty$.
+For finite $r>0$ take $\e=\eta^2$ and
+\[
+ u^-=k^2\e^2+c(1-r)\e^{5/2},\qquad
+ u^+=k^2\e^2+c(2+r)\e^{5/2}.
+\]
+The distances are each asymptotic to $cr\e^{5/2}$.
+By Lemma~\ref{lem:single} the image of $Q_T$ is
+$(3^{3/5},M_*]$, proving both interval assertions.
+\end{proof}
+
+For equal distances the maximum approaches $M_*$ from below
+by \eqref{eq:maxshift}. For the polynomial pair in the proof of
+Corollary~\ref{cor:paired} at $r=r_{\mathrm m}$, the Duffing
+period ratio approaches $M_*$ from above. We compute the
+correction allowing arbitrary coefficients at the next order.
+
+\begin{prop}\label{prop:poly}
+For \eqref{eq:duff} put $r=r_{\mathrm m}$, $q_j=n_j+\iota_j r$
+and take the two polynomial arcs in $\sqrt\e$ given by
+\[
+ u^{(j)}=k^2\e^2+cq_j\e^{5/2}+\eta_j\e^3,\qquad
+ \eta_{\ii},\eta_{\oo}\in\mathbb R.
+\]
+Write $\Delta_j=|u^{(j)}-u_j|$. Then
+\begin{equation}\label{eq:above}
+ \frac{T_{\oo}(\Delta_{\oo})}{T_{\ii}(\Delta_{\ii})}
+ = M_*+\left(S-\frac{M_*g}{c}(\eta_{\ii}+\eta_{\oo})\right)
+        \sqrt\e+O(\e),
+ \qquad 5.28<S<5.29 ,
+\end{equation}
+where $g=-f_{\ii}'(r)/f_{\ii}(r)>0$. In particular every real
+coefficient of $\sqrt\e$ occurs.
+\end{prop}
+
+\begin{proof}
+We use \eqref{eq:trialC} with $l=d=\sqrt{u^{(j)}}$, so $P=1$.
+Write $h=c/(2k^2)$ and $d=k\e(1+h q_j\sqrt\e+O(\e))$.
+Define $\widehat v_j$ by $a_j(\widehat v_j)=z_{\min}/d$,
+using \eqref{eq:energyv}. By \eqref{eq:actualmin},
+\eqref{eq:actionmatch} and $d/\e\to k$ we have $\widehat v_j\to v_j(r)$.
+Indeed the parameter $(u^{(j)}-k^2\e^2)/d^{5/2}$ in
+Lemma~\ref{lem:regularC} tends to $Jq_j/D$.
+
+At this minimum the displacement is zero. By \eqref{eq:trialC}
+and \eqref{eq:actionmatch},
+\[
+ n_j+\iota_j A_j(\widehat v_j)
+ =\frac{D(u^{(j)}-k^2\e^2)}{Jd^{5/2}}
+             -\sqrt d\,\frac FJ E_j(\widehat v_j)+O(\e).
+\]
+This gives $A_j(\widehat v_j)=r+O(\sqrt\e)$, hence $\widehat v_j=v_j(r)+O(\sqrt\e)$
+since $A_j'>0$. Thus for $E_j^*=E_j(v_j(r))$,
+\[
+ A_j(\widehat v_j)=r+\iota_j\sqrt\e
+   \left(\frac{\eta_j}{c}-\frac{5h}2q_j^2
+         -\frac{F\sqrt k}J E_j^*\right)+O(\e).
+\]
+For the Duffing equation $F_1=0$, $F/J=-\pi/2$ by the
+calculation of \eqref{eq:duffvalues} in Section~\ref{sec:examples}. Therefore \eqref{eq:trialC} gives
+\[
+ \TT_j(\Delta_j)=
+ n_j(1-\tfrac12 h q_j\sqrt\e)\, f_j(A_j(\widehat v_j))+O(\e).
+\]
+Since $Q_T'(r)=0$, both $f_j'/f_j$ equal $-g$ at $r$.
+Dividing the two expansions proves \eqref{eq:above} with
+\begin{equation}\label{eq:polysign}
+ \frac S{M_*}=
+ g\left[\frac{5h}2(q_{\ii}^2+q_{\oo}^2)
+         -\frac{\pi\sqrt k}2(E_{\ii}^*+E_{\oo}^*)\right]
+       -\frac h2(q_{\oo}-q_{\ii}).
+\end{equation}
+The rational estimates in Appendix~\ref{app:location} give
+the bounds on $S$.
+\end{proof}
+
+The distances in Proposition~\ref{prop:poly} satisfy
+$\Delta_{\oo}-\Delta_{\ii}=-L_{\oo}\e^3\LL+O(\e^3)$ by
+\eqref{eq:previ}--\eqref{eq:prevo}. Thus the outer sample is
+closer to its homoclinic parameter. The term of relative order
+$\sqrt\e\,\LL$ in \eqref{eq:maxshift} is absent in \eqref{eq:above}.
+
+\subsection{Corrections to the first distance}
+The correction in \eqref{eq:largecor} is small relative to its
+leading term by a factor of order $\sqrt\e\,\LL$. The relative
+correction at the smaller distance can decay as slowly as
+$1/\LL$. To describe it put
+\[
+ \nu_0=\sqrt{\e/k},\qquad
+ \mathcal K=\log(1/\nu_0),\qquad w_0=4J/3 ,
+\]
+and for $y>0$ define
+\[
+ a_j^0(y)=\log(576/y)+(n_j-1)\log(576/(2J+y)),
+ \qquad B_j^0(y)=\int_0^y a_j^0(t)\dd t .
+\]
+For fixed $y>0$, $a_j^0(y)$ is the bounded term in the scaled
+time. As $y\downarrow0$ we have $a_j^0(y)=-\log y+O(1)$, so
+its contribution $B_j^0(y)$ to the displacement is well defined.
+
+\begin{prop}\label{prop:smallcor}
+There is a real analytic function $w$ near zero such that
+\begin{equation}\label{eq:smallcor}
+ \Delta_1=\frac{L_{\oo}}J\e^3\mathcal K\,w(1/\mathcal K)
+           +O(\e^{3+1/5}),\qquad
+ \frac{w'(0)}{w_0}=\log\frac{576}{w_0}+1+\frac52\log\frac43 .
+\end{equation}
+The function $w(t)$ is determined near $w(0)=w_0$ by the positive
+solution near $(y_{\ii},y_{\oo})=(w_0,w_0/2)$ of
+\begin{equation}\label{eq:Wsystem}
+ w=y_{\ii}+tB_{\ii}^0(y_{\ii})=2y_{\oo}+tB_{\oo}^0(y_{\oo}),
+ \qquad y_{\ii}^2=y_{\oo}(2J+y_{\oo}).
+\end{equation}
+\end{prop}
+
+\begin{proof}
+We give a rate for the time estimate used in Lemma~\ref{lem:first}
+and integrate up to the periodic point. All parameters in this
+proof are at $\Delta=\Delta_1$, so $d=k\e(1+O(\nu_0))$ and
+$\nu=\nu_0(1+O(\nu_0))$ on each side.
+
+\heading{Step 1. A uniform time remainder}
+For any fixed $Y_0>0$ we claim, uniformly for $0<y\le Y_0$,
+\begin{equation}\label{eq:ratebox}
+ \lambda\sqrt d\,t_j(\nu_0 y)=n_j\mathcal K+a_j^0(y)+O(\sqrt{\nu_0}).
+\end{equation}
+For a passage in \eqref{eq:box}, let $f$ be either integrand
+$f_1$ or $f_2+\rho f_1$. Write
+\[
+ g_1(U)=\frac{f(U,0)}{\lambda+f_1(U,0)},\qquad
+ g_2(Z)=\frac{f(0,Z)}{-\kappa+f_2(0,Z)} .
+\]
+Along the passage,
+\[
+ f\dd\tau=g_1(U)\dd\log|U|+g_2(Z)\dd\log|Z|
+                   +O(|UZ|)\dd\tau .
+\]
+Indeed the difference of the densities is analytic and vanishes
+on both axes. With entry distance $\xi$, we have
+$|Z|\le a(\xi/|U|)^{1/2}$ by the two logarithmic equations on
+a sufficiently small square. Thus the integrated error and the
+missing ends of the axis integrals are $O(\sqrt\xi)$. The full
+axis integrals depend analytically on $d,\nu$. The regular
+transitions to the fixed sections and the small turn are analytic
+as well. For $x=\nu_0y$ we have $x^\rho=O(\nu_0)$, so both
+entries are $O(\nu_0)$ by \eqref{eq:reinject}. In particular
+the relative error in the first exit distance $x^\rho$ and in
+the second incoming distance $2J\nu+x^\rho$ is $O(\sqrt{\nu_0})$,
+using also Step~1 of Lemma~\ref{lem:time}. Replacing $x^\rho$
+by $x$ in the latter sum costs relatively $O(\nu_0\mathcal K)$,
+since $0\le x^\rho-x\le\sigma x^\rho\log(1/x)$.
+
+On $M\le v\le q/d$ in the scaled spatial variable $v$, the
+difference of squared speeds from the limiting separatrix
+is $O(\nu_0+dv^4+\nu v^{5/2})$. This follows by integration
+of \eqref{eq:scaled} from $M$, where the error is $O(\nu_0)$
+by the regular transition from the fixed section. Both speeds
+are comparable to $v^{3/2}$. The error in reciprocal speeds is
+therefore bounded by a constant times the same sum times $v^{-9/2}$,
+with integral $O(\nu_0+\sqrt d)$. The omitted limiting tail and
+the regular excursion beyond $q$ take $O(\sqrt d)$ scaled time.
+These bounds give \eqref{eq:ratebox} with the constants computed
+in Lemma~\ref{lem:time}.
+
+\heading{Step 2. Integration and inversion}
+For $x=\nu_0 y$, \eqref{eq:merror} holds with error
+$O(\nu\sqrt d)$. Indeed in the square the integrand
+$\widehat B-B(s)$ is $O(d(|U|+|Z|))$, on the tail it is $O(dv)$
+with time element $O(v^{-3/2})\dd v$, and the regular excursion
+has scaled time $O(\sqrt d)$. Thus with $S_j$ as in the proof of
+Lemma~\ref{lem:slope},
+\[
+ \frac{e^{S_j(\nu_0 y)}-1}{b\nu_0/\sqrt2}
+ =n_j\mathcal K+a_j^0(y)
+   +O\left(\sqrt{\nu_0}(1+|\log y|^2)y^{-1/2}\right).
+\]
+Indeed $\lambda=\sqrt2+O(\nu_0)$, $\nu_0\mathcal K^2=O(\sqrt{\nu_0})$
+and the exponential remainder is bounded by
+$S_j^2\exp(|S_j|)$ with $\exp(|S_j|)=O(y^{-1/2})$ from
+\eqref{eq:ratebox}. This error is integrable down to zero.
+
+Write $y_j=x_{*,j}/\nu_0$ for the two periodic points and
+$w_\e=J\Delta_1/(L_{\oo}\e^3\mathcal K)$. Then $w_\e\to w_0$
+by Theorem~\ref{th:compare}, and $y_j\to w_0/n_j$ by
+$x_{*,j}^\rho\sim Z_j$, \eqref{eq:diffZ} and
+$\sigma\mathcal K=o(1)$. Integration and \eqref{eq:exactpoint} give
+\[
+ n_j y_j\mathcal K+B_j^0(y_j)
+ =\frac{\sqrt2\,F_j(\nu_0 y_j)}{b\nu_0^2}+O(\sqrt{\nu_0})
+ =w_\e\mathcal K+O(\sqrt{\nu_0}).
+\]
+For the last equality use $|\Phi_j|=D\Delta_1(1+O(\sqrt\e))$
+from \eqref{eq:der}. Moreover \eqref{eq:ratebox} at these points
+gives $a_{\oo}^0(y_{\oo})-2a_{\ii}^0(y_{\ii})=O(\sqrt{\nu_0})$,
+since replacing $\lambda\sqrt d$ by $\sqrt{2k\e}$ costs
+$O(\nu_0\mathcal K)$.
+
+Hence \eqref{eq:Wsystem} holds up to $O(\sqrt{\nu_0})$ at
+$t=1/\mathcal K$ with $w=w_\e$. At $t=0$ the last equation after
+substitution is $3w^2/4-Jw=0$, simple at $w_0$. The analytic
+implicit function theorem gives $w_\e=w(1/\mathcal K)+O(\sqrt{\nu_0})$,
+which gives the error in \eqref{eq:smallcor}.
+Finally with $l_0=\log(576/w_0)$,
+\[
+ B_{\ii}^0(w_0)=w_0(l_0+1),\qquad
+ B_{\oo}^0(w_0/2)=\tfrac12 w_0(2l_0+2-3\log(4/3)).
+\]
+Differentiating the last equation of \eqref{eq:Wsystem} gives
+$4y_{\ii}'(0)=5y_{\oo}'(0)$. Substitution into the first two
+equalities gives $w'(0)$ in \eqref{eq:smallcor}.
+\end{proof}

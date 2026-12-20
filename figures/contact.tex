@@ -1,0 +1,25 @@
+% Coordinates are (2p-5, 2 lim R). The thin extensions include
+% the paths for which matching an analytic parameter arc is impossible.
+\begin{tikzpicture}[x=2.00cm,y=0.86cm,font=\small,>=Stealth,
+  guide/.style={densely dotted,black!52,line width=0.45pt},
+  continued/.style={line width=0.78pt,dash pattern=on 4pt off 2pt}]
+  \draw[->] (-0.16,0)--(4.37,0) node[right] {$p$};
+  \draw[->] (0,-0.18)--(0,5.55) node[above] {$\lim R$};
+  \draw[guide] (1,0)--(1,2)--(0,2);
+  \draw[guide] (3,0)--(3,3)--(0,3);
+  \foreach \x/\a in {0/{5/2},1/3,2/{7/2},3/4,4/{9/2}} {
+     \draw (\x,0)--++(0,-0.085) node[below] {$\a$};
+  }
+  \foreach \y/\a in {1/{1/2},2/1,3/{3/2},4/2,5/{5/2}} {
+     \draw (0,\y)--++(-0.032,0) node[left] {$\a$};
+  }
+  \draw[inside,continued] (3,3)--(4,4);
+  \draw[outside,continued] (1,2)--(4,5);
+  \draw[inside,line width=1.65pt] (0,0)--(3,3);
+  \draw[outside,line width=1.65pt] (0,0)--(1,2);
+  \fill (0,0) circle[radius=1.85pt];
+  \fill[inside] (3,3) circle[radius=2.35pt];
+  \draw[outside,fill=white,line width=1.1pt] (1,2) circle[radius=2.6pt];
+  \node[inside,below right] at (1.88,1.83) {inner};
+  \node[outside,above left] at (2.3,3.32) {outer};
+\end{tikzpicture}

@@ -1,0 +1,480 @@
+\section{Passage times and distance to the two connections}\label{sec:time}
+
+It remains to treat $\Delta_j=o(\e^{5/2})$. By
+\eqref{eq:innerloc}--\eqref{eq:outerloc},
+$d=k\e(1+O(\sqrt\e))$ and $\nu=\e/\sqrt d\to0$.
+In \eqref{eq:scaled} the saddle eigenvalues satisfy
+\begin{equation}\label{eq:eigen}
+ (\lambda,\kappa)\to(\sqrt2,\sqrt2),\qquad
+ \rho=\frac{\kappa}{\lambda}=1-\sigma,\qquad
+ \sigma=\frac{\nu B(s)}{\lambda}\sim \frac{b\nu}{\sqrt2}.
+\end{equation}
+We keep the exact $\lambda$ and $\rho$ when estimating arbitrarily
+long trajectories. We first measure time in terms of a section
+coordinate, then use the fixed point condition to express that
+coordinate in terms of $\Delta_j$.
+
+\subsection{One or two passages near the saddle}
+Let $\iota_{\ii}=-1$, $\iota_{\oo}=1$. For
+$h=h_c+\iota_j d^3 x$, $0<x<x_0$, denote the time of the return by
+$t_j(x)$, in the original time units. Thus $x$ is the
+distance in kinetic energy from the missing return, measured
+in the scaling \eqref{eq:scaled}. Write
+\begin{equation}\label{eq:Lx}
+ L_j(x)=\log(1/x)+(n_j-1)\log\frac1{\nu+x^\rho}.
+\end{equation}
+The power in this expression is the ratio of saddle rates.
+The local calculation uses the power and logarithm familiar from the
+Dulac map and time (see, for example, \cite[Appendix~A]{MQV}).
+We give it in energy coordinates to control the constants through
+the second passage.
+
+\begin{lem}\label{lem:time}
+For $d,\nu$ sufficiently small and $0<x<x_0$ with $x_0$ fixed
+and sufficiently small, uniformly,
+\begin{equation}\label{eq:time}
+ \lambda\sqrt d\,t_j(x)=L_j(x)+O(1),\qquad
+ \log P'(h_c+\iota_j d^3x)=\sigma L_j(x)+O(\nu).
+\end{equation}
+As $x,d,\nu\to0$,
+\begin{equation}\label{eq:576}
+ \lambda\sqrt d\,t_j(x)=\log\frac{576}{x}
+       +(n_j-1)\log\frac{576}{2J\nu+x^\rho}+o(1).
+\end{equation}
+\end{lem}
+
+\begin{proof}
+We follow the orbit to a fixed neighborhood of the scaled saddle,
+compute the transition across that neighborhood, and then determine
+the second incoming distance and the time constants.
+
+\heading{Step 1. Travel to and from the saddle neighborhood}
+Use the sections $y=S\pm a_0$ of Section~\ref{sec:outer}.
+On $[S+a_0,q/d]$ the incoming speed $w_c$ of the stable separatrix
+in scaled coordinates is bounded below on the initial compact
+part and comparable to $y^{3/2}$ for large $y$. This follows from
+the bounds in Lemma~\ref{lem:exp}. For an incoming speed $w$ the
+absolute difference in scaled kinetic energies at $y$ is
+\[
+ x\exp\left(\int_y^{q/d}
+        \frac{2\nu\widehat B(v)}{w(v)+w_c(v)}\dd v\right)
+ =x(1+O(\nu)).
+\]
+This follows by subtraction of the two squared speed equations
+with negative damping in reversed time. The exponent is $O(\nu)$
+using $w_c$ alone. Taking $x_0$ small prevents a first contact
+with $w_c/2$, so the section $S+a_0$ is reached in bounded scaled
+time. On departure towards the large well the speed there stays
+close to the positive unstable speed. The scaled time to $q/d$
+is again bounded, with an integrable $O(y^{-3/2})$ tail by
+\eqref{eq:scaled}. The regular excursion beyond $q$ takes
+$O(\sqrt d)$ scaled time.
+
+\heading{Step 2. One local transition}
+Use the two analytic separatrices constructed in
+Section~\ref{sec:outer} to straighten the axes, with $U=0$ stable
+and $Z=0$ unstable. Their tangents are uniformly transverse.
+In a fixed small square the equations read
+\[
+ U'=U(\lambda+f_1),\qquad
+ Z'=Z(-\kappa+f_2),\qquad |f_1|+|f_2|\le C_8(|U|+|Z|).
+\]
+From $|Z|=a$ to $|U|=a$ the integral of $|U|+|Z|$ is $O(a)$
+by exponential growth of $|U|$ and decay of $|Z|$ at rates
+bounded away from zero. For entry distance $\xi=|U_{\rm in}|$
+we obtain
+\begin{equation}\label{eq:box}
+ \lambda\Delta\tau=\log(a/\xi)-\int f_1\dd\tau,\qquad
+ |Z_{\rm out}|=a(\xi/a)^\rho
+       \exp\left(\int(f_2+\rho f_1)\dd\tau\right).
+\end{equation}
+The regular transitions to and from $S\pm a_0$ have nonzero
+transverse derivatives. We can therefore measure distance on those
+sections by the absolute difference in kinetic energy from the
+relevant separatrix. For incoming distance $y_0$ the scaled time
+times $\lambda$ is $\log(1/y_0)+O(1)$ and the outgoing distance
+is comparable to $y_0^\rho$.
+
+We also need the limits of the bounded terms. In
+\eqref{eq:box} the integrals converge to the sum of the limiting
+integrals along the two axes as $\xi,d,\nu\to0$. Indeed in a
+smaller square of side parameter $a'$ the integrals are $O(a')$.
+The two remaining segments converge to the corresponding finite
+axis segments by continuous dependence, using backward time
+at the exit. Letting $a'\downarrow0$ proves convergence.
+The regular transverse factors tend to their limiting derivatives.
+Thus for each type of passage the constant after subtracting
+$\log(1/y_0)$ is the one obtained in the limiting Hamiltonian
+problem. The ratio of exit distance to $y_0^\rho$ tends to one,
+since in that problem $\rho=1$ and the energy difference is
+preserved. This reasoning keeps $y_0^\rho$ intact, even if
+$\nu\log(1/y_0)$ is unbounded.
+
+\heading{Step 3. The second entry}
+The first incoming distance is $x(1+O(\nu))$. An inner orbit
+turns and leaves towards the large well. An outer orbit leaves at
+$S-a_0$ with negative velocity and kinetic energy \emph{above}
+that of the unstable branch by $x^\rho(1+o(1))$. The sign follows
+from the strictly positive kinetic energy at $y=S$ and nonintersection
+of speed graphs. From $S-a_0$ through the ordinary turn and back
+to that section the kinetic energy map is regular, with derivative
+tending to one.
+
+To find the excess on the next entry, first follow the unstable
+branch itself through that turn. Subtract at $S-a_0$ the kinetic
+energy of the stable branch which approaches $S$ from the left.
+By \eqref{eq:scaled} the difference equals
+\begin{equation}\label{eq:reinject}
+ \nu\left(\int_{\rm out}\widehat B|y'|\,|\dd y|
+                 +\int_{\rm in}\widehat B|y'|\,|\dd y|\right)
+ =\nu(2J+o(1)).
+\end{equation}
+The first arc goes from $S$ through the turn to the section.
+The second goes from that section to $S$ on the stable graph.
+Their limiting integrals sum to the work on the small Hamiltonian
+loop by \eqref{eq:Jd}. Both excesses are positive, so the actual
+second incoming distance is
+$(2J\nu+x^\rho)(1+o(1))$. It is comparable to $\nu+x^\rho$
+uniformly for small $x_0,d,\nu$. The orbit crosses to the large
+well after this second passage.
+
+The time estimate of \eqref{eq:time} follows from Steps~1--3.
+In each square the integral of $|\widehat B-B(s)|$ in scaled
+time is bounded by a constant times the integral of $|U|+|Z|$.
+All other pieces have bounded scaled time. Thus
+\begin{equation}\label{eq:merror}
+ \log P'(h)=\nu B(s)\sqrt d\,t_j(x)+O(\nu)
+\end{equation}
+by \eqref{eq:div}. This proves the derivative estimate in
+\eqref{eq:time}.
+
+\heading{Step 4. The time constant}
+By Step~2 we may compute each local additive constant in the
+limiting Hamiltonian field. The regular parts also converge to
+their Hamiltonian times by Step~1 and the regular small turn.
+Put $v=y-1$. The limiting speed on the saddle energy is
+$\sqrt2 |v|\sqrt{1+v/3}$. The two possible truncated legs, with
+times multiplied by $\sqrt2$, have integrals
+\[
+ \int_a^\infty\frac{\dd v}{v\sqrt{1+v/3}},
+ \qquad
+ \int_{-3}^{-a}\frac{\dd v}{|v|\sqrt{1+v/3}} .
+\]
+Each is $\log(12/a)+o(1)$ as $a\downarrow0$, by substitution
+of $\sqrt{1+v/3}$. In $|v|\le a$ use $t=v\sqrt{1+v/3}$.
+For kinetic energy distance $y_0$ the corresponding time element
+times $\sqrt2$ is
+\[
+ (1+O(|t|))\frac{|\dd t|}{\sqrt{t^2\pm y_0}} .
+\]
+The minus sign describes the inner turn and the plus sign an
+outer crossing. Integration by the inverse hyperbolic cosine
+or sine gives $2\log(2a/\sqrt{y_0})+O(a)+o_{y_0\to0}(1)$
+in both cases. The error with numerator $O(|t|)$ integrates to
+$O(a)$, as does the change of the section positions from
+$\pm a+O(a^2)$ to $\pm a$.
+
+An inner turn has two positive-side legs. The two outer crossings
+together have two legs on each side. Thus each passage, including
+its two legs, contributes the constant $2\log24=\log576$ after
+letting $a\downarrow0$. The two entry distances from Steps~1 and~3
+give \eqref{eq:576}.
+\end{proof}
+
+\subsection{From a section distance to a parameter distance}
+The section distance of a periodic point is itself unknown. The
+one-sided displacement at $h_c$ gives an integral equation for it.
+For a power law in $\Delta_j$, the corresponding section distance
+contains an extra logarithmic factor.
+
+\begin{proof}[Proof of Theorem~\ref{th:period}]
+Section~\ref{sec:regular} covers the case where
+$\Delta_j/\e^{5/2}$ stays bounded below. We consider the remaining
+limit $\Delta_j=o(\e^{5/2})$. For the multiplier statement these two
+cases suffice by passage to subsequences. We first invert the
+displacement to leading order and then evaluate the bounded term
+in \eqref{eq:constant}.
+
+\heading{Step 1. Integrating the displacement derivative}
+Set
+\[
+ \xi_j=\frac{2|\Phi_j|}{d^{5/2}}
+       \sim\frac{2D\Delta_j}{d^{5/2}},
+\]
+where \eqref{eq:der} gives the equivalence by integration from
+the exact zero. By \eqref{eq:twosides} the one-sided displacement
+in absolute value divided by $d^3$ is $\nu\xi_j(1+O(\e))$.
+Starting at $h_c$ and moving on the cycle side by $d^3 x$,
+the amount of this displacement removed, in the same units, is
+\[
+ F_j(x)=\int_0^x\left[P'(h_c+\iota_j d^3 y)-1\right]\dd y .
+\]
+One may integrate first from a positive lower limit and then
+use \eqref{eq:twosides}. For $0<t\le1$,
+\[
+ \log(1/t)\le L_j(tx)-L_j(x)\le(1+\rho)\log(1/t).
+\]
+The integral of $t^{-(1+\rho)\sigma}$ from zero to one is
+$1+O(\nu)$. Consequently \eqref{eq:time} gives
+\begin{equation}\label{eq:integrate}
+ F_j(x)=x\left\{\exp(\sigma L_j(x))(1+O(\nu))-1\right\}
+\end{equation}
+uniformly. For every sufficiently small fixed $x$,
+$F_j(x)/\nu$ has a positive lower bound for small $d,\nu$,
+since $\sigma/\nu$ is bounded below and $L_j(x)\ge\log(1/x)$.
+As $\xi_j\to0$, the unique periodic point therefore has scaled
+distance $x_*\to0$. The relative error contributed by the
+$O(\nu)$ term in \eqref{eq:integrate} at $x_*$ is at most
+$C_9\nu/(1-\exp(-\sigma L_j(x_*)))=o(1)$. Hence
+\begin{equation}\label{eq:inversion}
+ \nu\xi_j\sim x_*\left(\exp(\sigma L_j(x_*))-1\right).
+\end{equation}
+
+\heading{Step 2. Leading time at arbitrary distances}
+Put $X=\log(1/x_*)$, $V_*=\log(1/\nu)=\LL/2+O(1)$.
+By \eqref{eq:Lx},
+\[
+ L_j(x_*)=X+(n_j-1)\min(\rho X,V_*)+O(1).
+\]
+Since $\sigma V_*=o(1)$ and
+$1-\exp(-\sigma L_j(x_*))\asymp\min(\nu X,1)$,
+taking logarithms in \eqref{eq:inversion} yields
+\[
+ \rho X=H+\log\min(X,1/\nu)+O(1).
+\]
+Here $\log(1/\xi_j)=H+O(1)$ because $d/\e\to k$.
+The second term is at most $\log X$ for large $X$, so $X\sim H$.
+Substitution in \eqref{eq:time} proves \eqref{eq:minlaw}, since
+$\lambda\sqrt d/\sqrt{2k\e}\to1$.
+By \eqref{eq:merror} and $\sqrt d\,T\to\infty$ we have
+$\log m\sim b\e T$.
+
+\heading{Step 3. Power and logarithmic distances}
+Under the hypotheses of \eqref{eq:constant},
+$X\sim(p-5/2)\LL$ and $\sigma X\to0$. For an outer cycle
+$p<3$, so $x_*^\rho\sim x_*$ and $x_*/\nu\to\infty$. Thus
+$L_j(x_*)\sim\ell\LL$ and \eqref{eq:inversion} reduces to
+\[
+ x_*\sim\frac{\sqrt2\,\xi_j}{b\ell\LL}
+   \sim\frac{2\sqrt2\,D A_0}{b\ell k^{5/2}}\,
+        \e^{p-5/2}\LL^{\beta-1}.
+\]
+In \eqref{eq:576} the factor
+$\lambda\sqrt d/\sqrt{2k\e}=1+O(\sqrt\e)$ changes the
+rescaled time by $o(1)$ because it is $O(\LL)$ here.
+We obtain $\TT=n_j\log(576/x_*)+o(1)$, proving
+\eqref{eq:constant}.
+\end{proof}
+
+
+\subsection{An additive estimate at arbitrary distances}
+When $H$ grows as fast as $1/\sqrt\e$ or faster, replacing saddle
+eigenvalues by their leading terms in a time estimate can change
+even its bounded term. The following refinement uses the contracting
+eigenvalue at the actual parameter of the cycle. It also describes
+the change in the second passage at the edge of the range $p<3$
+in \eqref{eq:constant}.
+
+\begin{prop}\label{prop:uniform}
+Under the assumptions of Theorem~\ref{th:period}, suppose
+$\Delta_j=o(\e^{5/2})$. Let $-\Lambda_-=-\kappa\sqrt d<0$
+be the negative eigenvalue of the saddle in original time.
+Set
+\begin{equation}\label{eq:Z}
+ \Theta_j=H+(n_j-1)\min(H,\LL/2),\qquad
+ Z_j=\frac{2D\Delta_j}{k^3\e^2}
+      \frac1{1-\exp(-b\sqrt{\e/(2k)}\,\Theta_j)}.
+\end{equation}
+Then
+\begin{equation}\label{eq:allrates}
+ \Lambda_- T=\log\frac{576}{Z_j}
+          +(n_j-1)\log\frac{576}{Z_j+2J\sqrt{\e/k}}+o(1).
+\end{equation}
+\end{prop}
+
+\begin{proof}
+By \eqref{eq:Lx} and $\sigma\log(1/\nu)=o(1)$,
+\[
+ x_*\exp(\sigma L_j(x_*))
+   =x_*^\rho(\nu+x_*^\rho)^{-(n_j-1)\sigma}
+   \sim x_*^\rho .
+\]
+Also $L_j(x_*)\sim\Theta_j$ by \eqref{eq:time} and
+\eqref{eq:minlaw}, and $\sigma\sim b\sqrt{\e/(2k)}$.
+For positive $v\sim w$, we have $1-e^{-v}\sim1-e^{-w}$,
+since $\dd\log(1-e^{-w})/\dd\log w=w/(e^w-1)\le1$.
+Factoring the right side of \eqref{eq:inversion} now gives
+\[
+ x_*^\rho\sim
+ \frac{\nu\xi_j}{1-\exp(-\sigma L_j(x_*))}
+ \sim Z_j ,
+\]
+since $\nu\xi_j\sim 2D\e\Delta_j/d^3$.
+On multiplying \eqref{eq:576} by $\rho=1-\sigma$,
+the first logarithm becomes $\log(576/x_*^\rho)+o(1)$.
+The second is $O(1+\log(1/\nu))$, so multiplication changes
+it by $o(1)$. Substitution of $Z_j$ and $\nu\sim\sqrt{\e/k}$
+proves \eqref{eq:allrates}.
+\end{proof}
+
+For example, at $\Delta_{\oo}\sim A_0\e^3\LL$, $A_0>0$, one has
+$\Theta_{\oo}\sim\LL$ and
+$Z_{\oo}\sim C_*\sqrt\e$ with
+$C_*=2\sqrt2 D A_0/(b k^{5/2})$. The two terms in the denominator
+of the second logarithm in \eqref{eq:allrates} are now comparable.
+Since $\Lambda_-/\sqrt{2k\e}=1+O(\sqrt\e)$, we obtain
+\[
+ \TT-\LL\longrightarrow
+ \log\frac{576^2}{C_*(C_*+2J/\sqrt k)} .
+\]
+In particular, for $A_0=2L_{\oo}$ the two terms are asymptotically
+equal, and this limit is $\log(576^2 k/(8J^2))$.
+
+\subsection{The first corrections to the multiplier}
+The estimate $\log m\sim b\e T$ uses only the value of $B$ at the
+cusp. To see what the next terms measure, set $s=0$ for $u\le0$
+and use the saddle position $s=s(d)$ for $u>0$. Define
+\begin{equation}\label{eq:centered}
+ I_B=\int_0^L\frac{B-b}{Q}\dd z,\qquad
+ \mathcal V=\frac{\log m}{\e}-B(s)T-2I_B .
+\end{equation}
+The integral is convergent. In particular $F=I_B+bF_1$, where
+$F_1$ is the finite part in \eqref{eq:fp} with numerator one.
+Subtraction of the trace at the actual saddle removes the large
+time contribution even when $T$ grows faster than any power of $1/\e$.
+
+\begin{prop}\label{prop:mult}
+Under the assumptions of Theorem~\ref{th:bound}, every approach
+through local cycles satisfies $\mathcal V\to0$.
+If $\Delta_j=o(\e^{5/2})$, then
+\begin{equation}\label{eq:centeredsaddle}
+ \frac{\mathcal V}{\sqrt d}\ \longrightarrow\ -6\sqrt2\, n_j B'(0).
+\end{equation}
+In the two unbounded regimes of \eqref{eq:scales},
+\begin{equation}\label{eq:centeredpower}
+ T\left(\frac{\log m}{\e}-bT-2I_B\right)
+ \longrightarrow
+ \begin{cases}
+ -4\sqrt3\,\pi B'(0) &\text{if }\omega\to-\infty,\\
+ -12\sqrt3\,\pi B'(0) &\text{if }\omega\to+\infty .
+ \end{cases}
+\end{equation}
+\end{prop}
+
+\begin{proof}
+We first reduce the integral in the multiplier to a convergent
+difference of two scaled integrals. We then evaluate this difference
+at the saddle level and in the two power laws of
+\eqref{eq:centeredpower}.
+
+\heading{Step 1. A common integral}
+For the two rows of \eqref{eq:scales} use $l,P_0,t_*$ from
+Proposition~\ref{prop:profile}. When $\Delta_j=o(\e^{5/2})$ take
+$l=d$, $P_0=1$, and $t_*=1$ inside or $-2$ outside. In all cases
+$s/l\to\sqrt{P_0}$, $|u|=O(l^2)$ and $\e=O(l)$. We claim
+\begin{equation}\label{eq:centprofile}
+ \frac{\mathcal V}{\sqrt l}\ \longrightarrow\
+ 2B'(0)\lim_{M\to\infty}
+ \left(\int_{t_*}^M\frac{y-\sqrt{P_0}}{w_{t_*,P_0}(y)}\dd y
+       -\frac{2\sqrt M}{\alpha}\right).
+\end{equation}
+At a double zero of the squared speed the quotient has bounded
+one-sided limits. At infinity the integrand differs from
+$1/(\alpha\sqrt y)$ by $O(y^{-3/2})$.
+
+By \eqref{eq:div}, $\mathcal V+2I_B$ is the time integral of
+$B(z)-B(s)$ over one period. On each of the two legs at
+$Ml\le z\le q$ for $M$ large, the absolute speed $v$ satisfies
+\begin{equation}\label{eq:tailv}
+ v\asymp z^{3/2},\qquad
+ |v-Q|\le C_{10}(l^2 z^{-1/2}+\e z).
+\end{equation}
+For ordinary minima and for the two separatrices from $s$ into
+the large well, \eqref{eq:tailv} follows from \eqref{eq:tails}
+and the first remainder bound after \eqref{eq:fix}. In the saddle
+case, at $s+d a_0$ both legs of the orbit have bounded scaled
+speed by Steps~1--3 of Lemma~\ref{lem:time}. Hence their kinetic
+energies in the original coordinates differ from the corresponding
+separatrix energies by $O(d^3)$. These differences remain $O(d^3)$
+up to $q$ by \eqref{eq:transfer} with $\pm\e$ on the respective legs.
+Indeed the reciprocal graph speed has integral $O(d^{-1/2})$
+there. The effect on speed for $z\ge Md$ is $O(d^3 z^{-3/2})$,
+which proves \eqref{eq:tailv} also in this case.
+
+The resulting difference on each leg satisfies
+\[
+\begin{aligned}
+ &\int_{Ml}^q\left|\frac{B(z)-B(s)}v-\frac{B(z)-b}{Q}\right|\dd z\\
+ &\quad\le C_{11}\int_{Ml}^q
+   \left(\frac{l}{z^{3/2}}+\frac{l^2}{z^{5/2}}+\frac{\e}z\right)\dd z\\
+ &\quad=O\big(\sqrt{l/M}+\e|\log l|\big).
+\end{aligned}
+\]
+Beyond $q$ the difference is $O(l)$ by regular dependence of the
+time integrals up to the turn, \eqref{eq:tailv} at $q$ and $s=O(l)$.
+
+For fixed $M$, on the remaining part we use $z=ly$ and scaled
+time $\sqrt l\,t$. After division of the integral by $\sqrt l$,
+the new integrand in scaled time is
+$(B(ly)-B(s))/l\to B'(0)(y-\sqrt{P_0})$ uniformly on compact sets.
+For ordinary minima the convergence of the integrals follows
+from the bounds on reciprocal speeds in Lemma~\ref{lem:ordinary}.
+For the saddle passages, the integrand is bounded by a constant
+times $|y-S|$. In a square of size $a$ from Step~2 of
+Lemma~\ref{lem:time}, its integral is $O(a)$ since
+$|y-S|=O(|U|+|Z|)$. Outside these squares the trajectories converge
+to the Hamiltonian arcs, including the ordinary turn in the small
+lobe. We may thus pass to the limit and then let $a\downarrow0$.
+Both legs give the same integral in \eqref{eq:centprofile}.
+Finally the contribution to $I_B$ from $[0,Ml]$ divided by $\sqrt l$
+tends to $2B'(0)\sqrt M/\alpha$. Letting $M\to\infty$ proves
+\eqref{eq:centprofile}. Every sequence of cycles has a subsequence
+covered by one of these cases, giving $\mathcal V\to0$.
+
+\heading{Step 2. Evaluation at the saddle}
+For $P_0=1$ and $t_*=1$ or $-2$ the integrand in
+\eqref{eq:centprofile} is
+$\operatorname{sgn}(y-1)/(\alpha\sqrt{y+2})$.
+The subtracted integral from $1$ has limit $-2\sqrt3/\alpha$.
+Integration from $-2$ to $1$ adds the same amount.
+This proves \eqref{eq:centeredsaddle}.
+
+\heading{Step 3. Evaluation for $P_0=0$}
+Here $s=o(l)$ and $T=O(l^{-1/2})$, so replacing $B(s)$ by $b$
+in $T\mathcal V$ costs $o(1)$. For $\eta=\operatorname{sgn}t_*$
+put
+\[
+ p_\eta=\int_\eta^\infty\frac{\dd v}{\sqrt{v^3-\eta}},\qquad
+ q_\eta=\lim_{M\to\infty}
+       \left(\int_\eta^M\frac{v\dd v}{\sqrt{v^3-\eta}}-2\sqrt M\right).
+\]
+After scaling $y=|t_*|v$, \eqref{eq:actualmin} and
+\eqref{eq:centprofile} give
+\[
+ \sqrt l\,T\longrightarrow\frac{2p_\eta}{\alpha\sqrt{|t_*|}},
+ \qquad
+ T\mathcal V\longrightarrow\frac{4B'(0)}{\alpha^2}p_\eta q_\eta .
+\]
+We evaluate the constants by Euler's beta integral. For $\eta=1$,
+differentiating $2\sqrt v\sqrt{1-v^{-3}}$ gives
+$(v+2v^{-2})/\sqrt{v^3-1}$. Thus
+$q_+=-2\int_1^\infty v^{-2}/\sqrt{v^3-1}\dd v$.
+For $\eta=-1$ the part of $q_-$ on $v>0$ is the integral of
+$v^{-1/2}((1+v^{-3})^{-1/2}-1)$. Integrating by parts gives
+$-3\int_0^\infty v^{-7/2}(1+v^{-3})^{-3/2}\dd v$.
+Substitution of $v^{-3}$ on $[1,\infty)$ for the plus sign,
+and of $|v|^3$ on each side of zero for the minus sign, yields
+\[
+\begin{aligned}
+ 3p_+&=\mathrm B(1/6,1/2),&
+ 3q_+&=-2\mathrm B(5/6,1/2),\\
+ 3p_-&=\mathrm B(1/3,1/2)+\mathrm B(1/3,1/6),&
+ 3q_-&=-\mathrm B(2/3,1/2)-3\mathrm B(5/6,2/3).
+\end{aligned}
+\]
+By the gamma recurrence and reflection formulas,
+$p_-=\sqrt3\,p_+$, $q_-=\sqrt3\,q_+$ and
+$p_+q_+=-2\pi/\sqrt3$.
+Since $\alpha^2=2/3$ and $t_*>0$ precisely for $\omega\to-\infty$
+in this case, these identities give \eqref{eq:centeredpower}.
+\end{proof}

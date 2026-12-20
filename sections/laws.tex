@@ -1,0 +1,352 @@
+\section{Homoclinic parameters and contact with an arc}\label{sec:laws}
+
+The signs in \eqref{eq:previ}--\eqref{eq:prevo} can be traced to
+different data of the equation. We allow the restoring force and
+the damping to vary and express $k,D,c$ in terms of this data.
+We then derive the arc restrictions of Theorem~\ref{main:arcs}
+from two local estimates.
+
+\subsection{The loop and its integrals}
+In coordinates $(z,\dot z)$ consider
+\begin{equation}\label{eq:model}
+ \ddot z=G(z,u)+\e B(z)\dot z,\qquad
+ G(z,u)=z^2\phi(z)-u\psi(z,u).
+\end{equation}
+We normalize the potential by $V(z,u)=-\int_0^z G(y,u)\dd y$.
+The functions are real analytic near $[0,L]$ at $u=0$,
+$\phi(0)=\psi(0,0)=1$, and $b=B(0)>0$. We assume
+\begin{equation}\label{eq:well}
+ V(z,0)<0\quad(0<z<L),\qquad V(L,0)=0,\qquad G(L,0)<0 .
+\end{equation}
+Assume also that $G(\cdot,0)$ has a unique zero in $(0,L)$, which
+is simple. The loop at $u=\e=0$ consists of the graphs $\dot z=\pm Q(z)$,
+where
+\[
+ Q(z)=\sqrt{-2V(z,0)}\sim \alpha z^{3/2}\quad(z\downarrow0),
+ \qquad \alpha=\sqrt{2/3}.
+\]
+For $u=d^2>0$, the zeros near $0$ are $s=s(d)=d+O(d^2)$
+and $-d+O(d^2)$, analytic in $d$ by scaling $z=d y$.
+For $\e>0$ the trace is positive at both zeros, while the
+determinant $-G_z$ is negative at $s$ and positive at the other
+zero. Thus $(s,0)$ is a saddle and the other equilibrium is a source.
+There is no nearby zero for $u<0$. The change $z=1-x$ in
+\eqref{eq:duff} gives
+\begin{equation}\label{eq:duffB}
+ \phi(z)=1-z,\qquad \psi(z,u)=(1-z)^3,\qquad
+ B(z)=5/6-z,\qquad L=4/3 .
+\end{equation}
+
+Assume the balance $\int_0^L BQ\dd z=0$. We use the functions
+\begin{equation}\label{eq:ANW}
+ A(z)=\frac{\int_0^z BQ\dd y}{Q(z)},\quad
+ N(z)=\int_0^z BA\dd y-\tfrac12 A(z)^2,\quad
+ W(z)=\int_0^z\psi(y,0)\dd y ,
+\end{equation}
+where products inside integrals are evaluated at the integration
+variable. Define
+\begin{align}
+ C&=\int_0^L\frac{BN}{Q}\dd z,\qquad
+ D=\int_0^L\frac{BW}{Q}\dd z,\label{eq:CD}\\
+ F&=\lim_{r\downarrow0}
+ \left(\int_r^L\frac{B}{Q}\dd z-\frac{2b}{\alpha\sqrt r}\right).
+ \label{eq:fp}
+\end{align}
+At zero, $A=O(z)$, $N=O(z^2)$ and
+$B/Q-b/(\alpha z^{3/2})=O(z^{-1/2})$.
+At $L$, balance gives $A=O(L-z)$, and $Q^{-1}$ has only an
+inverse square root singularity. Thus \eqref{eq:CD}--\eqref{eq:fp}
+are finite. Throughout the local results we assume
+\begin{equation}\label{eq:positive}
+ C>0,\qquad D>0,\qquad k=\sqrt{C/D}.
+\end{equation}
+The constants $C$ and $-D$ will be the coefficients of $\e^2$ and
+$u$ in the energy difference of the saddle branches divided by $2\e$.
+At a regular energy $h$ near zero let $z_1(h)<z_2(h)$ be the two
+turns of the unperturbed orbit near the loop. Its half-work is
+\[
+ M(h)=\int_{z_1(h)}^{z_2(h)}B(z)\sqrt{2(h-V(z,0))}\dd z .
+\]
+Over the full orbit $\int B(z)\dot z^2\dd t=2M(h)$. In the proof of
+Lemma~\ref{lem:return} we identify $F$ as the coefficient of $h$
+in the expansion of $M$ at zero. It also determines the coefficient
+of the first possible logarithm in the inner boundary.
+
+\subsection{Bifurcation curves and period estimates}
+We count cycles meeting $z=q$, $\dot z<0$, at energy
+$h=\dot z^2/2+V(q,u)$ in a fixed small interval about zero.
+Here $q>0$ is fixed and small. The inner cycle surrounds only the
+continuation of the unique equilibrium in $0<z<L$ at $u=0$. The outer
+cycle also surrounds the two equilibria near the cusp.
+
+To specify the polynomial part of the inner boundary put
+\begin{align}
+ J&=\frac{12\sqrt2}{5}b,\quad c=\frac{J k^{5/2}}D,\quad
+ I_*=\sqrt2\,b^3\left(\frac{31}{50}-\frac{2\pi^2}{5}\right),
+ \qquad K=-\frac{12}{5}b^2,\label{eq:JI}\\
+ J_1&=\int_{-2}^1
+ \left(B'(0)y\,w(y)
+ +\frac{b}{w(y)}
+ \left[\phi'(0)\frac{y^4-1}{4}
+      -\psi_z(0,0)\frac{y^2-1}{2}\right]\right)\dd y ,
+ \label{eq:Jone}
+\end{align}
+where $w(y)=(1-y)\sqrt{2(y+2)/3}$. The two coefficients $J,J_1$
+come from the small Hamiltonian lobe to the left of $s$.
+Let $\Pi(r)$ be the Taylor polynomial through degree three at
+$r=0$ of the solution $P=P(r)$, $P(0)=k^2$, of
+\begin{equation}\label{eq:Pi}
+ 0=C-DP+JrP^{5/4}+\tfrac23 Fr^2P^{3/2}
+       +r^3\big(J_1 P^{7/4}+I_* P^{3/4}\big).
+\end{equation}
+The derivative with respect to $P$ at $(0,k^2)$ is $-D$, so
+$\Pi$ is well defined and $\Pi'(0)=c$.
+
+The first estimate locates the two saddle loops. We include control
+of derivatives so that we can construct paths with specified regularity.
+
+\begin{thm}\label{th:bound}
+For \eqref{eq:model} under the assumptions of
+Section~\ref{sec:laws}, there is a fixed interval about zero on
+the indicated section for which the local cycle count, hyperbolicity
+and homoclinic limits are as in Theorem~\ref{main:gap}. The
+boundaries satisfy
+\begin{align}
+ u_{\ii}&=\e^2\Pi(\sqrt\e)+L_{\ii}\e^4\LL+O(\e^4),
+ & L_{\ii}&=\frac{K F k^2}{D},\label{eq:innerloc}\\
+ u_{\oo}&=k^2\e^2+2c\e^{5/2}+L_{\oo}\e^3\LL+O(\e^3),
+ & L_{\oo}&=\frac{J b k^2}{2\sqrt2 D}>0 .\label{eq:outerloc}
+\end{align}
+The remainders are analytic for $\e>0$. Their derivatives of any
+fixed order $r\ge0$ are $O_r(\e^{4-r})$ and $O_r(\e^{3-r})$,
+respectively.
+\end{thm}
+
+For a cycle on branch $j\in\{\ii,\oo\}$ define
+\begin{equation}\label{eq:defdelta}
+ n_{\ii}=1,\qquad n_{\oo}=2,\qquad
+ \Delta_{\ii}=u_{\ii}-u,\quad \Delta_{\oo}=u-u_{\oo},\quad
+ H=\log\frac{\e^{5/2}}{\Delta_j} .
+\end{equation}
+Thus $\Delta_j$ is positive on the indicated branch. The second
+estimate describes the time when this distance is small compared
+with the width of the interval without cycles.
+
+\begin{thm}\label{th:period}
+In the setting of Theorem~\ref{th:bound}, the period and multiplier
+satisfy $\log m\sim b\e T$. If $\Delta_j/\e^{5/2}$ is bounded below
+by a positive constant, $\TT$ stays bounded. If $\Delta_j=o(\e^{5/2})$,
+then
+\begin{equation}\label{eq:minlaw}
+ \TT\sim H+(n_j-1)\min(H,\LL/2).
+\end{equation}
+More precisely, suppose
+$\Delta_j\sim A_0\e^p\LL^\beta$ with $A_0>0$, $\beta\in\mathbb R$,
+$p>5/2$, and $p<3$ if $j=\oo$. For $\ell=n_j(p-5/2)$,
+\begin{equation}\label{eq:constant}
+ \TT=\ell\LL+n_j(1-\beta)\log\LL
+   +n_j\log\frac{576\,b\,\ell\, k^{5/2}}{2\sqrt2\,D A_0}+o(1).
+\end{equation}
+\end{thm}
+
+The coefficient $n_j$ in \eqref{eq:constant} counts the passages
+which contribute a full logarithm. On the outer branch the second
+passage contributes at most $\LL/2$ to leading order, even if $H$ is
+much larger. For Figure~\ref{fig:contact} we measure contact by
+$p=\lim\log\Delta_j/\log\e$ when this limit exists.
+For $p>5/2$, division of \eqref{eq:minlaw} by $\LL$ gives
+\[
+ \lim R=p-5/2+(n_j-1)\min(p-5/2,1/2).
+\]
+The result is zero at $p=5/2$ as well. Indeed on any sequence one
+can pass to a subsequence where $\Delta_j/\e^{5/2}$ stays bounded
+below or tends to zero, in which case $H=o(\LL)$.
+A factor $\LL^\beta$ in the distance leaves the contact order
+unchanged. In particular the filled inner endpoint corresponds
+to $\Delta_{\ii}\sim L_{\ii}\e^4\LL$ for analytic Duffing arcs.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/contact}
+\caption{Period limits for $\Delta_j=\e^{p+o(1)}$, $p\ge5/2$.
+Analytic Duffing arcs realize the rational abscissas on the
+solid segments, excluding the open endpoint.}
+\label{fig:contact}
+\end{figure}
+
+
+\subsection{What Taylor coefficients can prescribe}\label{sec:arcs}
+We now deduce the arc statements from
+Theorems~\ref{th:bound} and~\ref{th:period}. This argument also
+identifies which property of the damping decides whether $3/2$
+is attained.
+
+\begin{cor}\label{cor:arc}
+Assume $F\ne0$ in Theorem~\ref{th:bound}.
+For the local cycles of \eqref{eq:model} the conclusions of
+Theorem~\ref{main:arcs} hold with $b$ in place of $5/6$ in
+\eqref{eq:multlim} and with the inner interval in
+\eqref{eq:spectra} replaced by $[0,3/2)$ when $F>0$. If $F<0$, every smooth
+nonflat arc attaining $3/2$ satisfies
+\begin{equation}\label{eq:maxconstant}
+ \TT-\tfrac32\LL\ \longrightarrow\
+ \log\frac{432\,b\, k^{5/2}}{\sqrt2\,D L_{\ii}} .
+\end{equation}
+\end{cor}
+
+\begin{proof}
+We first compare the powers in an arc with the boundary expansions,
+then construct arcs attaining the limits.
+
+\heading{Step 1. Contact of finite order}
+If $\e$ is flat and $u$ has finite order, $u$ has a fixed sign and
+$|u|/\e^2\to\infty$.
+In this case $R\to0$ by Theorem~\ref{th:period}.
+Otherwise let $m_0$ be the finite order of $\e$.
+Write $\e(\eta)=\eta^{m_0}f(\eta)$ with $f(0)>0$. Then
+$t=\eta f(\eta)^{1/m_0}$ is a smooth local coordinate with positive
+derivative at zero, and $t=\e^{1/m_0}$ on the positive half-arc.
+Taylor's formula for $u$ gives, to any fixed order, powers of $\e$
+with exponents in $\frac1{m_0}\mathbb Z$.
+
+Consider the signed difference from either boundary in
+\eqref{eq:innerloc}--\eqref{eq:outerloc}.
+If a power below the first logarithmic order differs, its first
+nonzero difference fixes the sign. Otherwise the logarithm fixes the
+sign, even if the arc has a power at exactly that order. Thus the
+region is eventually fixed. For a cycle with $\Delta_j=o(\e^{5/2})$
+the possibilities are
+\begin{alignat}{2}
+ \Delta_{\ii}&\sim A_0\e^p,\quad &&5/2<p<4,\notag\\
+ \Delta_{\ii}&\sim L_{\ii}\e^4\LL,\quad &&F<0,\label{eq:contacts}\\
+ \Delta_{\oo}&\sim A_0\e^p,\quad &&5/2<p<3,\notag
+\end{alignat}
+where $p$ is rational and $A_0>0$. Indeed $K<0$ and the inner
+cycle needs $u<u_{\ii}$, whereas the outer cycle needs $u>u_{\oo}$
+and $L_{\oo}>0$. All remaining cycles have $\Delta_j/\e^{5/2}$
+bounded away from zero. This includes every smooth graph $u=u(\e)$,
+since the coefficient of $\e^{5/2}$ in each boundary is nonzero.
+
+Theorem~\ref{th:period} now gives the stated restrictions,
+including \eqref{eq:maxconstant} by \eqref{eq:constant} with
+$\beta=1$. In all cases $\e T=O(\sqrt\e\,\LL)$, proving
+\eqref{eq:multlim} with $b$ as claimed.
+
+\heading{Step 2. Realization}
+For the two power laws of \eqref{eq:contacts}, use the polynomial
+part of the corresponding boundary in $\sqrt\e$ and add
+$-\e^p$ on the inner side or $+\e^p$ on the outer side. Substitution
+$\e=\eta^{m_0}$ with $m_0$ a common multiple of $2$ and the denominator of
+$p$ gives polynomial arcs. For $F<0$ the inner polynomial part alone
+gives \eqref{eq:maxconstant}. The arcs $u=0$ and $u=2k^2\e^2$ give
+zero on the two branches.
+
+For the flat arcs take $\e=\exp(-1/\eta^2)$ and
+$u=u_j(\e)\pm\Delta_j$, with the sign chosen on the cycle side.
+Both compositions $u_j(\e(\eta))$ extend smoothly and flatly by zero,
+by the derivative bounds in Theorem~\ref{th:bound} and the chain rule.
+For $\Delta_j=\e^{5/2+r}$, $r>0$, \eqref{eq:minlaw} gives
+\[
+ R\ \longrightarrow\ r+(n_j-1)\min(r,1/2).
+\]
+As $r$ varies this covers $(0,\infty)$. The same choices give
+$m\to1$. For $R\to0$ take $\Delta_j=\e^{5/2}$. Finally, if
+$\Delta_j=\e^{5/2}\exp(-\gamma/\sqrt\e)$ with $\gamma>0$, then
+\[
+ \log m\longrightarrow b\gamma/\sqrt{2k},\qquad R\longrightarrow\infty .
+\]
+Replacing $\gamma/\sqrt\e$ by $1/\e$ gives $m\to\infty$.
+With $\LL^2$ in its place we have $R\to\infty$ and
+$\log m=O(\sqrt\e\,\LL^2)\to0$. Each added term is smooth and
+flat in $\eta$. Conversely, a finite limit of $R$ implies
+$\e T=O(\sqrt\e\,\LL)$ and hence $m\to1$. Since $m>1$
+on every cycle, the list of pairs is complete.
+\end{proof}
+
+Fix the finite order $m_0$ of $\e$ on smooth arcs in
+Corollary~\ref{cor:arc}. If $m_0$ is odd, no power in
+$\frac1{m_0}\mathbb Z$ can
+match the nonzero term of order $5/2$, so only zero occurs. For
+even $m_0$ and $F<0$, the positive limits are exactly
+\[
+ \frac{h}{m_0}\quad(1\le h\le 3m_0/2)\quad\text{inside},\qquad
+ \frac{2h}{m_0}\quad(1\le h<m_0/2)\quad\text{outside},
+\]
+with integer $h$. Indeed $p=5/2+h/m_0$ in \eqref{eq:contacts},
+and the polynomial constructions work with $\e=\eta^{m_0}$.
+For $F>0$ only the inner value $3/2$ is lost.
+
+The same expansions give a sharp threshold for graphs of finite
+regularity. Here $C^{r,\theta}$ means that the $r$th derivative
+is Hölder continuous with exponent $\theta$, including Lipschitz
+continuity at $\theta=1$.
+
+\begin{cor}\label{cor:holder}
+Every $C^{2,\theta}$ graph $u=u(\e)$ through zero with
+$1/2<\theta\le1$ has $R\to0$ on the cycle side.
+For $\theta=1/2$ every multiplier limit in $[1,\infty]$ occurs
+on each branch. With $\e=t^2$, $t\ge0$, and $F\ne0$, every graph
+$u=u(t)$ of class $C^{7,1}$ on the inner side or $C^{5,1}$ on the
+outer side has $m\to1$. Replacing the respective Lipschitz condition
+by any exponent $\theta<1$, $\theta>0$, again permits every
+multiplier limit.
+\end{cor}
+
+\begin{proof}
+The $C^{2,\theta}$ remainder is $O(\e^{2+\theta})$,
+too small for a term matching $\e^{5/2}$ if $\theta>1/2$.
+For $\e=t^2$ the first logarithms are proportional to $t^8\log(1/t)$
+and $t^6\log(1/t)$, respectively. Taylor remainders of orders
+$O(t^8)$ and $O(t^6)$ cannot cancel them. Thus $H=O(\LL)$
+whenever $\Delta_j=o(\e^{5/2})$ in the Lipschitz cases.
+In either distance regime Theorem~\ref{th:period} yields
+$\log m=O(\sqrt\e\,\LL)=o(1)$.
+
+Conversely \eqref{eq:innerloc}--\eqref{eq:outerloc} and their
+derivative bounds give $u_j'''=O(\e^{-1/2})$ and hence
+$u_j\in C^{2,1/2}$ in $\e$.
+In $t$, the derivatives of order eight and six, respectively, are
+$O(1+|\log t|)$, so the preceding derivatives are Hölder for every
+exponent less than one. These assertions follow by integration,
+using $\int_0^h|\log s|\dd s=O(h|\log h|)$ for small $h$.
+The exponential distances in Step~2 of the proof of
+Corollary~\ref{cor:arc} are already flat in $\e$. To realize $m\to1$
+one may use distance $\e^3$ on either branch.
+\end{proof}
+
+The obstruction to analytic arcs also describes the geometry of the
+parameter sets. Recall that a set is subanalytic if locally it is the
+projection of a relatively compact semianalytic set, given locally
+by finite Boolean combinations of analytic equalities and inequalities
+\cite[Definitions~2.1 and~2.2]{Nie}.
+
+\begin{cor}\label{cor:subanalytic}
+Under the assumptions of Theorem~\ref{th:bound}, neither the set
+of parameters with a local cycle nor its subset with $m>m_0$, for
+any fixed $m_0>1$, is subanalytic at $(0,0)$. Both assertions hold
+for the full plane in \eqref{eq:duff}.
+\end{cor}
+
+\begin{proof}
+At an accumulation point of a subanalytic set there is a nonconstant
+real analytic arc through the point with its positive half in the
+set \cite[Theorem~2.5]{Nie}. Subanalyticity is preserved under
+finite intersections, closure and complementation
+\cite[Theorem~2.4]{Nie}. Intersect the two sets in question
+with the open semianalytic region
+\[
+ \e>0,\qquad u-k^2\e^2>\tfrac32c\e^{5/2}
+\]
+(the second inequality can be squared after requiring a positive
+left side). By \eqref{eq:innerloc}--\eqref{eq:outerloc},
+this retains precisely the outer cycles near the origin. The outer comparisons in the proof of
+Corollary~\ref{cor:arc} use only $L_{\oo}>0$, independently of $F$.
+Thus the outer subset with $m>m_0$ accumulates at the origin but
+admits no such arc. For the cycle set, its boundary within the same
+open region is the outer homoclinic graph, which also accumulates
+at the origin and admits no analytic arc through it by
+\eqref{eq:outerloc}.
+The full-plane assertion follows from the localization in
+Section~\ref{sec:examples}.
+\end{proof}
+

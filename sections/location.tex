@@ -1,0 +1,129 @@
+\section{Rational bounds for the limiting ratio}\label{app:location}
+
+We locate the crossing $r_*$ and the maximum at $r_{\mathrm m}$
+in Lemma~\ref{lem:single} by evaluating $p_j$ and $A_j$ at
+rational turns. The monotonicity of these two functions allows
+us to bracket their inverses.
+
+For $a=a_j(v)$ put $B_0=3(a^2-1)$ and $m_0=(2-3a/\sqrt{B_0})/4$.
+Then $v=\gamma_j(2-3a+a^3)/4$. Substitution
+$y-a=\sqrt{B_0}\tan^2(\theta/2)$ in \eqref{eq:scaledT} gives
+\[
+ \begin{aligned}
+ K(m)&=\int_0^{\pi/2}(1-m\sin^2\theta)^{-1/2}\dd\theta,\qquad
+ C_0=\frac{4\sqrt3}{n_j B_0^{1/4}},\\
+ p_j(v)&=C_0 K(m_0),\\
+ p_j'(v)&=\frac{4 C_0}{\gamma_j B_0}
+    \left(\frac9{4 B_0^{3/2}} K'(m_0)-\frac{3a}{2B_0}K(m_0)\right).
+ \end{aligned}
+\]
+In fact the substituted integral runs from $0$ to $\pi$ with
+symmetric integrand, and $\dd a/\dd v=4/(\gamma_j B_0)$.
+
+The entries in the last two columns below have absolute error
+less than $10^{-7}$. The turn coordinates are exact decimals.
+\begin{equation}\label{eq:bracket}
+\begin{array}{c|r|rr}
+ j&a&A_j(v)&p_j(v)\\ \hline
+ \ii& 5.0245022&17.6689991&3.7825250\\
+ \oo&-4.1236678&17.6690006&3.7825258\\
+ \ii& 5.0246070&17.6700003&3.7824843\\
+ \oo&-4.1237470&17.6699995&3.7824809
+\end{array}
+\end{equation}
+For this table and the next we use a single change of variable
+to keep the argument of the power series away from one.
+With $t=\sqrt{1-m}$ and $\ell=(1-t)/(1+t)$ we have
+\[
+ K(m)=(1+\ell)K(\ell^2),\qquad
+ \frac{\dd\ell}{\dd m}=\frac1{t(1+t)^2}.
+\]
+Indeed in the defining integral set
+$\sin\theta=(1+\ell)\sin\varphi/(1+\ell\sin^2\varphi)$
+for $0\le\varphi\le\pi/2$, using $m=4\ell/(1+\ell)^2$.
+In every evaluation below $0<\ell^2<4/5$. We use the identity
+and its derivative, with the following series at $\ell^2$.
+Binomial expansion and integration of the even powers of sine give
+\[
+ K(m)=\frac\pi2\sum_{n\ge0} c_n m^n,\qquad
+ c_0=1,\qquad c_{n+1}=c_n\left(\frac{2n+1}{2n+2}\right)^2 .
+\]
+Take $N=320$ and keep the terms through degree $N$ before
+differentiating. For $K,K'$ add respectively the intervals from
+zero to
+\[
+ \frac{2(4/5)^{N+1}}{1-4/5},\qquad
+ \frac{2(N+1)(4/5)^N}{(1-4/5)^2}.
+\]
+These bounds follow from $c_n\le1$, $\pi/2<2$ and the geometric
+series. For explicit rounding rules one can enclose each square
+root between consecutive multiples of $10^{-24}$ by squaring,
+using two square roots for $B_0^{1/4}$. Enclose $\pi$ between
+$3.141592653589793238462643$ and the next multiple of $10^{-24}$,
+for instance by the first 20 terms and the alternating series
+bound in $\pi=16\arctan(1/5)-4\arctan(1/239)$. In each series
+sum the powers successively from $m^0=1$, rounding products and
+sums outwards to multiples of $10^{-24}$ and using exact $c_n$.
+Substitution into \eqref{eq:Aclosed} gives \eqref{eq:bracket}.
+
+In the first pair, $A_{\ii}<17.669<A_{\oo}$ and
+$p_{\ii}<p_{\oo}$. Since both $p_j$ decrease, it follows that
+$f_{\ii}(17.669)<f_{\oo}(17.669)$. In the second pair the
+inequalities reverse at $17.670$. This proves the claimed
+bounds for $r_*$.
+
+
+To locate the maximum take $0<r<1$, $v=v_j(r)$, $p=p_j(v)$ and
+\[
+ d_j^*=-\frac{p_j'(v)}{p^2}
+       =\frac{r-\gamma_j}{v(v-\gamma_j)p^2}.
+\]
+Then $h_0Q_T'/Q_T=d_{\ii}^*-d_{\oo}^*$ by \eqref{eq:perpass}.
+The following table gives a lower bound $a_0$ for $a_j(v)$,
+with upper bound $a_0+3\cdot10^{-10}$. The last two columns
+have absolute errors below $10^{-7}$ and $10^{-8}$, respectively.
+\begin{equation}\label{eq:bracketpeak}
+\begin{array}{c|c|r|rr}
+ r& j&a_0&p&d_j^*\\ \hline
+ 0.26247&\ii& 1.5001162665 &7.6685592&0.07335982\\
+ 0.26247&\oo&-2.0437097458 &8.3163073&0.07335970\\
+ 0.26248&\ii& 1.5001262785 &7.6685187&0.07335734\\
+ 0.26248&\oo&-2.0437115626 &8.3162634&0.07335738
+\end{array}
+\end{equation}
+To check each row, evaluate $A_j$ and $p_j$ at both endpoints
+of the indicated interval for $a$, as for \eqref{eq:bracket}.
+The two values of $A_j$ bracket $r$, and both values of $p_j$
+lie within the stated error. Thus the same bound holds for $p$
+by monotonicity. For $d_j^*$ use the indicated interval for $p$
+and the rational endpoints for $v$ obtained from $a$.
+The signs of $Q_T'$ in \eqref{eq:bracketpeak} are positive
+and negative at the smaller and larger $r$, respectively.
+Hence $0.26247<r_{\mathrm m}<0.26248$.
+Since both times decrease, we have
+\[
+ 2.1689<\frac{2\cdot8.3162633}{7.6685593}
+ <M_*<\frac{2\cdot8.3163074}{7.6685186}<2.1690 .
+\]
+
+
+We finish by bounding the coefficient $S$ of \eqref{eq:polysign}.
+At $r=r_{\mathrm m}$ the two turns $a_j^*=a_j(v_j(r))$ and times
+$f_j(r)$ lie in the following intervals by monotonicity and
+\eqref{eq:bracketpeak}.
+\[
+\begin{array}{c|cc}
+ j & a_j^* & f_j(r)\\ \hline
+ \ii &[1.5001162665,1.5001262788]&[7.6685186,7.6685593]\\
+ \oo &[-2.0437115626,-2.0437097455]&[8.3162633,8.3163074]
+\end{array}
+\]
+Use these intervals with $r\in[0.26247,0.26248]$ in
+\[
+ E_j^*=U_0(a_j^*),\quad v=(2-3E_{\ii}^*)/4,\quad
+ g=\frac{36(1-r)}{5v(1-v)f_{\ii}(r)^2},\quad h=\frac{81\sqrt k}{17\pi}.
+\]
+Here $g=d_{\ii}^*/h_0$ and $h=c/(2k^2)$ by \eqref{eq:duffconst}.
+Direct interval arithmetic gives $0.5281<g<0.5283$.
+Substituting the original intervals and $M_*=2f_{\oo}(r)/f_{\ii}(r)$
+in \eqref{eq:polysign} gives $5.28<S<5.29$.

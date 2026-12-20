@@ -1,0 +1,209 @@
+\section{The logarithm in the inner connection}\label{sec:inner}
+
+For $u=d^2>0$ we apply Lemma~\ref{lem:exp} at $r=s(d)$.
+The Hamiltonian half-work $M_s$ contains powers of $\sqrt d$.
+The logarithm appears one step later, in the coefficient $C_s$.
+We compute both expansions because the terms preceding the logarithm
+specify which arcs can follow the inner curve.
+
+\subsection{A signed integral over both lobes}
+At the saddle energy let $z_-<s<L_s$ be the two ordinary turns,
+so $V(z_-,d^2)=V(L_s,d^2)=V(s,d^2)$. In the small lobe
+$z_-=d(-2+O(d))$. Indeed, with $S=s/d$ and $z=dy$, the scaled
+force and its primitive based at the saddle are
+\begin{equation}\label{eq:g}
+ g_d(y)=y^2\phi(dy)-\psi(dy,d^2),\qquad
+ W_d(y)=\int_S^y g_d(v)\dd v .
+\end{equation}
+Here $W_d$ is in scaled coordinates, distinct from $W$ in
+\eqref{eq:ANW}. At $d=0$ we have $W_0(y)=(y-1)^2(y+2)/3$.
+The small turn follows from the simple root $-2$.
+Write $Y=\sqrt{2(V(s,d^2)-V(z,d^2))}$ on both lobes.
+
+\begin{lem}\label{lem:M}
+As $d\downarrow0$,
+\begin{equation}\label{eq:Mexp}
+ M_s=-Dd^2+Jd^{5/2}+\tfrac23 Fd^3+J_1d^{7/2}+O(d^4).
+\end{equation}
+In fact $M_s$ is analytic in $\sqrt d$ at zero.
+\end{lem}
+
+\begin{proof}
+Consider the signed integral
+\[
+ M^{\rm sign}(d)=\int_{z_-}^{L_s}B(z)\operatorname{sgn}(z-s)Y(z)\dd z.
+\]
+The signed speed is $(z-s)\sqrt{(z-z_-)(L_s-z)}$ times a positive
+analytic factor. To see this, divide $Y^2$ successively by its
+analytic root factors, twice at $s$. At $d=0$ the quotient extends
+positively across zero since $Q^2\sim 2z^3/3$, and across $L$ by
+\eqref{eq:well}. After linear rescaling to fixed endpoints the
+integral is analytic in $d$.
+
+To compute the integer powers, split at a fixed small $\delta>0$.
+Since $V(s,d^2)=2d^3/3+O(d^4)$, the coefficients of $d,d^2,d^3$
+on $[\delta,L_s]$ are
+\begin{equation}\label{eq:uppercoeff}
+ 0,\qquad -\int_\delta^L\frac{BW}{Q}\dd z,\qquad
+ \frac23\int_\delta^L\frac BQ\dd z .
+\end{equation}
+Indeed the integral on this part is analytic in the independent
+variables $u$ and the starting energy $h=V(s,d^2)$ by
+\eqref{eq:event}. Its first derivatives can be integrated at fixed
+$z$ since the speed vanishes at the ordinary turn.
+
+The lower signed integral is $\delta^{5/2}$ times a function analytic
+in $(\delta,d/\delta)$ near $(0,0)$. This follows by setting
+$z=\delta y$ in the factorization and using analyticity of
+$s/\delta$ and $z_-/\delta$ in those variables. Its coefficients of
+$d$ and $d^2$ tend to zero. That of $d^3$ is
+$\delta^{-1/2}(a_0+O(\delta))$ for a constant $a_0$. The coefficient
+of $d^3$ in $M^{\rm sign}$ is independent of $\delta$, so the
+divergent term in \eqref{eq:uppercoeff} must cancel. There is no
+constant term from the lower integral. With balance this gives
+$M^{\rm sign}=-Dd^2+\frac23 Fd^3+O(d^4)$.
+
+Finally $M_s=M^{\rm sign}+d^{5/2}J(d)$, where
+\begin{equation}\label{eq:Jd}
+ J(d)=\int_{z_-/d}^{S} B(dy)\sqrt{2W_d(y)}\dd y .
+\end{equation}
+This integral is analytic in $d$ by the same factorization in scaled
+coordinates. At $d=0$, $J(0)=b\int_{-2}^1 w(y)\dd y=J$.
+Since $g_d(S)=0$, differentiation gives
+\[
+ \left.\partial_d W_d(y)\right|_{d=0}
+   =\int_1^y\big(\phi'(0)v^3-\psi_z(0,0)v\big)\dd v .
+\]
+Differentiating \eqref{eq:Jd} gives $J'(0)=J_1$ as in
+\eqref{eq:Jone}. This proves \eqref{eq:Mexp}.
+\end{proof}
+
+\subsection{The singular coefficient of the work}
+In $R_1$ of \eqref{eq:Rs} the leading correction to $A_s$
+has a term proportional to $s^2/z$. Integration gives a logarithm.
+In $R_2$ we must integrate this logarithm once more against the
+singular weight $B/Y$. We will separate a contribution of order
+$s^{3/2}$ before combining the two logarithmic coefficients.
+
+\begin{lem}\label{lem:C}
+The second coefficient of \eqref{eq:expand} at $r=s$ satisfies
+\begin{equation}\label{eq:Cexp}
+ C_s=C+I_*d^{3/2}+K Fd^2\log(1/d)+O(d^2).
+\end{equation}
+\end{lem}
+
+\begin{proof}
+We first keep the ratio $s/z$ fixed. We then integrate the resulting
+expansion and match it to the regular part of the orbit.
+
+\heading{Step 1. Factoring at the saddle}
+Let $d=\delta(s)=s+O(s^2)$ be the inverse of $s(d)$ and write
+$\theta=s/z$ on $[s,q]$. There is a function $\mathcal Y$ such that
+\[
+ Y(z)=z^{3/2}\mathcal Y(z,\theta),\quad
+ \mathcal Y(z,\theta)=(1-\theta)U_2(z,\theta),\quad
+ \mathcal Y(0,\theta)=\alpha(1-\theta)\sqrt{1+2\theta}.
+\]
+Here $U_2$ is positive analytic on a neighborhood of
+$[0,q]\times[0,1]$. Indeed $Y^2/z^3$ is obtained by integrating
+$2G(zv,\delta(z\theta)^2)/z^2$ from $\theta$ to $1$.
+The integrand vanishes at $v=\theta$ and the quotient after
+division by $(1-\theta)^2$ is positive at $z=0$.
+Also $\mathcal Y_\theta(z,0)=0$ because $\delta(s)^2$ and the
+saddle energy have no linear term in $s$.
+
+Substitution into \eqref{eq:Ar} gives $A_s(z)=z\,a(z,\theta)$
+and $N_s(z)=z^2 n(z,\theta)$ with
+\begin{align}
+ a(z,\theta)&=\frac{\displaystyle
+  \int_\theta^1 B(zv)v^{3/2}\mathcal Y(zv,\theta/v)\dd v}
+                {\mathcal Y(z,\theta)},\label{eq:a}\\
+ n(z,\theta)&=\int_\theta^1 B(zv)v\,a(zv,\theta/v)\dd v
+                  -\tfrac12 a(z,\theta)^2.\label{eq:n}
+\end{align}
+Near $\theta=1$ the numerator in \eqref{eq:a} vanishes to order
+at least two in $1-\theta$. Hence $a=O(1-\theta)$ and
+$n=O((1-\theta)^2)$, also after one $z$ derivative at fixed $\theta$.
+
+\heading{Step 2. Integrating the first correction}
+All errors in this step are uniform with one $z$ derivative.
+Write $\mathcal Y(z,\theta)=Y_0(z)+Y_2(z)\theta^2+O(\theta^3)$.
+In \eqref{eq:a} the integrated remainder is
+$O(\theta^3\int_\theta^1 v^{-3/2}\dd v)=O(\theta^{5/2})$.
+Extending the first two integrals to zero costs the same order.
+Consequently
+\begin{equation}\label{eq:a2}
+ a(z,\theta)=a(z,0)+a_2(z)\theta^2+O(\theta^{5/2}),
+ \qquad a_2(0)=-12b/5 .
+\end{equation}
+Indeed the quadratic coefficient is
+\[
+ a_2(z)=\frac{\int_0^1 B(zv)v^{-1/2}Y_2(zv)\dd v
+                         -a(z,0)Y_2(z)}{Y_0(z)}.
+\]
+At zero we have $Y_2(0)/Y_0(0)=-3/2$ and $a(0,0)=2b/5$,
+so $a_2(0)=(-3/2)(2b-2b/5)$. In \eqref{eq:n} the integrated
+remainder is $O(\theta^{5/2}\int_\theta^1v^{-3/2}\dd v)=O(\theta^2)$.
+The term from $a_2$ in the integral is
+\[
+ \theta^2\int_\theta^1 B(zv)a_2(zv)\frac{\dd v}{v}
+   =K\theta^2\log(1/\theta)+O(\theta^2).
+\]
+The derivative in $z$ of the difference from the leading term has
+the same bound because differentiating the integrand contributes
+a factor $v$. With $f=B(z)n/\mathcal Y$ we obtain
+\begin{equation}\label{eq:f}
+ f(z,\theta)=f(z,0)+K\frac{B(z)}{Y_0(z)}\theta^2\log(1/\theta)
+                         +O(\theta^2).
+\end{equation}
+The bounds at $\theta=1$ permit this remainder estimate up to one.
+
+\heading{Step 3. Integration in $z$}
+Extend $f$ by zero for $\theta>1$. A superscript $0$ on $R_i$
+denotes evaluation at $s=d=0$. From \eqref{eq:Rs},
+\begin{equation}\label{eq:R2int}
+ R_2-R_2^0=\int_0^q \sqrt z\,\{f(z,s/z)-f(z,0)\}\dd z .
+\end{equation}
+We first replace the first argument of $f$ by zero. The change
+of variable $z=sy$ then gives
+\[
+ s^{3/2}\int_0^{q/s}\sqrt y\,\{f(0,1/y)-f(0,0)\}\dd y .
+\]
+The integral up to infinity equals $I_*$ by
+Appendix~\ref{app:I}. For the tail we use \eqref{eq:f} and
+$\int_R^\infty y^{-3/2}\log y\dd y=(2\log R+4)/\sqrt R$.
+The contribution beyond $q/s$, including the factor $s^{3/2}$, is
+\[
+ \frac{2Kb}{\alpha\sqrt q}s^2\log(1/s)+O(s^2).
+\]
+In the difference between \eqref{eq:R2int} and its frozen version,
+the remainder in \eqref{eq:f} gains a factor $z$ by Step~2.
+The integral on $(0,s)$ is $O(s^{5/2})$ and on $(s,q)$ the
+integrated remainder is $O(s^2\int_s^q z^{-1/2}\dd z)$.
+Since $Q=z^{3/2}Y_0$, the logarithmic contribution to the
+difference is exactly
+\[
+ K s^2\int_s^q\left(\frac BQ-\frac b{\alpha z^{3/2}}\right)
+       \log(z/s)\dd z .
+\]
+The weight in parentheses is $O(z^{-1/2})$, integrable also
+against $\log z$. Combining this integral with the tail subtraction
+gives
+\begin{equation}\label{eq:match}
+ R_2-R_2^0=I_*s^{3/2}+K F_q s^2\log(1/s)+O(s^2),
+\end{equation}
+where $F_q=\int_0^q(B/Q-b/(\alpha z^{3/2}))\dd z-2b/(\alpha\sqrt q)$.
+
+By \eqref{eq:a2} integrated against $zB(z)$,
+$R_1-R_1^0=K s^2\log(1/s)+O(s^2)$, and $R_0-R_0^0=O(s^2)$
+by \eqref{eq:tails} on the tail and the speed bounds near zero.
+The derivatives of $\JJ$ in \eqref{eq:regC} change by $O(s^2)$.
+Moreover
+\[
+ \JJ_h(0,0,0)=\int_q^L\frac{B}{Q}\dd z .
+\]
+Thus $F_q+\JJ_h(0,0,0)=F$ by \eqref{eq:fp}, and the logarithmic
+coefficient in \eqref{eq:regC} is $KF$.
+Replacing $s$ by $d+O(d^2)$ proves
+\eqref{eq:Cexp}.
+\end{proof}

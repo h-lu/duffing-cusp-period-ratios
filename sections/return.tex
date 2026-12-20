@@ -1,0 +1,351 @@
+\section{One-sided returns and the work between turns}\label{sec:return}
+
+We turn to the proofs of Theorems~\ref{th:bound}
+and~\ref{th:period}. A section across the large loop has one missing
+return when the saddle is present. We first identify all finite returns
+and the signs needed on either side of that point. We then expand an
+energy difference at the ordinary turn near $L$. This choice keeps the
+singularity at the cusp separate from the motion of the other turn.
+
+\subsection{The finite returns}
+Fix $q>0$ so small that $B>0$ on $[-2q,2q]$ and $G(z,0)>0$ on
+$0<|z|\le 2q$. In particular, for small $u\ge0$, $G>0$ on
+$(s,q]$, with $s(0)=0$. For $u<0$ we use $s=0$ as a reference
+section and $G>0$ on $[-q,q]$.
+
+Let $r\in[s,q)$ be close to zero. To trace both branches from rest
+at $r$ towards increasing $z$ use $\beta=\e$ for forward time and
+$\beta=-\e$ for reversed time. Their speeds $v_\beta$ satisfy
+\begin{equation}\label{eq:v}
+ (v_\beta^2/2)'=G(z,u)+\beta B(z)v_\beta,\qquad
+ v_\beta(r)=0 .
+\end{equation}
+The prime here means differentiation in $z$. At $\beta=0$ the
+speed is $Y(z)=\sqrt{2(V(r,u)-V(z,u))}$. On $(r,q]$ there is
+a unique positive solution, including when $r=s$ is an equilibrium.
+Indeed, two positive solutions for $\beta_1,\beta_2$ satisfy
+\[
+ (v_1-v_2)'=-\frac{G}{v_1v_2}(v_1-v_2)+(\beta_1-\beta_2)B .
+\]
+For positive initial speed, $(v_\beta^2)'\le C_0(1+v_\beta^2)$
+precludes blowup. The square cannot first vanish at $z>r$, since
+its derivative there would be $2G>0$. As the initial speed decreases
+to zero, the difference estimate gives uniform convergence. The
+same derivative test excludes a zero of the limit on $(r,q]$. In particular
+\begin{equation}\label{eq:contraction}
+ |v_\beta(z)-Y(z)|\le |\beta|\|B\|_\infty(z-r).
+\end{equation}
+The squared speeds are locally uniformly Lipschitz, also when
+extended by zero to the left of $r$. Compactness and uniqueness
+give continuity in $r$ up to $s$. At an equilibrium these trajectories
+take infinite time to reach their endpoint by uniqueness of the time flow.
+
+Write $H_\beta(r)=v_\beta(q)^2/2+V(q,u)$. From $q$ towards the
+large turn near $L$ the map from energy to potential at that turn is
+\begin{equation}\label{eq:event}
+ \EE_\beta(h)=h+\beta\JJ(h,u,\beta),\qquad
+ \JJ=\int_q^{\text{large turn}} B(z)v_\beta(z)\dd z .
+\end{equation}
+Here the initial speed at $q$ is $\sqrt{2(h-V(q,u))}$. The map is
+analytic near $(h,u,\beta)=(0,0,0)$, since the event $\dot z=0$
+is transverse at $L$ and the integral is the time integral of
+$B(z)\dot z^2$ up to the event. In particular $\EE_\beta'=1+O(|\beta|)$.
+The turn position is determined by its potential since $G(L,0)<0$.
+For small parameters both maps $\EE_{\pm\e}$ have images containing
+a fixed neighborhood of zero by the inverse function theorem.
+
+For a minimum $r$ whose two arcs reach $q$, including ordinary minima
+below $s$ when both arcs exist, put
+\begin{align}
+ \mathcal R(\beta,r)&=\int_r^q Bv_\beta\dd z,\qquad
+ H_\beta(r)=V(r,u)+\beta \mathcal R(\beta,r),\notag\\
+ E_\beta(r)&=\EE_\beta(H_\beta(r)),\qquad
+ \Phi(r)=\frac{E_\e(r)-E_{-\e}(r)}{2\e}.\label{eq:Phi}
+\end{align}
+At an ordinary minimum the first return $P$ to the negative velocity
+section at $q$ then satisfies
+\begin{equation}\label{eq:displacement}
+ \EE_{-\e}(P(H_{-\e}(r)))=E_\e(r),\qquad
+ P(H_{-\e}(r))-H_{-\e}(r)=\frac{2\e\Phi(r)}{1+O(\e)} .
+\end{equation}
+The first identity matches the two arcs at the same large turn.
+The second follows by the mean value theorem. When $u\ge0$ set
+$h_c=H_{-\e}(s)$ and $\Phi_{\ii}=\Phi(s)$.
+
+We will use strict increase of the displacement even when the time
+between successive crossings is arbitrarily long.
+
+\begin{lem}\label{lem:return}
+There is a fixed interval $\II$ about $h=0$ on which the first return
+exists except at $h_c$ for $u\ge0$. The displacement $P(h)-h$ is negative at the left endpoint and
+positive at the right endpoint. On every
+finite return in $\II$,
+\begin{equation}\label{eq:div}
+ P'(h)=\exp\left(\e\int B(z(t))\dd t\right)>1 ,
+\end{equation}
+with the integral taken over the return. For $u\ge0$ the left limit
+of $P(h)-h$ at $h_c$ is $2\e\Phi_{\ii}/(1+O(\e))$, and the jump is
+nonnegative. Thus at most one periodic orbit meets the section in
+$\II$, and any such orbit is hyperbolic and repelling.
+\end{lem}
+
+\begin{proof}
+We first prove existence of the finite returns. We then compute
+their derivative, determine the endpoint signs and count the cycles.
+
+\heading{Step 1. The domain of the return}
+For $r\ge s$, $H_{-\e}(r)$ decreases strictly with $r$ by uniqueness
+of positive speed graphs. For small fixed $r_0\in(0,q)$,
+$H_{-\e}(r_0)\to V(r_0,0)<0$, while $H_{-\e}(s)\to0$.
+Choose the interval about zero small enough that its left
+endpoint exceeds $V(r_0,0)$. By continuity and
+\eqref{eq:displacement}, all inputs in that interval below
+$H_{-\e}(s)$ return. At $H_{-\e}(s)$ itself the minimum is ordinary
+precisely when $u<0$.
+
+For $h>H_{-\e}(s)$ the incoming speed exceeds $v_{-\e}$ based
+at $s$. The difference cannot decrease as $z$ decreases to $s$.
+The orbit crosses $z=s$ with $\dot z<0$ in finite time.
+In $[-q,q]$ the energy
+$h(z,\dot z)=\dot z^2/2+V(z,u)$ increases in time, and along any
+monotone segment
+\[
+ |{\dd h}/{\dd z}|\le C_0\e(1+|h|).
+\]
+Since $V(-q,0)>0$, small initial energies and small parameters
+preclude reaching $-q$. If the orbit continued monotonically for
+infinite time, its speed would tend to zero by boundedness of the
+acceleration and finite distance traveled. The limit would be an
+equilibrium. All possible equilibria to the left of $s$ in this
+interval have potential at most $V(s,u)$, below the crossing energy.
+Consequently the orbit turns at a regular point. For $u>0$ it passes
+the source and the point to its left with potential $V(s,u)$ before
+turning. On the way back to $z=s$ the potential is strictly
+below its value at the turn. The orbit therefore crosses $z=s$
+with $\dot z>0$, then reaches $z=q$ with speed greater than
+the forward speed based at $s$.
+
+The energy bound keeps the outgoing data in the domain of
+\eqref{eq:event}. The orbit completes its first return by way of the
+large turn and crosses the section with negative velocity.
+For $u\ge0$ the left limit $P(h_c-0)$ follows from continuity in
+$r$ and \eqref{eq:displacement}. Since the two maps in
+\eqref{eq:event} are increasing, the outgoing speed comparison
+gives $P(h)>P(h_c-0)$ for every $h>h_c$ in the interval.
+
+\heading{Step 2. The derivative in energy coordinates}
+Write $X$ for the vector field, $\varphi_t$ for its flow and
+$\Sigma(h)$ for the point of the section. If $t_1$ is the
+return time, differentiating $\varphi_{t_1}(\Sigma(h))=\Sigma(P(h))$
+introduces a term proportional to $X$ from $t_1'(h)$.
+Taking determinants with $X$ eliminates this term. Since
+$\Sigma'=(0,1/\dot z)$, we have $\det(X,\Sigma')=1$ at both ends.
+The variational equation therefore gives
+\[
+ P'(h)=\det D\varphi_{t_1}(\Sigma(h))
+       =\exp\left(\e\int_0^{t_1} B(z(t))\dd t\right).
+\]
+
+The time outside $[-q,q]$ is bounded uniformly by the regular
+excursion in \eqref{eq:event}. On the outgoing arc fix a strip
+$[a_0,2a_0]\subset(0,q)$ with $a_0$ small. All sufficiently small
+incoming energies and parameters give a turn below $a_0$ and speed
+at most $C_1a_0^{3/2}$ on the strip. Indeed, first fix $a_0$, then
+use the energy bound in Step~1 and $V(z,0)=-z^3/3+O(z^4)$.
+Thus the strip contributes at least $C_2 a_0^{-1/2}$ to the integral
+in \eqref{eq:div}. We choose $a_0$ first to dominate all negative
+contributions, then choose $\II$ and the parameters small enough.
+This proves \eqref{eq:div}. The bounded increasing return to the
+right of $h_c$ has a limit there, and Step~1 gives the jump inequality.
+
+\heading{Step 3. Endpoint signs and uniqueness}
+The Hamiltonian half-work $M(h)$ of Section~\ref{sec:laws}
+extends continuously to $M(0)=0$ by balance.
+For the endpoint signs we need $M'(h)>0$ near zero. The following
+calculation also identifies the finite part \eqref{eq:fp} in the
+known cuspidal expansion \cite[Section~2, Lemma~1]{LH},
+\cite[Theorem~1.2]{YH}.
+
+In $M'(h)=\int B/\sqrt{2(h-V(z,0))}\dd z$, the part above $q$
+tends to $\int_q^L B/Q\dd z$. Below $q$ set
+$y=(-3V(z,0))^{1/3}=z+O(z^2)$ with real cube root,
+$q_1=y(q)$, $\delta=\sqrt[3]{3|h|}$ and
+$\eta=-\operatorname{sgn}h$. Write $B(z)\dd z=(b+yE(y))\dd y$
+with $E$ analytic. The constant part gives
+\[
+ \frac b\alpha\int_{\eta\delta}^{q_1}\frac{\dd y}{\sqrt{y^3-\eta\delta^3}}
+ =\frac b{\alpha\sqrt\delta}
+   \int_\eta^\infty\frac{\dd v}{\sqrt{v^3-\eta}}
+   -\frac{2b}{\alpha\sqrt{q_1}}+o(1).
+\]
+The part with $yE(y)$ tends to
+$\alpha^{-1}\int_0^{q_1}E(y)y^{-1/2}\dd y$, by scaling on
+$[\eta\delta,2\delta]$ where its size is $O(\sqrt\delta)$, and
+dominated convergence elsewhere. Since $y^{-1/2}-z^{-1/2}\to0$
+at zero, the constant terms add to $F$. Thus
+$M'(h)=a_\pm|h|^{-1/6}+F+o(1)$ with $a_\pm>0$ for $h\to0^\pm$.
+Integration yields the regular linear term $Fh$ after the term of
+order $|h|^{5/6}$.
+
+At the two fixed nonzero endpoints of $\II$ the displacement
+divided by $\e$ tends to $2M(h)$ by regular dependence of the flow
+and integration of the energy derivative. This gives the signs.
+
+Finally, every intersection of a periodic orbit with the ray
+$z=q$, $\dot z<0$ has the same orientation. If two intersections
+occurred, we could choose $(q,-\delta)$ above both, with $\delta>0$
+and off the orbit, since all intersections on the ray are transverse.
+The signed count on the ray below $(q,-\delta)$ would have absolute
+value at least two. This contradicts the winding number bound of one
+for a simple closed curve about a point off it. All cycles in
+question therefore correspond to fixed points of $P$. Strict increase
+of $P(h)-h$ on its domain and \eqref{eq:div} give the assertion.
+\end{proof}
+
+\subsection{An expansion uniform down to the turning point}
+To locate the homoclinic curves we need $\Phi(s)$. Away from the
+curves we can bracket the minimum of a cycle by testing the signs
+of $\Phi(r)$ for ordinary turns. We give one estimate for both
+calculations. With $l>0$ a length tending to zero, consider the data
+\begin{itemize}
+\item $l=d$, $u=d^2>0$, $r=s(d)$,
+\item $u/l^2\to P_0\ge0$, $r=l t$ with $t$ in a compact subset
+of $(\sqrt{P_0},\infty)$ or $(-\infty,-2\sqrt{P_0})$.
+\end{itemize}
+In the second case $r$ is an ordinary turn. Indeed the limiting
+scaled squared speed on the Hamiltonian arc is
+\begin{equation}\label{eq:profilew}
+ w_{t,P_0}(y)^2=2\big((y^3-t^3)/3-P_0(y-t)\big),
+ \qquad y\ge t.
+\end{equation}
+It has a simple zero at $t$ and is positive for $y>t$.
+Indeed $(y^2+ty+t^2)/3$ is at least $t^2$ for $y\ge t>0$
+and at least $t^2/4$ for $t<0$. In both cases take $\e=O(l)$.
+
+For $Y=\sqrt{2(V(r,u)-V(z,u))}$ define
+\begin{align}
+ A_r(z)&=\frac{\int_r^z BY\dd y}{Y(z)},&
+ N_r(z)&=\int_r^z BA_r\dd y-\tfrac12 A_r(z)^2,\label{eq:Ar}\\
+ R_0&=\int_r^q BY\dd z,&
+ R_1&=\int_r^q BA_r\dd z,\qquad
+ R_2=\int_r^q\frac{BN_r}{Y}\dd z .\label{eq:Rs}
+\end{align}
+We show below that $R_0,R_1,R_2$ are the first three Taylor
+coefficients of $\mathcal R(\beta,r)$ in \eqref{eq:Phi}, indexed by degree. Let $M_r$ be the Hamiltonian
+half-work $\int_r^{L_r} BY\dd z$ where $L_r$ is the turn near
+$L$ at potential $V(r,u)$.
+
+\begin{lem}\label{lem:exp}
+For the data above both arcs reach $q$ and
+\begin{align}
+ \Phi(r)&=M_r+\e^2 C_r+O(\e^4),\label{eq:expand}\\
+ C_r&=R_2+\JJ_h R_1+\tfrac12\JJ_{hh}R_0^2
+          +\JJ_{h\beta}R_0+\tfrac12\JJ_{\beta\beta},
+          \label{eq:regC}
+\end{align}
+where all derivatives are evaluated at $(V(r,u),u,0)$.
+The limit of $C_r$ is $C$ in \eqref{eq:CD}. For ordinary turns
+in the second case, $C_r=C+O(l^{3/2})$.
+\end{lem}
+
+\begin{proof}
+We estimate the speed on the singular part of the orbit, identify
+the coefficient at $l=0$ and then bound the error for ordinary turns.
+
+\heading{Step 1. Expansion of the speed}
+Put $m_l(z)=l+\max(z,0)$. On $[r,Ml]$, with $M$ large and fixed,
+\[
+ Y\asymp\sqrt l\,(z-s)\quad(r=s),\qquad
+ Y\asymp l\sqrt{z-r}\quad(r=lt).
+\]
+The first estimate follows by factoring the double zero of $Y^2$
+at $s$, and the second follows from \eqref{eq:profilew} by scaling.
+On $[Ml,q]$ we have $Y\asymp z^{3/2}$ by \eqref{eq:model} and
+$V(r,u)=O(l^3)$. For $1\le n\le4$ these bounds give
+\begin{equation}\label{eq:weight}
+ \frac1{Y(z)^2}\int_r^z Y(y)m_l(y)^{-(n-1)/2}\dd y
+        \le C_3 m_l(z)^{-n/2}.
+\end{equation}
+On the first interval this follows by integrating a linear or
+square root factor. On the tail the integral is $O(z^{3-n/2})$.
+
+Write $v_\beta=Y f$. The equation
+\begin{equation}\label{eq:fix}
+ f^2=1+\frac{2\beta}{Y^2}\int_r^z BY f\dd y
+\end{equation}
+has a unique solution close to one for $|\beta|\le c_0\sqrt l$
+with $c_0$ sufficiently small. In fact the square root of the
+right side, chosen near one, is a contraction on the closed ball
+$\|f-1\|_\infty\le 1/2$ by \eqref{eq:weight}. The ratios extend
+continuously to $r$. This also constructs the arcs when the
+force changes sign along them. The solution is analytic in
+$\beta$ by uniform iteration for complex $\beta$ in this disk.
+
+For $n=1,\ldots,4$ the remainder after degree $n-1$ in $f$ is
+$O(|\beta|^n m_l^{-n/2})$. For $n=1$ this follows by dividing
+$f^2-1$ by $f+1$. Inductively, let $f_{[n-1]}$ be the Taylor
+polynomial. Subtract its square in \eqref{eq:fix}. In the
+integral the remainder after degree $n-2$ gives the desired bound
+by \eqref{eq:weight}. In the square, terms of degree at least $n$
+satisfy the same bound by the coefficient estimates through
+$n-1$, obtained from the preceding remainder bounds at $\beta=0$.
+The lower degrees cancel, and $f+f_{[n-1]}$ is bounded away from
+zero after decreasing $c_0$. Coefficient comparison gives
+$v_\beta=Y+\beta A_r+\beta^2 N_r/Y+\cdots$.
+Since $\int_r^q Y m_l^{-2}\dd z=O(1)$, the integrated remainder
+after degree three is $O(\beta^4)$. In \eqref{eq:Phi} we average
+the values at $\beta=\pm\e$ of
+\begin{equation}\label{eq:mean}
+ \mathcal R(\beta,r)+\JJ\big(V(r,u)+\beta \mathcal R(\beta,r),u,\beta\big).
+\end{equation}
+This proves \eqref{eq:expand}--\eqref{eq:regC}.
+
+\heading{Step 2. The coefficient on the cuspidal loop}
+In \eqref{eq:Rs}, $Y$, $A_r$, $N_r/Y$ are bounded in absolute
+value by constants times $Y$, $Y m_l^{-1/2}$, $Y m_l^{-1}$,
+respectively. Thus their integrals converge to the corresponding
+integrals with $r=u=0$ and $Y=Q$. We show that the regular terms
+in \eqref{eq:regC} at the limit add exactly $\int_q^L BN/Q\dd z$.
+
+For this purpose start the regular arc at $q$ with energy
+$\beta R_0+\beta^2 R_1$, using the limiting coefficients. For
+each fixed $q\le z<L$ its speed has coefficients $Q,A,N/Q$
+through degree two by \eqref{eq:v} and the data at $q$.
+The turn $L(\beta)$ satisfies $L'(0)=0$ because the derivative of
+its potential is $\int_0^L BQ\dd z=0$. Near the turn the speed has
+the form
+\[
+ \sqrt{L(\beta)-z}\,
+ U_1\big(\sqrt{L(\beta)-z},\beta\big)
+\]
+with $U_1$ analytic. Indeed the distance to the turn is the
+square of the remaining time times a positive analytic factor.
+The second Taylor coefficient at fixed $z$ may therefore be
+integrated to $L$. To see this directly, cut at $L-\delta$.
+In the remaining integral substitute $y=L(\beta)-z$.
+The integrand is $\sqrt y$ times an analytic function of
+$\sqrt y,\beta$, and the upper limit is $\delta+O(\beta^2)$.
+Thus the second coefficient of the remaining integral is
+$O(\sqrt\delta)$ and vanishes as $\delta\downarrow0$. This identifies
+the regular contribution, and the full limit is $C$.
+
+\heading{Step 3. A bound on the error}
+For both choices of $r$ and $z\ge Ml$, $|Y^2-Q^2|\le C_4 l^2 z$, since $|u|=O(l^2)$
+and $V(r,u)=O(l^3)$. Successive use of \eqref{eq:Ar} gives
+\begin{align}
+ |Y-Q|&\le C_5 l^2 z^{-1/2},&
+ |A_r-A|&\le C_5 l^2/z,\notag\\
+ |N_r-N|&\le C_5 l^2(1+\log(z/l)).\label{eq:tails}
+\end{align}
+Indeed the lower intervals of length $O(l)$ contribute $O(l^{5/2})$
+in the first numerator and $O(l^2)$ in the second integral.
+On the tail one integrates $l^2 z^{-1/2}$ and then $l^2/z$.
+Thus the change of $R_2$ is at most a constant times
+\[
+ l^{3/2}+l^2\int_{Ml}^q z^{-3/2}(1+\log(z/l))\dd z=O(l^{3/2}).
+\]
+The changes of $R_0$ and $R_1$ are $O(l^2)$ and
+$O(l^2\log(1/l))$, respectively. Analyticity of $\JJ$ now gives
+the rate from \eqref{eq:regC}.
+\end{proof}
+

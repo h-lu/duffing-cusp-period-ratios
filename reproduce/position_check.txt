@@ -1,0 +1,14 @@
+268 bits, degree 64, section 1.00
+  connections in units d2 from k^2 e^2: 1.0000724861233329  2.0033859864220655
+          distance/unit      scaled T_i        |ratio-2|
+  root 1  1.59773026116751   12.849988347804   6.595e-22
+  root 2  17.66734527097990   3.782664267636   2.928e-20
+  largest final difference of kinetic mismatches 2.148e-50
+326 bits, degree 78, section 0.87
+  connections in units d2 from k^2 e^2: 1.0000724861233329  2.0033859864220655
+          distance/unit      scaled T_i        |ratio-2|
+  root 1  1.59773026116751   12.849988347804   6.595e-22
+  root 2  17.66734527097990   3.782664267636   2.928e-20
+  largest final difference of kinetic mismatches 2.148e-50
+Both connections agree with close.py to 16 decimal places in d2 units.
+Both distances and both inner times agree with pairs.py at displayed precision.

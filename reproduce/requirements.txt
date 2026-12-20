@@ -1,0 +1,4 @@
+# Versions used for the supplied results. The PDF build uses only the standard library.
+sympy==1.14.0
+mpmath==1.3.0
+gmpy2==2.2.2

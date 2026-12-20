@@ -1,0 +1,17 @@
+SciPy 1.18.0
+inner e=1e-06, u=0.0, z=1.8443205599808457e-06, v=0.0
+  reference T=4380.48629382247, log(m)=0.0036415244477344447
+  rtol=2e-12  turn gap=8.44e-15  relative errors T=1.5e-13, log(m)=1.5e-13
+  rtol=3e-14  turn gap=3.11e-15  relative errors T=1.78e-15, log(m)=1.78e-15
+outer e=1e-06, u=9.80392156862745e-15, z=-1.4824910456866634e-06, v=0.0
+  reference T=8493.388500852428, log(m)=0.007068945683362427
+  rtol=2e-12  turn gap=1.07e-13  relative errors T=9.66e-15, log(m)=1.01e-14
+  rtol=3e-14  turn gap=0  relative errors T=1.11e-15, log(m)=9.99e-16
+inner e=1e-08, u=4.902354252832414e-19, z=7.001731163393378e-10, v=0.0
+  reference T=803423.4062464532, log(m)=0.006695106191014963
+  rtol=2e-12  turn gap=2.84e-14  relative errors T=1.25e-12, log(m)=1.25e-12
+  rtol=3e-14  turn gap=3.55e-15  relative errors T=3.63e-11, log(m)=3.63e-11
+outer e=1e-08, u=4.902751598713349e-19, z=7.001965146905238e-10, v=-1.3086164062300166e-15
+  reference T=643302.0446098945, log(m)=0.005360761514074283
+  rtol=2e-12  turn gap=6.2e-14  relative errors T=1.3e-11, log(m)=1.3e-11
+  rtol=3e-14  turn gap=6.66e-16  relative errors T=1.57e-13, log(m)=1.57e-13

@@ -1,0 +1,43 @@
+\section{The coefficient at order \texorpdfstring{$d^{3/2}$}{d to the power 3/2}}\label{app:I}
+
+We evaluate the integral $I_*$ in Step~3 of the proof of
+Lemma~\ref{lem:C}. The cubic coefficient of $\Pi$ then follows
+from \eqref{eq:Pi} using $I_*$, $J_1$ and the lower coefficients
+of $\Pi$. With $f$ from \eqref{eq:f}, the integral is
+\[
+ \int_0^\infty \sqrt y\,\{f(0,1/y)-f(0,0)\}\dd y,
+ \qquad f(0,0)=\frac{3b^3}{25\alpha}.
+\]
+The first term is zero for $y<1$. For $y\ge1$, put
+\[
+ Y_*=(y-1)\sqrt{2(y+2)/3},\qquad
+ A_*=\frac{\int_1^y Y_*\dd v}{Y_*},\qquad
+ N_*=\int_1^y A_*\dd v-\tfrac12 A_*^2 .
+\]
+By \eqref{eq:a}--\eqref{eq:n}, $\sqrt y\,f(0,1/y)=b^3 N_*/Y_*$.
+Setting $y=3r^2-2$ gives $Y_*=3\sqrt2\,r(r^2-1)$ and
+\begin{align*}
+ A_*&=\frac{2(r-1)(3r^3+6r^2+4r+2)}{5r(r+1)},\\
+ \frac{N_*}{r^2-1}
+ &=\frac{27r^2-9}{25}
+   +\frac{14}{25(r+1)^2}+\frac4{25(r+1)^3}+\frac8{25r^2}
+   -\frac{24\log((r+1)/2)}{5(r^2-1)} .
+\end{align*}
+These identities follow by integrating the two rational functions
+$6rY_*$ and $6rA_*$ from $1$ to $r$, respectively. After division
+by $\sqrt2\, b^3$ the required integral becomes
+\[
+ \lim_{R\to\infty}\left[
+   \int_1^R\frac{N_*}{r^2-1}\dd r
+        -\frac{\sqrt3}{25}(3R^2-2)^{3/2}\right].
+\]
+The polynomial term integrates to $(9R^3-9R)/25$, canceling the
+subtraction up to $O(R^{-1})$. The next three integrals sum to
+$31/50$. Finally, $t=(r-1)/(r+1)$ gives
+\[
+ \int_1^\infty\frac{\log((r+1)/2)}{r^2-1}\dd r
+ =-\tfrac12\int_0^1\frac{\log(1-t)}{t}\dd t=\frac{\pi^2}{12}
+\]
+by the power series and $\sum_{n\ge1}n^{-2}=\pi^2/6$.
+Restoring the factor $\sqrt2\,b^3$ gives $I_*$ in \eqref{eq:JI}.
+

@@ -1,0 +1,754 @@
+\section{Higher logarithms of the inner connection}\label{app:higher}
+
+We prove the expansion used in Theorem~\ref{th:vanish}. For
+$\zeta$ in a fixed compact interval about $k^2$ in $(0,\infty)$,
+the inner displacement has an expansion to every finite order
+\begin{equation}\label{eq:fullexp}
+ \Phi_{\ii}(\e,\e^2\zeta)
+   =\sum_{m=4}^M \e^{m/2} Q_m(\zeta,\LL)+o(\e^{M/2}).
+\end{equation}
+The coefficients are polynomials in $\LL$, analytic in $\zeta$,
+and the errors are uniform on the interval. We shall prove that
+when $F=0$,
+\begin{equation}\label{eq:logcoeff}
+\begin{aligned}
+ &\partial_{\LL} Q_m=0\quad(m<9),\qquad
+   \partial_{\LL} Q_9=\Gamma\zeta^{5/4},\\
+ &\text{if also }\Gamma=0,\quad
+   \partial_{\LL} Q_m=0\quad(m<12),\qquad
+   \partial_{\LL} Q_{12}=K\zeta\,\Xi(\zeta),\\
+ &\text{if }F=\Gamma=0,\quad
+   \partial_{\LL} Q_{13}=J\zeta^{5/4}\Upsilon(\zeta).
+\end{aligned}
+\end{equation}
+The derivatives here act only on the indicated polynomials.
+We first expand the kinetic energy by a recurrence. To track the
+terms arising from integration of $1/z$, we differentiate the
+polynomials in $\LL$. The resulting equation also yields the
+bound on the first logarithmic order in Theorem~\ref{th:degree}.
+Finally we prove convergence when all logarithms vanish.
+
+\subsection{Expansions of the speed coefficients}\label{app:expansion}
+As in Section~\ref{sec:inner}, we take $s$ as parameter,
+$d=\delta(s)$, $\theta=s/z$. Write
+\begin{equation}\label{eq:Un}
+ v_\beta=\sum_{n\ge0}\beta^n v_n,\qquad
+ \mathcal K=\frac{v_\beta^2}2=\frac{Y^2}2+\sum_{n\ge1}\beta^n U_n,
+ \qquad
+ U_n=\int_s^z Bv_{n-1}\dd y .
+\end{equation}
+Thus $v_0=Y$, and
+\begin{equation}\label{eq:vn}
+ Yv_n=U_n-\tfrac12\sum_{i=1}^{n-1}v_iv_{n-i}.
+\end{equation}
+The series in $\beta$ converge on the disks of Lemma~\ref{lem:exp}.
+On writing $v_n=z^{(3-n)/2}V_n(z,\theta)$ and $a_n=3-n/2$, we have
+\begin{equation}\label{eq:T}
+ U_n=z^{a_n}\int_\theta^1 v^{a_n-1}
+          B(zv)V_{n-1}(zv,\theta/v)\dd v .
+\end{equation}
+The initial function is $V_0=\mathcal Y$ of Lemma~\ref{lem:C}.
+Near $\theta=1$ all $V_n$ are analytic and $O(1-\theta)$.
+Indeed the integral in \eqref{eq:T} and the products in the
+scaled version of \eqref{eq:vn} vanish to order at least two,
+and $\mathcal Y$ has a simple zero there.
+
+We use expansions in $\theta^r$, $r\in\tfrac12\mathbb Z$ bounded
+below, with polynomial coefficients in $\log(1/\theta)$.
+The coefficients are smooth in $z\in[0,q]$ and the remainder
+estimates are uniform there with any fixed number of $z$ derivatives.
+An expansion to all orders means that for any real $H$, keeping
+all terms of exponent at most $H$ leaves $o(\theta^H)$.
+Such expansions are preserved by the integral in \eqref{eq:T}.
+Here is the verification for a general integrand
+$v^{a-1}f(zv,\theta/v)$ with $a\in\tfrac12\mathbb Z$.
+
+Fix the desired order $H$. A single term of the expansion gives
+\[
+ \theta^r\int_\theta^1 v^{a-r-1}p(zv)\log^j(v/\theta)\dd v .
+\]
+Expand $p$ at zero through degree $m-1$ where $a+m>\max(H,r)$.
+Each monomial of degree $i$ gives powers $r$ and $a+i$ with
+polynomials in the logarithm. When $a+i=r$ the integration
+raises the logarithmic degree by one. For the Taylor remainder
+one can extend the lower limit to zero at cost
+$O(\theta^{a+m})$, by scaling $v=\theta t$ in the omitted part.
+The extended integral times $\theta^r$ gives a polynomial in
+$\log(1/\theta)$ times $\theta^r$.
+
+To handle the remainder $R$ in the expansion of $f$, choose
+an integer $m>0$ with $a+m>H$ and take sufficiently many terms
+of $f$ that $R(z,t)=O(t^h)$ with $h>a+m$, including $z$ derivatives.
+Expand $R(zv,\theta/v)$ in its first argument through degree $m-1$.
+The integrals of these terms are
+\[
+ \frac{z^i}{i!}\theta^{a+i}
+   \int_\theta^1 t^{-a-i-1}\partial_z^i R(0,t)\dd t
+       \quad(0\le i<m).
+\]
+Replacing the lower limit by zero costs $O(\theta^h)$ including
+the prefactor. The integrated Taylor error is
+$O(\theta^h\int_\theta^1 v^{a+m-h-1}\dd v)=O(\theta^{a+m})$.
+The same estimates hold after differentiation in $z$, since each
+derivative of a function of $zv$ supplies a factor $v$.
+
+Consequently $V_n$ and $z^{-a_n}U_n$ have these expansions, with
+exponents at least $\min(0,a_n)$ by induction in
+\eqref{eq:vn}--\eqref{eq:T}. Division by $\mathcal Y$ causes no
+loss at $\theta=0$. In particular the coefficient of $s^r$ in
+$U_n$ at fixed $z>0$ has the form
+\begin{equation}\label{eq:shape}
+ z^{a_n-r}P(z,\ell_s+\log z),\qquad \ell_s=\log(1/s),
+\end{equation}
+with $P$ polynomial in its second variable and smooth at $z=0$.
+
+At $q$ the energy for the regular event is
+$h=V(q,u)+\mathcal K(q)$. Each term of $\beta^n U_n$ for
+$\beta=\pm\e$ has order in $\e$ at least $n+\min(0,a_n)$
+apart from logarithms, since $s\sim\e\sqrt\zeta$. Only finitely
+many terms enter any fixed order. To control the tail, the
+contraction in \eqref{eq:fix} bounds the speed uniformly for
+$|\beta|\le c_0\sqrt d$, and the regular event is analytic near
+the limiting data. The Taylor error after degree $N$ for the turn
+potential is therefore $O_N((\e/\sqrt d)^{N+1})$ by Cauchy's
+estimates. Taking $N$ large, dividing the odd part by $\e$ and
+expanding $s=s(\e\sqrt\zeta)$ proves \eqref{eq:fullexp}.
+The coefficients up to order $7/2$ are already given in
+Section~\ref{sec:outer}. Here $\ell_s=\LL-\tfrac12\log\zeta+O(\e)$,
+where the last term is analytic in $\e,\zeta$.
+
+\subsection{An energy coordinate for the logarithmic terms}\label{app:coordinate}
+We next relate two operations on the expansion of the energy.
+One differentiates the polynomials in $\ell_s$, keeping powers of
+$s$ fixed. The other differentiates the polynomials in $\log z$,
+keeping powers of $z$ fixed. By \eqref{eq:shape} the two operations
+agree on the expansion of the saddle branches near zero. We express
+them in an energy coordinate $\xi$ in which their common value can
+be calculated without the integration constants at the saddle.
+
+\heading{The local energy equation}
+For a series at $z=0$ let $\operatorname{ct}_z$ extract the term
+in $z^0(\log z)^0$. Consider the formal solution
+\begin{equation}\label{eq:normalH}
+ \partial_z\HH=\beta B\sqrt{2(\HH-V)},\qquad
+ \HH=\xi+\sum_{j\ge1}\beta^j P_j(z,\xi,u),\qquad
+ \operatorname{ct}_z\HH=\xi .
+\end{equation}
+The variables of the formal series are $\xi,u,\beta$. In the
+square root we expand about $Q$ at $\xi=u=\beta=0$. Each coefficient
+is a polynomial in $\log z$ with coefficients given by convergent
+Laurent series in $\sqrt z$ with finite principal parts. Indeed
+this class is closed under multiplication, division by $Q$ and
+integration. At each degree in $\beta$ we integrate the known
+right side, choosing the primitive with zero constant term.
+Division by powers of the analytic unit $Q/z^{3/2}$ and
+integration preserve a common small radius of convergence in
+$\sqrt z$. We choose $q$ within this radius. The powers of $z$
+at degree $j$ belong to $j/2+\mathbb Z$ by induction, since $V$
+has integer powers and each occurrence of $Q$ or $1/Q$ changes
+the parity of the exponent of $\sqrt z$.
+
+Let $\partial_*$ differentiate only the polynomials in $\log z$.
+It commutes with $\partial_z$. Thus $\partial_*\HH$ and
+$\partial_\xi\HH$ solve the same homogeneous equation
+\[
+ \partial_z Y=\frac{\beta B}{\sqrt{2(\HH-V)}}Y .
+\]
+Since $\partial_\xi\HH=1+O(\beta)$, their quotient is independent
+of $z$. It vanishes at $\beta=0$, and by parity its odd coefficients
+are zero. This defines a formal series $\mathcal P$ by
+\begin{equation}\label{eq:generator}
+ \partial_*\HH=\beta^2\mathcal P(\xi,u,t)\partial_\xi\HH,
+ \qquad t=\beta^2 .
+\end{equation}
+In this appendix primes on functions of $\xi$ denote differentiation
+in $\xi$. For the map to the large turn put
+\begin{equation}\label{eq:globalmap}
+ \mathcal A_\beta(\xi,u)=\EE_\beta(\HH(q,\xi,u,\beta))
+  =\xi+\beta g(\xi,u)+\beta^2g_2(\xi,u)+\beta^3g_3(\xi,u)+\cdots .
+\end{equation}
+Here we use the Taylor series of the regular event in \eqref{eq:event}.
+
+\heading{Matching the actual saddle branches}
+In the rest of the formal calculations, $O_{\log}(\e^a)$ denotes
+a series with no powers below $a$, allowing polynomial factors in
+$\LL$. We first take $u=\e^2\zeta$ at fixed $\zeta>0$ near $k^2$.
+The arguments also apply after substituting any polynomial
+$\zeta$ in $\sqrt\e$ with constant term $k^2$.
+
+Let $h_\pm(z)$ be the expansions of $V+v_{\pm\e}^2/2$ on the
+saddle branches. At fixed $z>0$ they have vanishing
+constant term in $\sqrt\e$. There are unique series $\xi_\pm$ of positive
+order in $\sqrt\e$ such that
+\begin{equation}\label{eq:boundH}
+ h_\pm(z)=\HH(z,\xi_\pm,u,\pm\e),\qquad
+ E_{\pm\e}(s)=\mathcal A_{\pm\e}(\xi_\pm,u)
+\end{equation}
+as expansions. Indeed the first equality at $q$ determines
+$\xi_\pm$ by inversion since $\HH(q,\xi,u,0)=\xi$. On any fixed
+compact subinterval of $(0,q]$ containing $q$, the coefficients
+are uniquely determined by integrating the energy equation from
+$q$. The expansions of Section~\ref{app:expansion} are uniform
+there, so we may compare coefficients in the integrated equation.
+This proves the first equality for all $0<z\le q$. The second
+follows by applying the regular event.
+
+In particular, the coefficients of $h_\pm(z)$ have Laurent
+expansions with logarithms at zero. By \eqref{eq:shape}, the
+logarithms occur only in $\ell_s+\log z$. Indeed Taylor expansion
+in $z$ of the smooth coefficients there gives the unique expansion
+at zero to each finite order. Also $\ell_s-\LL$ contains no
+logarithms. Writing $\mathcal D=\partial_{\LL}$ on the polynomial
+coefficients, we obtain $\mathcal D h_\pm=\partial_*h_\pm$.
+By \eqref{eq:boundH} and \eqref{eq:generator}, this gives
+\begin{equation}\label{eq:xi}
+ \mathcal D\xi_\pm=\e^2\mathcal P(\xi_\pm,u,\e^2).
+\end{equation}
+Neither operation differentiates an asymptotic remainder.
+
+We will need the initial orders of $\xi_\pm$. Since
+$\xi_\pm=\operatorname{ct}_z h_\pm$, a contribution from
+$\beta^n s^r$ in \eqref{eq:Un} requires $r-a_n$ to be a
+nonnegative integer by \eqref{eq:shape}. Its order is therefore at
+least $n+a_n=3+n/2$. The term with $n=0$ is $V(s,u)=O(\e^3)$.
+For $n=1$ the coefficient at $s^{5/2}$ is $J$. In fact the signed
+integral from $z_-$ to fixed $z$ in Lemma~\ref{lem:M} is analytic
+in $d$, by the same factorization at $z_-$, and the remaining
+term is $d^{5/2}(J+O(d))$. Hence, at fixed $\zeta$,
+\begin{equation}\label{eq:barxi}
+ \bar\xi=\tfrac12(\xi_++\xi_-)=O_{\log}(\e^3),\qquad
+ \delta_\xi=\frac{\xi_+-\xi_-}{2\e}
+       =J\zeta^{5/4}\e^{5/2}+O_{\log}(\e^{7/2}).
+\end{equation}
+
+\subsection{The first four tests for a logarithm}\label{app:tests}
+Equation \eqref{eq:xi} separates the local calculation of
+$\mathcal P$ at zero from the transport of the energy by
+$\mathcal A_\beta$ up to the large turn. We compute the
+coefficients needed in \eqref{eq:logcoeff} in this order.
+
+\heading{Local coefficients}
+Put $Y_\xi=\sqrt{2(\xi-V(z,u))}$. For primitives at zero we
+write $\operatorname{fp}\int_0^z$ for the choice with zero
+constant term. At degree two in $\beta$, \eqref{eq:generator} gives
+\begin{equation}\label{eq:Pres}
+ \mathcal P(\xi,u,0)=[z^{-1}]\frac B{Y_\xi}
+                 \operatorname{fp}\int_0^z BY_\xi\dd y .
+\end{equation}
+In fact $P_1$ is the primitive displayed in \eqref{eq:Pres}
+and contains only nonintegral half-powers. Thus the integrand
+$BP_1/Y_\xi$ for $P_2$ contains no logarithms, and its $z^{-1}$
+coefficient is $\partial_*P_2$.
+
+At the origin in $(\xi,u,t)$ we have
+\begin{equation}\label{eq:Pinit}
+ \mathcal P=0,\qquad
+ \partial_u\mathcal P=K,\qquad
+ \mathcal P'=\Gamma/J,\qquad
+ \partial_t\mathcal P=0 .
+\end{equation}
+Indeed $P_1(z,0,0)=AQ$, so $BA$ gives zero residue. For the
+$u$ derivative the integrand in \eqref{eq:Pres} gives
+\[
+ -\frac BQ\int_0^z BW/Q\dd y+\frac{BAW}{Q^2}.
+\]
+Since $W=z+O(z^2)$ and $A=2bz/5+O(z^2)$, the residue equals
+$b^2(-2+2/5)/\alpha^2=K$. For the $\xi$ derivative it gives
+\[
+ \frac{B F_z}Q-\frac{BA}{Q^2},\qquad
+ F_z=\operatorname{fp}\int_0^z B/Q\dd y .
+\]
+The first term is the derivative of $F_z^2/2$, with zero residue.
+For $y_1=3\phi'(0)/8$, we have $Q=\alpha z^{3/2}(1+y_1z+O(z^2))$.
+From $A'+(Q'/Q)A=B$, with derivatives here in $z$, we get
+\[
+ A=\frac{2b}5z+\frac27\left(B'(0)-\frac{2b}5y_1\right)z^2+O(z^3),
+ \qquad [z^{-1}]\frac{-BA}{Q^2}=\frac{\Gamma}{J}.
+\]
+Finally $P_j(z,0,0)$ for $1\le j\le4$ starts at power
+$3-j/2$ or higher and contains no logarithms. Indeed, by
+\eqref{eq:normalH}, the lowest possible power in its derivative
+is $2-j/2$, by induction in the square root expansion.
+At $\xi=u=0$ the term of degree four in \eqref{eq:generator}
+therefore gives $\partial_t\mathcal P=0$.
+
+We now compute $\mathcal P'(0,\zeta t,t)$ to first order in $t$.
+By \eqref{eq:normalH}, at $\xi=0$ and $u=\zeta\beta^2$ the
+speed $v=\sqrt{2(\HH-V)}$ satisfies
+\begin{equation}\label{eq:vformal}
+ v=Q+\beta A+\beta^2\frac{N-\zeta W}{Q}
+    +\beta^3\left(\frac{I_\zeta}Q-\frac{A(N-\zeta W)}{Q^2}\right)
+    +O(\beta^4),
+\end{equation}
+with $I_\zeta$ defined in \eqref{eq:upsilon}. Indeed the first
+three energy coefficients are $AQ$, $\int_0^z BA\dd y$ and
+$I_\zeta$. By differentiating \eqref{eq:normalH}
+and \eqref{eq:generator} in $\xi$ we get
+\begin{align}
+ \partial_z\log\HH'&=\beta B/v,\label{eq:logHz}\\
+ \partial_*\log\HH'&=\beta^2
+      (\mathcal P'+\mathcal P\,\partial_\xi\log\HH').\label{eq:logHstar}
+\end{align}
+At these parameters $\mathcal P=O(\beta^2)$ and
+$\partial_\xi\log\HH'=O(\beta)$. By \eqref{eq:vformal} and
+\eqref{eq:logHz}, the coefficient of $\beta^4$ on the left
+in \eqref{eq:logHstar} is the residue of $[\beta^3]B/v$.
+This is precisely $\Upsilon(\zeta)$, so
+\begin{equation}\label{eq:Pprime}
+ \mathcal P'(0,\zeta t,t)=\Gamma/J+t\Upsilon(\zeta)+O(t^2).
+\end{equation}
+
+\heading{Coefficients at the large turn}
+At $(\xi,u)=(0,0)$ we have
+\begin{equation}\label{eq:ginit}
+ g=0,\qquad g'=F,\qquad \partial_u g=-D,\qquad g_3=C .
+\end{equation}
+Indeed $g$ is the sum of $P_1(q,\xi,u)$ and the integral
+of $B Y_\xi$ from $q$ to the regular turn at energy $\xi$.
+This gives the first three identities by balance and
+\eqref{eq:CD}--\eqref{eq:fp}. Since at zero the speed up to
+degree two is $Q+\beta A+\beta^2N/Q$, the last identity follows
+as in Step~2 of Lemma~\ref{lem:exp}.
+
+For $F=0$ we also have
+\begin{equation}\label{eq:XiG}
+ [\beta^3]\mathcal A_\beta'(0,\zeta\beta^2)=\Xi(\zeta).
+\end{equation}
+By the determinant calculation in Lemma~\ref{lem:return},
+the derivative of $\EE_\beta$ is the exponential of $\beta$
+times the time integral of $B$ up to the turn. At the turn
+parametrized by its potential, the determinant is again one,
+since $\det((0,G),(-1/G,0))=1$. Consequently
+\[
+ \log\mathcal A_\beta'=\log\HH'(q)+
+       \beta\int_q^{\text{large turn}}\frac Bv\dd z .
+\]
+By parity, the odd coefficients of $\log\HH'$ have zero
+constant term in $z$, also after $u=\zeta\beta^2$. Thus
+\eqref{eq:logHz} and \eqref{eq:vformal} give
+\[
+ [\beta^3]\log\HH'(q,0,\zeta\beta^2,\beta)
+    =\operatorname{fp}\int_0^q\frac{B(A^2-N+\zeta W)}{Q^3}\dd z .
+\]
+
+The part from $q$ to the turn gives the same finite part integral
+from $q$ to $L$. For this calculation we may take as initial
+energy at $q$ the Taylor polynomial of
+$\HH(q,0,\zeta\beta^2,\beta)$ through degree two in $\beta$.
+The input to the regular event is then analytic and the required
+coefficients are unchanged. To justify the upper cutoff, balance gives
+$L(\beta)=L+\lambda_2\beta^2+O(\beta^3)$ for the turn position.
+In $x=L(\beta)-z$ the integrand $B/v$ has the form
+\[
+ c_0(\beta)x^{-1/2}+c_1(\beta)+\sqrt x\,c_2(\sqrt x,\beta)
+\]
+with analytic coefficients, as in Lemma~\ref{lem:exp}. Since
+$B/Q$ has only nonintegral half-powers, $c_1(0)=0$. Integration
+up to $x=\delta+\lambda_2\beta^2+O(\beta^3)$ gives the
+second coefficient $c_0(0)\lambda_2/\sqrt\delta+O(\sqrt\delta)$.
+There is no constant term. This proves
+$[\beta^3]\log\mathcal A_\beta'(0,\zeta\beta^2)=\Xi(\zeta)$.
+The first coefficient is $F=0$, which gives \eqref{eq:XiG}.
+
+\heading{The odd part of the turn potential}
+Write $\mathcal A_\beta'=U_{\mathrm e}+\beta U_{\mathrm o}$ with
+$U_{\mathrm e},U_{\mathrm o}$ series in $\xi,u,t$. Since
+$\Phi_{\ii}=(E_\e(s)-E_{-\e}(s))/(2\e)$,
+\eqref{eq:boundH}--\eqref{eq:barxi} give
+\begin{equation}\label{eq:diffPhi}
+ \e^{-2}\mathcal D\Phi_{\ii}=
+ U_{\mathrm o}\mathcal P+\delta_\xi(U_{\mathrm e}\mathcal P)'
+      +O_{\log}(\e^7),
+ \qquad (\xi,u,t)=(\bar\xi,\zeta\e^2,\e^2).
+\end{equation}
+Indeed, Taylor expansion at $\bar\xi$ contributes terms of order
+at least $(\e\delta_\xi)^2$ after the displayed terms.
+
+For $F=0$ we have $U_{\mathrm o}=O_{\log}(\e^2)$,
+$U_{\mathrm e}=1+O_{\log}(\e^2)$ and
+$\mathcal P=K\zeta\e^2+O_{\log}(\e^3)$. This proves
+$\mathcal D\Phi_{\ii}=\Gamma\zeta^{5/4}\e^{9/2}+O_{\log}(\e^{11/2})$
+by \eqref{eq:Pprime} and \eqref{eq:barxi}. If also $\Gamma=0$,
+then $\mathcal P=K\zeta\e^2+O_{\log}(\e^4)$ by \eqref{eq:Pinit}.
+Also \eqref{eq:Pprime} and \eqref{eq:XiG} give
+\[
+ (U_{\mathrm e}\mathcal P)'=\Upsilon(\zeta)\e^2+O_{\log}(\e^3),
+ \qquad U_{\mathrm o}=\Xi(\zeta)\e^2+O_{\log}(\e^3).
+\]
+Substitution in \eqref{eq:diffPhi} proves \eqref{eq:logcoeff}.
+
+\subsection{An upper bound on the order of the first logarithm}\label{app:bound}
+To prove the bound in Theorem~\ref{th:degree}, we use
+\eqref{eq:xi} in the opposite direction. If the two turn
+potentials agree to high order along an arc without logarithms,
+their derivatives in $\LL$ agree to the same order. By repeating
+this argument we will obtain restrictions on the two functions
+$\mathcal P(\xi,0,0)$ and $g(\xi,0)$.
+
+\heading{Two orders of vanishing}
+Let $n$ and $l$ be the orders at $\xi=0$ of
+$\mathcal P(\xi,0,0)$ and $g(\xi,0)$ respectively, allowing
+infinite order. We first show that the index $j$ of
+\eqref{eq:firstpair} satisfies
+\begin{equation}\label{eq:minorder}
+ j+1=\min(n,l).
+\end{equation}
+For $g$ we have $[\xi^r]g(\xi,0)=\mu_r$ by expanding
+$Y_\xi$ at $u=0$ in the formula for $g$ after \eqref{eq:ginit}.
+At $q$ we use the primitive with zero constant term. Near the
+large turn $L(\xi)$ the unperturbed integrand is
+$\sqrt{L(\xi)-z}$ times an analytic function of $L(\xi)-z,\xi$.
+Thus every coefficient of the integral from $L-\delta$ to
+$L(\xi)$ has only nonintegral half-powers of $\delta$, justifying
+the finite part at $L$.
+
+For $n$ use $y=(-3V(z,0))^{1/3}$ in \eqref{eq:Pres}. The
+residue of a differential is invariant under this change, and
+the primitive of $BY_\xi$ still has zero constant term since its
+powers are nonintegral half-integers. For the contribution of
+a monomial $y^i$ of $f$ define
+\[
+ A_i=\frac{\operatorname{fp}\int_0^y v^i\sqrt{2(\xi+v^3/3)}\dd v}
+          {\sqrt{2(\xi+y^3/3)}}
+     =y^{i+1}\sum_{r\ge0}a_{i,r}(3\xi/y^3)^r .
+\]
+From $(1+3\xi/y^3)(\partial_y A_i-y^i)=-3A_i/(2y)$ we get
+\begin{equation}\label{eq:ar}
+ \begin{aligned}
+ a_{i,0}&=\frac1{i+5/2},&
+ a_{i,1}&=\frac{3/2}{(i+5/2)(i-1/2)},\\
+ a_{i,r}&=-\frac{i+4-3r}{i+5/2-3r}\,a_{i,r-1}
+       &&(r\ge2).
+ \end{aligned}
+\end{equation}
+The coefficient of $\xi^r$ in \eqref{eq:Pres} at $u=0$ is
+\[
+ 3^r\sum_{i+k=3r-2} f_i f_k a_{i,r}.
+\]
+Terms with $i=3p+2$ have $k\equiv2\bmod3$ and $r\ge p+2$,
+so $a_{i,r}=0$ by \eqref{eq:ar}. In each remaining pair one
+index is $1\bmod3$. If the first nonzero $f_i$ in this class
+occurs at $i=3r-2$, only the pairs $(0,3r-2)$ and $(3r-2,0)$
+contribute at this order. Both coefficients in \eqref{eq:ar}
+are nonzero, and multiplying the factors there gives
+\[
+ \frac{a_{0,r}}{a_{3r-2,r}}
+  =-\frac{6r+1}{5}.
+\]
+Indeed the two products of the numerator factors for steps
+$2,\ldots,r$ have the same absolute values in reverse order.
+The denominator products, including the two initial factors,
+have absolute values $\tfrac52\prod_{p=0}^{r-1}(3p+1/2)$
+and $\prod_{p=0}^{r}(3p+1/2)$, respectively.
+Since $f_0=b>0$, the sum is nonzero. If the entire class
+vanishes, then $\mathcal P(\xi,0,0)=0$. This proves
+\eqref{eq:minorder}.
+
+\heading{The effect of repeated differentiation}
+Suppose $j<\infty$. For $j=0$, \eqref{eq:threelogs} gives the
+bound since $f_1=B'(0)-b\phi'(0)/2$ and $\mu_1=F$.
+For $j\ge1$ we have $F=\Gamma=0$. Suppose that all $p_m$
+through $m=8j+9$ are constant. Take for $u$ this truncation
+of \eqref{eq:zeroF}. Then $\Phi_{\ii}$ vanishes through order
+$4j+9/2$ in $\e$, meaning that every coefficient through that
+order is the zero polynomial in $\LL$.
+
+For ease of comparing the turn potentials, apply the same change
+of energy to both. With inverses taken in the energy variable set
+\[
+ \mathcal B=\tfrac12(\mathcal A_\beta+\mathcal A_{-\beta}),
+ \qquad F_\beta=\mathcal B^{-1}\circ\mathcal A_\beta .
+\]
+These are formal maps with identity term at $\beta=0$. By
+\eqref{eq:globalmap} and \eqref{eq:ginit},
+\begin{equation}\label{eq:Fbeta}
+ F_\beta(\xi,u)=\xi+\beta g+\beta^3 h+O(\beta^4),\qquad
+ h=g_3-g_2'g,\qquad h(0,0)=C .
+\end{equation}
+For $X_\pm=F_{\pm\e}(\xi_\pm,u)$, \eqref{eq:barxi} and
+$g(0,0)=0$ give $X_\pm=O_{\log}(\e^3)$. Also
+$(X_+-X_-)/(2\e)$ vanishes through order $4j+9/2$,
+since it is $\Phi_{\ii}$ times the divided difference of
+$\mathcal B^{-1}$, whose constant term is one.
+
+Write the equations \eqref{eq:xi} in these coordinates by setting
+\[
+ W_\beta=(F_\beta'\mathcal P)\circ F_\beta^{-1},\qquad
+ Z(X,u,t)=\frac{W_\beta(X,u)-W_{-\beta}(X,u)}{2\beta}.
+\]
+Here $\mathcal P$ is evaluated at $t=\beta^2$, and the right
+side defining $Z$ is even in $\beta$. Thus
+\begin{equation}\label{eq:Wbeta}
+ \mathcal D X_\pm=\e^2 W_{\pm\e}(X_\pm,u)
+       =K k^2\e^4+O_{\log}(\e^{9/2})
+\end{equation}
+by \eqref{eq:Pinit}. Applying $\mathcal D$ to
+$(X_+-X_-)/(2\e)$, we may replace $X_-$ by $X_+$ in
+$W_{-\e}$ through the required order. Indeed, the resulting
+error is divisible by $\e^2(X_+-X_-)/(2\e)$. Hence
+$Z(X_+,u,\e^2)$ vanishes through order $4j+5/2$.
+
+Now $\mathcal D$ preserves vanishing through a given order,
+and for any series $S$ in $X,u,t$ independent of $\LL$ we have
+\[
+ \mathcal D S(X_+,u,\e^2)
+  =(\partial_X S)(X_+,u,\e^2)\,\mathcal D X_+ .
+\]
+Since $\mathcal D X_+$ has order four with nonzero leading
+coefficient, each application implies vanishing of the next
+$X$ derivative through an order lower by four. After $j$
+applications, $(\partial_X^j Z)(X_+,u,\e^2)$ vanishes through
+order $5/2$. We can replace $X_+$ by zero at this order.
+Since $u=k^2\e^2+c\e^{5/2}+O(\e^3)$ and $c>0$, comparison
+first at order $5/2$ and then at order two gives
+\begin{equation}\label{eq:impossible}
+ [X^j u]Z=[X^j t]Z=0 .
+\end{equation}
+
+\heading{Two incompatible coefficients}
+Expanding \eqref{eq:Fbeta} to first order gives
+\[
+ Z(X,u,0)=(g'\mathcal P-g\mathcal P')(X,u,0).
+\]
+If $l<n$, then $j=l-1$. By \eqref{eq:Pinit} the only
+contribution to $[X^j u]Z$ is $l K [X^l]g(X,0)\ne0$.
+
+Suppose instead that $n\le l$, so $j=n-1$. At $u=0$ the
+coefficient of $t$ in $Z$, with all functions evaluated at
+$u=t=0$, is
+\begin{equation}\label{eq:Zt}
+ h'\mathcal P-h\mathcal P'
+ +g'\partial_t\mathcal P-g\partial_t\mathcal P'
+ +O(X^{3l+n-3}).
+\end{equation}
+To check the remainder, the inverse of \eqref{eq:Fbeta} through
+degree three is
+\[
+ X-\beta g+\beta^2g'g-
+ \beta^3\big(h+g(g')^2+g^2g''/2\big).
+\]
+In $(F_\beta'\mathcal P)\circ F_\beta^{-1}$ the remaining
+cubic terms are products of three factors $g$ and one
+$\mathcal P$, with three derivatives distributed among them.
+They vanish identically if $l=\infty$. Also
+$\partial_t\mathcal P(0,0,0)=0$. Thus
+$[X^jt]Z=-n C [X^n]\mathcal P(X,0,0)\ne0$.
+In both cases we contradict \eqref{eq:impossible}, proving
+the bound.
+
+\heading{Two further orders}
+For Theorem~\ref{th:degree} we still need the
+next two possible logarithms when
+$F=\Gamma=\Xi(k^2)=0$ and $\Upsilon'+K\Xi'/D=0$.
+Here $\Upsilon(0)=0$ whenever $\Gamma=0$. Indeed at
+$\zeta=0$ the two residues in \eqref{eq:upsilon} can be evaluated
+in the coordinate $y$ of \eqref{eq:degreecoeff}. The functions
+$Q,A,N,I_0$ are then given by the same integrals with
+$Q=\alpha y^{3/2}$ and weight $f(y)$, since $B\dd z=f\dd y$.
+Only $f=b+f_2 y^2+O(y^3)$ through degree two enters the
+residues, since the lowest power of each integrand is $-3$.
+Substituting
+\[
+ A=2by/5+2f_2 y^3/9+O(y^4),\qquad
+ N=3b^2y^2/25+b f_2 y^4/15+O(y^5)
+\]
+gives $3b^3 f_2/10$ for each residue before subtraction.
+
+In \eqref{eq:diffPhi} substitute the polynomial part of
+\eqref{eq:zeroF} through $m=13$, and, when $\mu_2=0$, through
+$m=14$ once we know that $p_{14}$ is constant. In either case
+$\zeta=u/\e^2=k^2+c\sqrt\e+O(\e)$. Now
+\begin{equation}\label{eq:auxhigher}
+ \bar\xi=\tfrac23\zeta^{3/2}\e^3+O_{\log}(\e^4),\qquad
+ \delta_\xi=D(\zeta-k^2)\e^2+O_{\log}(\e^4).
+\end{equation}
+The first identity follows from $V(s,u)$ and the constant-term
+calculation in \eqref{eq:barxi}. For the second, the truncation
+gives $\Phi_{\ii}=O_{\log}(\e^7)$. Expanding \eqref{eq:boundH}
+using \eqref{eq:ginit}, $g'(0,0)=0$ and \eqref{eq:barxi} gives
+$\Phi_{\ii}=\delta_\xi-Du+C\e^2+O_{\log}(\e^4)$.
+
+By \eqref{eq:ar} with $f_1=0$ we have
+$[\xi^2]\mathcal P(\xi,0,0)=r_2=(1728/455)b f_4$.
+Also $[\xi^2]g(\xi,0)=\mu_2$. Expanding to one more order
+in $\bar\xi$ in \eqref{eq:diffPhi} gives
+\[
+ \begin{aligned}
+ U_{\mathrm o}&=\Xi(\zeta)\e^2+2\mu_2\bar\xi+O_{\log}(\e^4),\\
+ (U_{\mathrm e}\mathcal P)'&=\Upsilon(\zeta)\e^2
+                    +2r_2\bar\xi+O_{\log}(\e^4).
+ \end{aligned}
+\]
+Here $U_{\mathrm e}'=O_{\log}(\e^2)$ and
+$\mathcal P=K\zeta\e^2+O_{\log}(\e^4)$.
+Consequently \eqref{eq:auxhigher} yields
+\begin{align*}
+ \mathcal D\Phi_{\ii}
+ &=\e^6\big(K\zeta\Xi(\zeta)+D(\zeta-k^2)\Upsilon(\zeta)\big)\\
+ &\quad+\tfrac43\e^7\zeta^{3/2}
+       \big(K\zeta\mu_2+D(\zeta-k^2)r_2\big)+O_{\log}(\e^8).
+\end{align*}
+The first parenthesis vanishes identically, since
+$\Xi(\zeta)=(\zeta-k^2)\Xi'$ and
+$\Upsilon(\zeta)=\zeta\Upsilon'$. Dividing the coefficient
+at order seven by $D$ gives $p_{14}'$. If it vanishes, the
+same calculation at order $15/2$ gives $p_{15}'$, proving
+\eqref{eq:lasttwo}.
+
+\subsection{Convergence if all logarithms vanish}\label{app:convergence}
+An asymptotic expansion alone would allow two curves with the same
+coefficients to have a nonzero difference smaller than every power.
+We exclude this possibility for the inner boundary by continuing the
+turn potentials in the variable $w=-\log\sqrt\e$. We prove
+that \eqref{eq:zeroF} determines the boundary uniquely and that
+if the $p_m$ are constant the series converges to it.
+
+\heading{A bound on a quadratic domain}
+Write $w=X+iY$ and
+\[
+ \Omega(A,c)=\{X>A,\ |Y|<c X^2\},\qquad A,c>0 .
+\]
+We use the uniqueness principle of Ilyashenko
+\cite[Section~24]{IY}, in the form of \cite[Fact~1.5]{Sp}.
+A bounded holomorphic function on a standard quadratic domain
+$g(\{\Re z>0\})$, where $g(z)=z+C_0\sqrt{1+z}$ and $C_0>0$,
+vanishes identically if it is $o(e^{-aX})$ on the positive real
+axis at infinity for every $a>0$. The square root has positive
+real part. The same assertion holds on $\Omega(A,c)$, which
+contains such a domain for large $C_0$. Indeed for $w=g(z)$
+and $\Re z\ge0$ we have
+$X\ge C_0$ and $|Y|\le 2X^2/C_0^2+X$.
+
+We need a quantitative consequence of the same maximum principle.
+Suppose $f$ is bounded holomorphic on $\Omega(A,c)$ with
+$|f(X)|=O(e^{-aX})$ on the positive real axis, $a>0$.
+For each $0<\theta<1$, on a smaller domain of the same form,
+\begin{equation}\label{eq:pl}
+ |f(w)|=O(e^{-\theta a X}).
+\end{equation}
+Indeed $e^{az}f(g(z))$ is bounded on the imaginary and positive
+real axes and has at most exponential growth in the right half-plane.
+The Phragmén--Lindelöf principle in the two quadrants bounds it
+by the same boundary maximum throughout. Here one can apply the
+maximum principle on quarter disks after multiplying by
+$\exp(-\delta(e^{\mp i\pi/4}z)^{3/2})$ in the upper and lower
+quadrants respectively, and then let $\delta\downarrow0$.
+For $X$ sufficiently large and $|Y|<c'X^2$ with $c'$ sufficiently
+small, the inverse
+\[
+ z=w+C_0^2/2-C_0\sqrt{1+w+C_0^2/4}
+\]
+has $\Re z\ge\theta X$, proving \eqref{eq:pl}. This estimate is
+uniform in auxiliary parameters if the two initial bounds are.
+In the case of decay for every $a$, the same estimate before
+inversion also yields the stated uniqueness. In fact, the bounded
+function $e^{az}f(g(z))$ has modulus at most $\sup|f|$ on the
+imaginary axis, so the same holds in the half-plane by applying
+the maximum principle after division by $1+\delta z$ and letting
+$\delta\downarrow0$. Now let $a\to\infty$ at a fixed $\Re z>0$.
+
+\heading{Continuation of the speeds}
+For $\zeta$ in a fixed small complex disk about $k^2$, put
+\[
+ \e=e^{-2w},\qquad d=\sqrt\zeta\,e^{-2w},\qquad
+ u=d^2,\qquad \beta=\pm\e .
+\]
+We show that the two $E_\beta(s)$ extend to bounded holomorphic
+functions on $\Omega(A,1)$ for sufficiently large $A$, jointly
+with $\zeta$. For a fixed large $M$, the path from $Md$ to $q$
+may wind around zero. We change the argument where the perturbing
+terms in the speed equation are exponentially small.
+
+The speed in scaled coordinates at $y=M$ is
+analytic in $d,\beta/\sqrt d$ by the separatrix construction in
+Section~\ref{sec:outer} and regular continuation up to $M$.
+Here $\sqrt d=\zeta^{1/4}e^{-w}$ with the branch positive for
+positive data. On putting $x=\sqrt z$, $v_\beta=x^3 P$, we thus
+have analytic initial data at $x_0=\sqrt{Md}$ with
+\[
+ P(x_0)\longrightarrow\alpha(1-1/M)\sqrt{1+2/M}
+ \qquad(X\to\infty).
+\]
+This follows from $W_0$ in \eqref{eq:g}. Use $t=\log(x/x_0)$
+as complex independent variable up to the section $q$.
+By \eqref{eq:v},
+\begin{equation}\label{eq:complexspeed}
+ \frac{\dd P}{\dd t}
+  =\frac{2}{P}\left(\phi(x^2)-\frac{d^2}{x^4}\psi(x^2,d^2)\right)
+        -3P+\frac{2\beta}x B(x^2),\qquad x=x_0 e^t .
+\end{equation}
+With $Z=P-\alpha$ the right side near $Z=0$ is
+\[
+ -6Z+O\left(|Z|^2+|x|^2+|d/x^2|^2+|\beta/x|\right).
+\]
+The terminal time is
+$t_f=w+\log(\sqrt{q/M}\,\zeta^{-1/4})=R+iI$,
+where $R=X+O(1)$ and $I=O(X^2)$.
+
+First take $0\le t\le R/2$ real. The last three errors are
+bounded by a constant times
+$e^{-R}+M^{-2} e^{-4t}+e^{-X-t}$.
+For $M$ large and $X$ large, $Z$ stays in a small disk there
+and $Z(R/2)=O(e^{-R})$. Indeed in the disk the upper derivative
+of $|Z|$ is at most $-5|Z|$ plus that bound, so integration
+proves both assertions. Next move vertically to $R/2+iI$.
+All three errors are now $O(e^{-R})$. The linear term along
+this segment is purely imaginary times $Z$. Thus the upper
+derivative of $|Z|$ in arc length is $O(|Z|^2+e^{-R})$.
+Since the length is $O(R^2)$, $|Z|$ stays below $e^{-R/2}$
+by integration up to a possible first exit.
+
+On the last horizontal segment $x$ is positive real and
+increases to $\sqrt q$. Compare $P$ with $Q(x^2)/x^3$, which
+solves \eqref{eq:complexspeed} for $d=\beta=0$. The difference
+starts at $O(e^{-R/2})$. Its equation has a linear coefficient
+of real part at most $-5$ as long as both speeds after division
+by $x^3$ are close to $\alpha$, and a forcing
+$O(|d/x^2|^2+|\beta/x|)=O(e^{-R})$.
+Taking $q$ small, the comparison holds to the end and
+$v_\beta(q)\to Q(q)$ uniformly. This gives bounded turn potentials
+by the regular event \eqref{eq:event}.
+
+The endpoint depends holomorphically on $w,\zeta$. In fact,
+near any fixed pair of parameters one can keep both intermediate
+vertices of the path fixed and vary only $t_f$. Solutions
+continue along all nearby paths with the same endpoints to the
+same value, by uniqueness on a finite chain of overlapping
+disks along the original path. This gives holomorphic dependence
+despite the use of $R,I$ to choose the path. For positive real
+data we recover the original speed.
+
+\heading{Continuation of the zero}
+The bounded holomorphic function
+\[
+ E_\e(s)-E_{-\e}(s)-2e^{-6w}(C-D\zeta)
+\]
+is $O(e^{-7X})$ on the positive real axis, uniformly in the
+complex $\zeta$ disk by Section~\ref{sec:outer}.
+With $6/7<\theta<1$, \eqref{eq:pl} gives on a smaller domain
+\[
+ \tfrac12 e^{6w}(E_\e(s)-E_{-\e}(s))=C-D\zeta+o(1).
+\]
+Thus by Rouché's theorem the unique simple zero in the disk
+continues as a bounded holomorphic function of $w$ there.
+Consequently $U(w)=u_{\ii}(e^{-2w})$ is also bounded holomorphic.
+Two such functions with the same expansion \eqref{eq:zeroF}
+coincide by the uniqueness principle applied on a common domain.
+
+Now suppose all $p_m$ are constant. For each $M\ge4$ we have
+\[
+ U(X)-\sum_{m=4}^M p_m e^{-mX}=o(e^{-MX})
+ \qquad (X\to+\infty).
+\]
+By \eqref{eq:pl} with $\theta=1/2$ the difference at
+$w=X+2\pi i$ is $O(e^{-MX/2})$ for large $X$.
+Since each finite sum is $2\pi i$-periodic, it follows that
+$U(X+2\pi i)-U(X)$ decays faster than every exponential.
+Both $U(w+2\pi i)$ and $U(w)$ are bounded and holomorphic
+on a smaller quadratic domain. By uniqueness they agree there.
+In particular $U$ defines a single bounded holomorphic function
+of $e^{-w}$ in a punctured disk, using a horizontal strip of width greater
+than $2\pi$ and identifying the overlapping values. The singularity
+at zero is removable. Its Taylor coefficients are the $p_m$ by
+uniqueness of the asymptotic expansion.
+

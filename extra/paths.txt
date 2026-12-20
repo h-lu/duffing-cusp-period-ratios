@@ -1,0 +1,27 @@
+n 8 bits 384 ratio of contracting rates 0.99997986846074 max scaled mismatch 4.45e-40
+  theta=0.25   ratio=2.085851483641   scaled diff=0.962065853101   max residual=5.59e-24
+  theta=1.00   ratio=1.499716636954   scaled diff=-12.908929995284   max residual=9.41e-22
+  theta=2.00   ratio=1.284793600626   scaled diff=-32.011493330248   max residual=5.83e-24
+n 8 bits 480 ratio of contracting rates 0.99997986846074 max scaled mismatch 4.45e-40
+  theta=0.25   ratio=2.085851483641   scaled diff=0.962065853101   max residual=5.59e-24
+  theta=1.00   ratio=1.499716636954   scaled diff=-12.908929995284   max residual=9.41e-22
+  theta=2.00   ratio=1.284793600626   scaled diff=-32.011493330248   max residual=5.83e-24
+max resolution difference 1.84e-69
+n 12 bits 384 ratio of contracting rates 0.99999979933694 max scaled mismatch 1.40e-26
+  theta=0.25   ratio=2.102230355822   scaled diff=1.399514433642   max residual=2.43e-27
+  theta=1.00   ratio=1.495574257521   scaled diff=-17.815139362009   max residual=1.13e-25
+  theta=2.00   ratio=1.273084996541   scaled diff=-46.176115587231   max residual=3.93e-28
+n 12 bits 480 ratio of contracting rates 0.99999979933694 max scaled mismatch 1.40e-26
+  theta=0.25   ratio=2.102230355822   scaled diff=1.399514433642   max residual=2.43e-27
+  theta=1.00   ratio=1.495574257521   scaled diff=-17.815139362009   max residual=1.13e-25
+  theta=2.00   ratio=1.273084996541   scaled diff=-46.176115587231   max residual=3.93e-28
+max resolution difference 3.01e-47
+n 16 bits 384 ratio of contracting rates 0.99999999799345 max scaled mismatch 1.04e-25
+  theta=0.25   ratio=2.090383426345   scaled diff=1.459379934283   max residual=4.56e-30
+  theta=1.00   ratio=1.493945601482   scaled diff=-22.650537700998   max residual=4.86e-29
+  theta=2.00   ratio=1.267019173773   scaled diff=-60.249773626783   max residual=3.24e-31
+n 16 bits 480 ratio of contracting rates 0.99999999799345 max scaled mismatch 2.62e-36
+  theta=0.25   ratio=2.090383426345   scaled diff=1.459379934283   max residual=4.56e-30
+  theta=1.00   ratio=1.493945601482   scaled diff=-22.650537700998   max residual=4.86e-29
+  theta=2.00   ratio=1.267019173773   scaled diff=-60.249773626783   max residual=1.37e-31
+max resolution difference 2.58e-25

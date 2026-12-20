@@ -1,0 +1,300 @@
+\section{The extra excursion and the two zeros}\label{sec:outer}
+
+An orbit entering with $h$ just above $h_c$ crosses the line $z=s$
+with $\dot z<0$. After the excursion around the small lobe it
+crosses $z=s$ again with $\dot z>0$ on its way to the large well.
+We compute the effect of this excursion on the one-sided
+displacement. Throughout this section
+$d>0$ and $\nu=\e/\sqrt d\to0$. This includes the range
+$d\ge c_0\e$ for every fixed $c_0>0$.
+
+\subsection{The excess energy after the small lobe}
+Set $z=dy$, $\tau=\sqrt d\,t$ and $\widehat B(y)=B(dy)$.
+A prime on a trajectory in this scaling denotes differentiation
+in $\tau$. The equation and its relative energy are
+\begin{equation}\label{eq:scaled}
+ y''=g_d(y)+\nu \widehat B(y)y',\qquad
+ \left((y')^2/2-W_d(y)\right)'=\nu\widehat B(y)(y')^2 ,
+\end{equation}
+with $W_d$ as in \eqref{eq:g}. Figure~\ref{fig:passages} shows
+how a change in the incoming energy changes the itinerary.
+At $d=\nu=0$ the incoming orbit turning at $y_0$ satisfies
+\[
+  (y')^2=2(W_0(y)-W_0(y_0)),\qquad y\ge y_0 .
+\]
+For $y_0=3/2$ it stays to the right of the saddle.
+For $y_0=-21/10$ it crosses $y=1$ twice. In the perturbed field
+with $\nu>0$ the speeds at the two crossings of $y=S$ differ
+by strict increase of the energy in \eqref{eq:scaled}.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/passages}
+\caption{The saddle level of $y''=y^2-1$ and two portions of
+Hamiltonian orbits turning at $3/2$ (solid) and $-21/10$ (dashed).}
+\label{fig:passages}
+\end{figure}
+
+For the perturbed passage we need separatrix graphs analytic on
+a common neighborhood of the scaled saddle. For $x=y-S$ write
+$y'=x\mathcal S(x)$. Then
+\[
+ x\mathcal S'=\frac{g_d(S+x)}{x\mathcal S}+\nu\widehat B(S+x)-\mathcal S ,
+\]
+where $\mathcal S'$ denotes differentiation in $x$. At zero $\mathcal S$ equals
+one of the two roots $\lambda>0,-\kappa<0$ of
+$X^2-\nu B(s)X-g_d'(S)=0$. For either root $\mathcal S_*$ and $Z=\mathcal S-\mathcal S_*$,
+the equation has the form
+$xZ'=-a_*Z+E(x,Z)$ with $a_*=1+g_d'(S)/\mathcal S_*^2$ close to two
+and $E=O(|x|+|Z|^2)$. The map
+\[
+ Z(x)\ \longmapsto\ \int_0^1 t^{a_*-1}E(tx,Z(tx))\dd t
+\]
+is a contraction in a small sup norm ball of analytic functions
+on a sufficiently small disk. The same holds for complex $(d,\nu)$
+near zero. This proves the analytic dependence and uniform bounds.
+
+The unstable branch towards $y<S$ makes a regular turn near $-2$
+and returns to $y=S-a_0$ with $y'>0$, for a fixed small
+$a_0>0$. This follows at $d=\nu=0$ from \eqref{eq:g} and persists
+by the graph construction and ordinary events. For $\nu>0$ it then
+crosses $y=S$ with $y'>0$ because the relative energy in
+\eqref{eq:scaled} is positive and increasing.
+Denote by $\widetilde h$ its energy
+in the original coordinates at $z=q$, $\dot z>0$. Set
+\begin{equation}\label{eq:outerphi}
+ \Phi_{\oo}=\frac{\EE_\e(\widetilde h)-E_{-\e}(s)}{2\e}.
+\end{equation}
+This branch determines the right-hand limit of the return in
+Lemma~\ref{lem:return}. As $h\downarrow h_c$ the speed at the
+first crossing of $z=s$ tends to zero. Indeed a positive limiting
+speed traced back to $q$ would give energy greater than $h_c$.
+On departure to the left, the positive speed in the coordinate
+$s-z$ converges at a nearby section to that of the unstable graph
+by the difference estimate preceding \eqref{eq:contraction}, as
+$-G>0$ there. The rest of the excursion is regular for fixed
+$d,\nu>0$, so the speed at the second crossing has a positive
+limit for these parameters.
+Consequently
+\begin{equation}\label{eq:twosides}
+ P(h_c-0)-h_c=\frac{2\e\Phi_{\ii}}{1+O(\e)},\qquad
+ P(h_c+0)-h_c=\frac{2\e\Phi_{\oo}}{1+O(\e)} .
+\end{equation}
+Here $\Phi_{\oo}>\Phi_{\ii}$ by the strict speed comparison.
+By Lemma~\ref{lem:return} the cycle conditions are
+$\Phi_{\ii}>0$ on the inner side and $\Phi_{\oo}<0$ on the outer
+side. At a zero the corresponding unstable branch joins the stable
+one at the large turn. As the cycle approaches this parameter with
+$\e$ fixed, its section point tends to $h_c$ since all other
+returns are regular and the endpoint signs are strict. Away from
+the saddle its arcs converge to the indicated branches by the
+same speed comparisons and regular dependence. The limiting
+orbit is homoclinic.
+
+We need the relative error in the jump to first logarithmic order.
+
+\begin{lem}\label{lem:jump}
+As $d,\nu\to0$ through positive values,
+\begin{equation}\label{eq:jump}
+ \Phi_{\oo}-\Phi_{\ii}
+ =Jd^{5/2}\left(1+\frac b{\sqrt2}\nu\log(1/\nu)+O(\nu+d)\right).
+\end{equation}
+\end{lem}
+
+\begin{proof}
+On the returning branch at $y=S+x$, $-a_0\le x\le a_0$,
+let $\HH_\nu(x)$ be the integral of $\widehat B(y)|y'|\,|\dd y|$
+from departure at the saddle. Its initial value at $-a_0$ is
+analytic in $(d,\nu)$ by the local graph and regular flow. By
+\eqref{eq:scaled},
+\begin{equation}\label{eq:cross}
+ \HH_\nu'(x)=\widehat B(S+x)
+   \sqrt{2\big(W_d(S+x)+\nu\HH_\nu(x)\big)} .
+\end{equation}
+At $\nu=0$ this defines a continuation across zero by integration,
+with $\HH_0(0)=2J(d)$ and
+$\HH_0(x)=2J(d)+O(x^2)$ on both sides. The value $2J(d)$ counts
+the outgoing and returning halves of the small lobe.
+
+For small $a_0$ the functions $\HH_\nu$ have uniform positive upper
+and lower bounds, since $\HH_\nu(-a_0)$ does and the right side
+of \eqref{eq:cross} is $O(|x|+\sqrt{\nu\HH_\nu})$.
+The difference between the square roots in \eqref{eq:cross} at $\nu$
+and zero is $O(\nu/(|x|+\sqrt\nu))$, whence
+$\|\HH_\nu-\HH_0\|_\infty=O(\nu\log(1/\nu))$.
+The part $|x|\le\sqrt\nu$ contributes $O(\nu)$ to the integrated
+difference. Outside this interval we have
+\[
+ \sqrt{2(W_d+\nu\HH_\nu)}-\sqrt{2W_d}
+ =\frac{\nu\HH_0}{\sqrt{2W_d}}+
+ O\left(\frac{\nu^2\log(1/\nu)}{|x|}+\frac{\nu^2}{|x|^3}\right)
+\]
+with integrated error $O(\nu)$. Since
+$\sqrt{2W_d(S+x)}=\sqrt{g_d'(S)}|x|(1+O(|x|))$,
+\begin{equation}\label{eq:2halves}
+ \HH_\nu(a_0)-\HH_0(a_0)
+   =\frac{2J(d)B(s)}{\sqrt{g_d'(S)}}\,\nu\log(1/\nu)+O(\nu).
+\end{equation}
+Each side of $x=0$ contributes half the logarithm.
+
+Subtract the work of the unstable graph from $S$ to $S+a_0$.
+This work is analytic in $\nu$ and at zero equals
+$\HH_0(a_0)-2J(d)$. Thus the difference of kinetic energies in
+the original variables at $z_0=s+d a_0$ equals $d^3\nu$ times
+\[
+ 2J(d)+\frac{2J(d)B(s)}{\sqrt{g_d'(S)}}\nu\log(1/\nu)+O(\nu).
+\]
+For $z_0\le z\le q$ the difference $Z$ between the outer and
+inner kinetic energies satisfies
+\begin{equation}\label{eq:transfer}
+ Z'=\frac{2\e B(z)Z}{v_\e(z)+\sqrt{v_\e(z)^2+2Z}},
+\end{equation}
+where $v_\e$ starts at $s$. Here $v_\e\ge Y$ and
+$\int_{z_0}^q\dd z/Y=O(1/\sqrt d)$, so $Z(q)/Z(z_0)=1+O(\nu)$.
+The remaining map $\EE_\e$ has derivative $1+O(\e)$. Division by
+$2\e$ proves \eqref{eq:jump}, using $g_d'(S)=2+O(d)$.
+\end{proof}
+
+\subsection{Transversality and the location of the zeros}
+The expansions so far locate any possible zero to leading order.
+To prove uniqueness and to measure distances smaller than any power
+of $\e$, we also need a derivative estimate. We obtain it by analytic
+continuation on disks whose radii are proportional to the scales of
+the parameters.
+
+\begin{lem}\label{lem:sector}
+The expansions \eqref{eq:expand} at $r=s$,
+\eqref{eq:Mexp}, \eqref{eq:Cexp} and \eqref{eq:jump} hold for the
+holomorphic continuations in
+\[
+ 0<|d|<d_0,\qquad 0<|\nu|<\nu_0,\qquad
+ |\arg d|,|\arg\nu|<\delta_0,\qquad \e=\nu\sqrt d
+\]
+for some positive $d_0,\nu_0,\delta_0$. The errors are bounded in
+modulus by the corresponding estimates in absolute values.
+Powers and logarithms are continued from the positive axes.
+\end{lem}
+
+\begin{proof}
+We explain the continuation first for the large lobe and then
+for the second passage.
+
+\heading{Step 1. The inner branch}
+Allow the regular section $q$ to vary in a small complex disk about
+its real value. Along the segment from $s$ to this section,
+\[
+ \frac{Y^2}{(z-s)^2}
+ =2s+\frac23(z-s)+O((|s|+|z-s|)^2).
+\]
+Its real part is bounded below by a positive constant times
+$|d|+|z-s|$ in sufficiently narrow sectors. This selects a
+holomorphic square root after the factor $z-s$ is extracted.
+The integral estimates \eqref{eq:weight} hold in absolute values
+with $m_l$ replaced by $|d|+|z-s|$ and with arc length as
+integration measure. Thus the contraction and remainder estimates
+in Lemma~\ref{lem:exp} hold for $|\nu|$ small. In fact, the
+disk $|\beta|\le c_0\sqrt{|d|}$ in Step~1 of that proof suffices
+for \eqref{eq:expand} at $r=s$, independently of the relative
+sizes of $|\e|$ and $|d|$. Parametrizing the
+segment by a real variable in $[0,1]$ gives holomorphic dependence
+by iteration. The regular event \eqref{eq:event} continues by
+analyticity. For real data the turn potentials are independent of
+the intermediate section. By the identity theorem this holds also
+throughout the complex domain.
+
+The signed integral and the small lobe in Lemma~\ref{lem:M}
+already give a convergent series in $\sqrt d$. To estimate
+\eqref{eq:Cexp} we may choose the intermediate section
+$q'=q\exp(i\arg s)$ for each parameter, using the section
+independence just proved. Along the segment from $s$ to $q'$ the
+ratio $\theta=s/z$ is real in $[0,1]$. The functions in
+\eqref{eq:a}--\eqref{eq:f} and their first $z$ derivatives have
+the same bounds for complex $z$ on these rays by the analytic
+factorization of $\mathcal Y$. In \eqref{eq:R2int} the substitution
+$z=sy$ has real upper limit $q'/s$. The computations through
+\eqref{eq:match} therefore apply with $q'$ in place of $q$,
+$\log(q'/s)=\log q'+\log(1/s)$ and the integrals along the ray.
+The sum of $F_{q'}$ in \eqref{eq:match} and the regular derivative
+$\JJ_h$ is still $F$ by analytic continuation in the section.
+This gives the error $O(|d|^2)$ in \eqref{eq:Cexp}.
+
+\heading{Step 2. The outer branch}
+In \eqref{eq:cross} keep $x$ real. The initial value at $-a_0$
+is analytic, and $W_d(S+x)/x^2$ is close to a positive real
+function. The solution $\HH_\nu$ stays in a small disk about
+$2J>0$ for $a_0,d_0,\nu_0$ sufficiently small. Indeed the initial
+value is within $O(a_0^2)+o(1)$ of $2J$, and while in that disk
+the right side is $O(|x|+\sqrt{|\nu|})$. In narrow sectors
+\[
+ \Re\big(W_d(S+x)+\nu\HH_\nu(x)\big)
+       \ge c_1(x^2+|\nu|).
+\]
+Thus the continued solution is holomorphic in the parameters, and
+the proof of \eqref{eq:2halves} applies with cutoff $\sqrt{|\nu|}$.
+Replacing $\log(1/|\nu|)$ by $\log(1/\nu)$ changes the result by
+$O(|\nu|)$.
+
+For the transfer in \eqref{eq:transfer} use the segment from
+$z_0=s+d a_0$ to $q$. The inner speed on this path is obtained
+by the same contraction as in Step~1 along the broken segment
+$s,z_0,q$. All the bounds persist since $|z-s|$ is comparable
+to arc length from $s$. At $z_0$,
+$|Z|=O(|d|^3|\nu|)$ and on the transfer segment
+$|v_\e|^2\gtrsim |z|^3$. As long as $|2Z/v_\e^2|\le1/2$, take the
+square root to be $v_\e(1+2Z/v_\e^2)^{1/2}$ near $v_\e$.
+The integral of the absolute value of the coefficient of $Z$
+is $O(|\nu|)$, so the bound on the ratio holds strictly on the
+whole segment by continuation. This proves \eqref{eq:jump} in the
+sector.
+\end{proof}
+
+We now locate the two zeros. For any fixed $c_0>0$ with $c_0<k$
+and $d\ge c_0\e$, Lemmas~\ref{lem:exp}, \ref{lem:M},
+\ref{lem:C} and~\ref{lem:jump} give
+\begin{equation}\label{eq:both}
+ \Phi_j=C\e^2-Dd^2+o(\e^2+d^2).
+\end{equation}
+All zeros in this range have $d/\e\to k$. For
+$\zeta=u/\e^2$ in a small complex disk about $k^2$ and $\e$ in
+a narrow sector about the positive axis,
+Lemma~\ref{lem:sector} gives
+\[
+ \e^{-2}\Phi_j=C-D\zeta+O(|\e|^{1/2}).
+\]
+Here and below $\Phi_j$ is evaluated at $d=\e\sqrt\zeta$.
+Rouché's theorem gives a single simple zero for each $j$, real
+for real $\e$ by conjugation. These zeros depend holomorphically
+on $\e$ in the sector. On a smaller disk the Cauchy estimate gives
+\begin{equation}\label{eq:der}
+ \partial_u\Phi_j=-D+O(\sqrt\e)
+\end{equation}
+for real parameters.
+
+For the inner zero set $r=\sqrt\e$. Dividing \eqref{eq:expand}
+by $\e^2$ and substituting \eqref{eq:Mexp} and \eqref{eq:Cexp}
+gives
+\begin{align*}
+ \e^{-2}\Phi_{\ii}={}& C-D\zeta+Jr\zeta^{5/4}
+     +\tfrac23 Fr^2\zeta^{3/2}
+     +r^3(J_1\zeta^{7/4}+I_*\zeta^{3/4})\\
+ &\quad +K F\zeta\e^2\LL+O(\e^2).
+\end{align*}
+The zero therefore has
+$\zeta=\Pi(r)+(KF k^2/D)\e^2\LL+O(\e^2)$.
+For the outer zero \eqref{eq:jump} gives
+\[
+ \e^{-2}\Phi_{\oo}
+ =C-D\zeta+2Jr\zeta^{5/4}
+     +\frac{J b}{2\sqrt2}\zeta\e\LL+O(\e),
+\]
+since $\nu=r\zeta^{-1/4}$. This proves
+\eqref{eq:innerloc}--\eqref{eq:outerloc}. Both computations hold
+in the sector, so Cauchy's estimates on circles of radius a small
+fixed multiple of $|\e|$ give the stated derivative bounds.
+In particular $u_{\oo}-u_{\ii}\sim c\e^{5/2}>0$.
+By \eqref{eq:both} each $\Phi_j$ starts positive at $d=c_0\e$,
+and by \eqref{eq:der} it changes sign from positive to negative
+at $u_j$. The sign test \eqref{eq:twosides} now gives the
+count for $d\ge c_0\e$. It remains to cover $u<c_0^2\e^2$
+and to determine the periods.
+
